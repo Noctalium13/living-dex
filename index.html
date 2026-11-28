@@ -94,7 +94,7 @@ select[hidden]{display:none!important}.symbolChoices{display:flex;flex-wrap:wrap
 <nav class="dexNav" aria-label="Navigation Pokémon"><button type="button" class="secondary" id="prevDex" aria-label="Pokémon précédent">‹ <span id="prevDexName"></span></button><button type="button" class="secondary" id="nextDex" aria-label="Pokémon suivant"><span id="nextDexName"></span> ›</button></nav><img id="editArt" alt="" width="144" height="144"><h2 id="editTitle">Pokémon</h2><p id="editSub">Renseigne sa provenance et vérifie tes règles.</p>
 <div class="sheetTabs" role="tablist" aria-label="Fiche Pokémon"><button type="button" id="infoTab" role="tab" aria-controls="infoPanel" aria-selected="true">Informations</button><button type="button" id="obtainTab" role="tab" aria-controls="obtainPanel" aria-selected="false" tabindex="-1">Obtention</button><button type="button" id="captureTab" role="tab" aria-controls="capturePanel" aria-selected="false" tabindex="-1">Ma capture</button><button type="button" id="personalTab" role="tab" aria-controls="personalPanel" aria-selected="false" tabindex="-1">Mon Pokémon</button></div><div id="infoPanel" role="tabpanel" aria-labelledby="infoTab"><div id="generalInfo" aria-live="polite"></div></div><div id="obtainPanel" role="tabpanel" aria-labelledby="obtainTab" hidden><section class="encounters"><h3>Où obtenir ce Pokémon ?</h3><p class="notice">Jeux de la génération d’origine et remakes autorisés par tes règles.</p><div class="field"><label>Choisir un jeu</label><div id="encGame" class="gameCovers" role="group" aria-label="Choisir un jeu Pokémon"></div></div><div id="encResults" aria-live="polite"></div></section></div><div id="capturePanel" role="tabpanel" aria-labelledby="captureTab" hidden><div class="formgrid">
 <div class="field"><label>Statut d'obtention</label><select id="obt"><option value="not">Pas encore obtenu</option><option value="captured">Obtenu</option></select></div>
-<div class="field"><label for="actualName">Nom affiché dans le jeu</label><input id="actualName" type="text" autocomplete="off" placeholder="Nom exact du Pokémon"><small id="expectedName"></small></div><div class="field"><label>Sexe</label><select id="sex"><option value="">Non renseigné</option><option>Mâle</option><option>Femelle</option><option>Asexué</option></select></div>
+<div class="field"><label for="actualName">Bon nom (nom officiel français)</label><select id="actualName"><option value="">Non renseigné</option><option value="yes">Oui</option><option value="no">Non</option></select></div><div class="field"><label>Sexe</label><select id="sex"><option value="">Non renseigné</option><option>Mâle</option><option>Femelle</option><option>Asexué</option></select></div>
 <div class="field"><label>Ball</label><select id="ball"><option value="">Non renseignée</option><option>Poké Ball</option><option>Super Ball</option><option>Hyper Ball</option><option>Master Ball</option><option>Autre</option></select></div>
 
 
@@ -114,13 +114,13 @@ function genOf(n){return n<=151?1:n<=251?2:n<=386?3:n<=493?4:n<=649?5:n<=721?6:n
 function saveData(){localStorage.setItem(KEY,JSON.stringify(data));render()}
 function verdict(d,n){
  if(!d||d.obt!=='captured')return 'empty';
- let issues=[];const normName=s=>String(s||'').trim().normalize('NFC').toLocaleLowerCase('fr');if(d.actualName&&names[n]&&normName(d.actualName)!==normName(names[n]))issues.push('name');
+ let issues=[];if(d.actualName==='no')issues.push('name');
  if(d.ball && d.ball!=='Poké Ball')issues.push('ball');
  if(d.sex==='Femelle')issues.push('sex');
  if(d.generation && Number(d.generation)!==genOf(n) && !(n<=151&&['Rouge Feu','Vert Feuille'].some(x=>(d.game||'').includes(x))) && !(n>=152&&n<=251&&/HeartGold|SoulSilver|Or/i.test(d.game||'')))issues.push('generation');
  if(d.form==='Déjà évolué')issues.push('form');
  if(d.evolution==='Non')issues.push('evolution');
- if(!d.ball||!d.sex||!d.form||!d.actualName||!names[n]) return issues.length?'bad':'warn';
+ if(!d.ball||!d.sex||!d.form||d.actualName!=='yes') return issues.length?'bad':'warn';
  if(issues.length)return 'bad';
  if(d.method==='Événement débloqué par glitch'||d.method==='Événement officiel')return 'warn';
  return 'ok';
@@ -168,9 +168,9 @@ async function loadGeneral(n){
  }catch{if(token===generalToken&&current===n){box.textContent='Informations indisponibles. ';let b=document.createElement('button');b.type='button';b.textContent='Réessayer';b.onclick=()=>loadGeneral(n);box.append(b)}}
 }
 function edit(n){if($('editor').style.display!=='block')setSheetTab('info');current=n;updateDexNav(n);loadGeneral(n);loadEncounters(n);$('editArt').src=artwork(n);let d=data[n]||{};$('editTitle').textContent=(names[n]||'Pokémon #'+n)+' · #'+n;$('editSub').textContent='Génération du Pokédex : '+genOf(n);
- for(let id of ['obt','sex','ball','form','evolution','notes','level','shiny','shinyLevel','actualName'])$(id).value=d[id]|| (id==='obt'?'not':'');
- $('expectedName').textContent=names[n]?'Nom attendu : '+names[n]:'Chargement du nom français…';syncChoices();updateVerdict();$('editor').style.display='block';$('editor').scrollTop=0;getName(n).then(name=>{if(current===n){$('editTitle').textContent=name+' · #'+n;$('expectedName').textContent=names[n]?'Nom attendu : '+names[n]:'Nom français indisponible';updateVerdict()}})}
-function updateVerdict(){let d={...(data[current]||{})};for(let id of ['obt','sex','ball','form','evolution','notes','level','shiny','shinyLevel','actualName'])d[id]=$(id).value;let v=verdict(d,current);$('verdict').textContent='Évaluation indicative : '+statusLabel(v)+(d.actualName&&names[current]&&d.actualName.trim().normalize('NFC').toLocaleLowerCase('fr')!==names[current].normalize('NFC').toLocaleLowerCase('fr')?' — Nom différent du nom français officiel':'')+'. Vérifie les exceptions propres à cette espèce et à ton règlement avant de valider.'}
+ for(let id of ['obt','sex','ball','form','evolution','notes','level','shiny','shinyLevel','actualName'])$(id).value=id==='actualName'?(['yes','no'].includes(d[id])?d[id]:''):(d[id]|| (id==='obt'?'not':''));
+ syncChoices();updateVerdict();$('editor').style.display='block';$('editor').scrollTop=0;getName(n).then(name=>{if(current===n){$('editTitle').textContent=name+' · #'+n;updateVerdict()}})}
+function updateVerdict(){let d={...(data[current]||{})};for(let id of ['obt','sex','ball','form','evolution','notes','level','shiny','shinyLevel','actualName'])d[id]=$(id).value;let v=verdict(d,current);$('verdict').textContent='Évaluation indicative : '+statusLabel(v)+(d.actualName==='no'?' — Nom différent du nom français officiel':'')+'. Vérifie les exceptions propres à cette espèce et à ton règlement avant de valider.'}
 $('save').onclick=()=>{for(const id of ['level','shinyLevel'])if(!$(id).checkValidity()){setSheetTab('personal');$(id).reportValidity();return}let d={...(data[current]||{})};for(let id of ['obt','sex','ball','form','evolution','notes','level','shiny','shinyLevel','actualName'])d[id]=$(id).value;data[current]=d;saveData();if(current<1025)edit(current+1);else $('editor').style.display='none'};
 $('showRules').onclick=()=>$('rulesDialog').showModal();$('closeRules').onclick=()=>$('rulesDialog').close();$('actualName').addEventListener('input',updateVerdict);$('close').onclick=()=>$('editor').style.display='none';
 ['obt','sex','ball','form','evolution'].forEach(id=>$(id).addEventListener('change',updateVerdict));
