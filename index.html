@@ -59,7 +59,19 @@ select[hidden]{display:none!important}.symbolChoices{display:flex;flex-wrap:wrap
 .controls [data-field="status"] .symbolChoice:nth-child(4).selected{background:#a83240;border-color:#e66a76}
 .controls [data-field="status"] .symbolChoice:nth-child(5).selected{background:#526176;border-color:#8290a4}
 @media(max-width:360px){.controls .symbolChoice{font-size:9px}.controls .symbolChoices[data-field]{gap:4px;padding:6px}}
-.encMap{margin-top:10px;font-size:12px;color:var(--muted)}.encMap img{display:block;width:100%;height:auto;object-fit:contain;border-radius:8px;background:var(--bg)}.encMap small{display:block;margin-top:4px}.dexNav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:12px}.dexNav button{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0;font-size:13px;padding:10px}.dexNav button span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.dexNav button:disabled{opacity:.3;cursor:default}.entry[role=button]{cursor:pointer;touch-action:manipulation}.entry[role=button]:active{transform:scale(.98)}.entry[role=button]:focus-visible{outline:2px solid #6485ff}</style></head>
+.encMap{margin-top:10px;font-size:12px;color:var(--muted)}.encMap img{display:block;width:100%;height:auto;object-fit:contain;border-radius:8px;background:var(--bg)}.encMap small{display:block;margin-top:4px}.dexNav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:12px}.dexNav button{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0;font-size:13px;padding:10px}.dexNav button span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.dexNav button:disabled{opacity:.3;cursor:default}.entry[role=button]{cursor:pointer;touch-action:manipulation}.entry[role=button]:active{transform:scale(.98)}.entry[role=button]:focus-visible{outline:2px solid #6485ff}
+.formgrid .field:has(.symbolChoices){grid-column:1/-1;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px;min-width:0}
+.formgrid .field:has(.symbolChoices)>label{font-size:12px;font-weight:700;color:var(--muted);margin-bottom:8px;display:block}
+.formgrid .symbolChoices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.formgrid .symbolChoices[data-field="obt"]{grid-template-columns:repeat(2,minmax(0,1fr))}
+.formgrid .symbolChoices[data-field="sex"]{grid-template-columns:repeat(4,minmax(0,1fr))}
+.formgrid .symbolChoice{width:100%;max-width:none;min-height:60px;padding:7px 3px;gap:4px;border:1px solid transparent;border-radius:9px;background:var(--bg);color:var(--muted);opacity:.72;filter:grayscale(1);font-size:11px;text-align:center;overflow-wrap:anywhere}
+.formgrid .symbolChoice.selected{background:#405ecb;color:#fff;opacity:1;filter:none;border-color:#7893ff;box-shadow:none}
+.formgrid .choiceIcon{font-size:23px}
+.formgrid [data-field="obt"] .symbolChoice:nth-child(2).selected,.formgrid [data-field="evolution"] .symbolChoice:nth-child(2).selected{background:#147d4b;border-color:#36ad76}
+.formgrid [data-field="evolution"] .symbolChoice:nth-child(3).selected{background:#a83240;border-color:#e66a76}
+.formgrid [data-field="ball"] .ballSprite{width:40px;height:40px}
+</style></head>
 <body>
 <header><h1>Mon Living Dex</h1><p>Suivi des 1 025 Pokémon · règles personnalisées</p></header>
 <main>
