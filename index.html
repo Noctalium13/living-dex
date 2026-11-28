@@ -290,7 +290,7 @@ async function loadEncounters(n){let token=++encToken;encounterRows=[];selectedG
 
 
 
-const choiceIcons={gen:['◎','Ⅰ','Ⅱ','Ⅲ','Ⅳ','Ⅴ','Ⅵ','Ⅶ','Ⅷ','Ⅸ'],status:['◎','✓','!','×','○'],obt:['○','✓'],sex:['?','♂','♀','⚲'],ball:['?','🔴','🔵','🟡','🟣','⚪'],generation:['?','Ⅰ','Ⅱ','Ⅲ','Ⅳ','Ⅴ','Ⅵ','Ⅶ','Ⅷ','Ⅸ'],method:['?','🌿','🎁','🦴','🥚','🎟️','⚡','⇄','…'],form:['?','●','⬆','🥚'],evolution:['?','✓','×']};
+const choiceIcons={gen:['◎','Ⅰ','Ⅱ','Ⅲ','Ⅳ','Ⅴ','Ⅵ','Ⅶ','Ⅷ','Ⅸ'],status:['◎','✓','!','×','○'],obt:['○','✓'],sex:['?','♂','♀','⚲'],ball:['?','🔴','🔵','🟡','🟣','⚪'],generation:['?','Ⅰ','Ⅱ','Ⅲ','Ⅳ','Ⅴ','Ⅵ','Ⅶ','Ⅷ','Ⅸ'],method:['?','🌿','🎁','🦴','🥚','🎟️','⚡','⇄','…'],form:['?','●','⬆','🥚'],evolution:['?','✓','×'],actualName:['?','✓','×']};
 const choiceSync=[];
 for(const [id,icons] of Object.entries(choiceIcons)){
  const select=$(id);if(!select)continue;
