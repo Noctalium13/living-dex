@@ -190,17 +190,35 @@ const kantoMapNodes={
 'pallet-town':[2,7,'Bourg Palette'],'viridian-city':[2,5,'Jadielle'],'pewter-city':[2,1,'Argenta'],'cerulean-city':[6,1,'Azuria'],'vermilion-city':[6,5,'Carmin sur Mer'],'lavender-town':[9,3,'Lavanville'],'celadon-city':[4,3,'Céladopole'],'saffron-city':[6,3,'Safrania'],'fuchsia-city':[6,7,'Parmanie'],'cinnabar-island':[2,9,'Cramois’Île'],'indigo-plateau':[0,1,'Plateau Indigo'],
 'route-1':[2,6,'Route 1'],'route-2':[2,3,'Route 2'],'route-3':[3,1,'Route 3'],'route-4':[5,1,'Route 4'],'route-5':[6,2,'Route 5'],'route-6':[6,4,'Route 6'],'route-7':[5,3,'Route 7'],'route-8':[7.5,3,'Route 8'],'route-9':[7.5,1,'Route 9'],'route-10':[9,2,'Route 10'],'route-11':[7.5,5,'Route 11'],'route-12':[9,5,'Route 12'],'route-13':[9,6,'Route 13'],'route-14':[8,7,'Route 14'],'route-15':[7,7,'Route 15'],'route-16':[3,3,'Route 16'],'route-17':[3,5,'Route 17'],'route-18':[4.5,7,'Route 18'],'route-19':[6,9,'Route 19'],'route-20':[4,9,'Route 20'],'route-21':[2,8,'Route 21'],'route-22':[1,5,'Route 22'],'route-23':[0,3,'Route 23'],'route-24':[6,0,'Route 24'],'route-25':[8,0,'Route 25'],'mt-moon':[4,1,'Mont Sélénite'],'viridian-forest':[2,2,'Forêt de Jade'],'rock-tunnel':[9,1.5,'Grotte Sombre'],'digletts-cave':[7,5,'Cave Taupiqueur'],'power-plant':[9,2.5,'Centrale'],'seafoam-islands':[4,9,'Îles Écume'],'cerulean-cave':[5,0,'Caverne Azurée'],'pokemon-tower':[9,3,'Tour Pokémon'],'safari-zone':[6,7,'Parc Safari'],'victory-road':[0,2,'Route Victoire'],'pokemon-mansion':[2,9,'Manoir Pokémon']};
 const kantoLinks=[['pallet-town','route-1','viridian-city','route-2','viridian-forest','pewter-city','route-3','mt-moon','route-4','cerulean-city','route-9','rock-tunnel','route-10','lavender-town','route-12','route-13','route-14','route-15','fuchsia-city','route-18','route-17','route-16','celadon-city','route-7','saffron-city','route-8','lavender-town'],['cerulean-city','route-5','saffron-city','route-6','vermilion-city','route-11','route-12'],['fuchsia-city','route-19','route-20','cinnabar-island','route-21','pallet-town'],['viridian-city','route-22','route-23','victory-road','indigo-plateau'],['cerulean-city','route-24','route-25']];
+const originalMapGroups=[
+[['red','blue','yellow'],'Kanto',['Kanto Town Map RBY.png']],
+[['gold','silver','crystal'],'Johto et Kanto',['Johto Town Map GSC.png','Kanto Town Map GSC.png']],
+[['ruby','sapphire','emerald'],'Hoenn',['Hoenn Town Map RSE.png']],
+[['firered','leafgreen'],'Kanto',['Kanto Town Map FRLG.png','Kanto FRLG Town Map.png']],
+[['diamond','pearl'],'Sinnoh',['Sinnoh Town Map DP.png','Sinnoh Town Map DPPt.png']],
+[['platinum'],'Sinnoh',['Sinnoh Town Map Pt.png','Sinnoh Town Map DPPt.png']],
+[['heartgold','soulsilver'],'Johto et Kanto',['Johto Town Map HGSS.png','Kanto Town Map HGSS.png']],
+[['black','white'],'Unys',['Unova Town Map BW.png']],
+[['black-2','white-2'],'Unys',['Unova Town Map B2W2.png']],
+[['x','y'],'Kalos',['Kalos Town Map XY.png']],
+[['omega-ruby','alpha-sapphire'],'Hoenn',['Hoenn Town Map ORAS.png']],
+[['sun','moon'],'Alola',['Alola Town Map SM.png']],
+[['ultra-sun','ultra-moon'],'Alola',['Alola Town Map USUM.png']],
+[['lets-go-pikachu','lets-go-eevee'],'Kanto',['Kanto Town Map PE.png','Kanto Town Map LGPE.png']],
+[['sword','shield'],'Galar',['Galar Town Map SwSh.png']],
+[['brilliant-diamond','shining-pearl'],'Sinnoh',['Sinnoh Town Map BDSP.png']],
+[['legends-arceus'],'Hisui',['Hisui Map LA.png','Hisui Town Map LA.png']],
+[['scarlet','violet'],'Paldea',['Paldea Map SV.png','Paldea Town Map SV.png']]];
+const originalMapCache=new Map();
+async function originalMapURL(name){
+ if(!originalMapCache.has(name))originalMapCache.set(name,(async()=>{const api='https://archives.bulbagarden.net/w/api.php?origin=*&action=query&titles='+encodeURIComponent('File:'+name)+'&prop=imageinfo&iiprop=url&format=json';const res=await fetch(api);if(!res.ok)throw Error();const j=await res.json();return Object.values(j.query?.pages||{})[0]?.imageinfo?.[0]?.url||null})().catch(()=>{originalMapCache.delete(name);return null}));return originalMapCache.get(name)
+}
 function regionMap(game,rows,box){
- if(!['red','blue','yellow','firered','leafgreen','lets-go-pikachu','lets-go-eevee'].includes(game))return false;
- let keys=new Set();for(const row of rows){let a=row.area.replace(/^kanto-/,'');let key=Object.keys(kantoMapNodes).sort((a,b)=>b.length-a.length).find(k=>a===k||a.startsWith(k+'-'));if(key)keys.add(key)}
- let donor=giftDonors[current+':'+game]||((starterSets[game]||[]).includes(current)?starterDonors[game]:'');if(donor)for(const [k,v] of Object.entries(kantoMapNodes))if(donor.includes(v[2]))keys.add(k);
- if(!keys.size)return false;
- if(!['red','blue','yellow'].includes(game))return false;
- const coords={'pallet-town':[36,92],'viridian-city':[36,68],'pewter-city':[36,28],'cerulean-city':[100,28],'vermilion-city':[100,76],'lavender-town':[132,60],'celadon-city':[76,44],'saffron-city':[100,44],'fuchsia-city':[100,100],'cinnabar-island':[36,124],'indigo-plateau':[20,20],'route-1':[36,80],'route-2':[36,44],'route-3':[52,28],'route-4':[84,28],'route-5':[100,36],'route-6':[100,60],'route-7':[88,44],'route-8':[116,44],'route-9':[116,28],'route-10':[132,36],'route-11':[116,76],'route-12':[132,76],'route-13':[132,92],'route-14':[116,100],'route-15':[108,100],'route-16':[60,44],'route-17':[60,76],'route-18':[76,100],'route-19':[100,112],'route-20':[68,124],'route-21':[36,108],'route-22':[20,68],'route-23':[20,44],'route-24':[100,16],'route-25':[116,12],'mt-moon':[76,28],'viridian-forest':[36,36],'rock-tunnel':[132,36],'pokemon-tower':[132,60],'safari-zone':[100,100],'pokemon-mansion':[36,124]};
- const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox','0 0 160 136');svg.setAttribute('role','img');svg.setAttribute('aria-label','Carte originale de Kanto');svg.style.width='100%';svg.style.maxWidth='640px';svg.style.imageRendering='pixelated';
- const img=document.createElementNS(ns,'image');img.setAttribute('href','https://archives.bulbagarden.net/media/upload/8/86/Kanto_Town_Map_RBY.png');img.setAttribute('width','160');img.setAttribute('height','136');svg.append(img);
- // Only render markers after calibration against the original map.
- let h=document.createElement('h3');h.textContent='Carte originale de Kanto';let caption=document.createElement('p');caption.textContent='Lieux concernés : '+[...keys].map(k=>kantoMapNodes[k][2]).join(', ');let card=document.createElement('article');card.className='encCard';let link=document.createElement('a');link.href=img.getAttribute('href');link.target='_blank';link.rel='noopener';link.textContent='Agrandir la carte originale';card.append(h,svg,caption,link);box.append(card);return true
+ const group=originalMapGroups.find(g=>g[0].includes(game));if(!group)return false;
+ const card=document.createElement('article');card.className='encCard';const h=document.createElement('h3');h.textContent='Carte du jeu — '+group[1];card.append(h);const maps=document.createElement('div');maps.textContent='Chargement de la carte originale…';card.append(maps);
+ const donor=giftDonors[current+':'+game]||((starterSets[game]||[]).includes(current)?starterDonors[game]:'');const places=document.createElement('p');places.textContent='';card.append(places);box.append(card);
+ Promise.all(rows.map(async row=>{try{const area=await guideFetch('https://pokeapi.co/api/v2/location-area/'+row.area);return await frResource(area.location)}catch{return row.area.replaceAll('-',' ')}})).then(names=>{const list=[...new Set(names.filter(Boolean))];if(donor)list.push(donor);places.textContent=list.length?'Lieux concernés : '+list.join(' · '):''});
+ (async()=>{let found=0;maps.replaceChildren();for(const name of group[2]){const url=await originalMapURL(name);if(!url)continue;const link=document.createElement('a');link.href=url;link.target='_blank';link.rel='noopener';const img=document.createElement('img');img.src=url;img.alt='Carte originale — '+group[1];img.style.cssText='width:100%;height:auto;max-width:640px;display:block;image-rendering:'+(['red','blue','yellow','gold','silver','crystal','ruby','sapphire','emerald','firered','leafgreen'].includes(game)?'pixelated':'auto');link.append(img);maps.append(link);found++;if(group[1]!=='Johto et Kanto')break}if(!found){const link=document.createElement('a');link.href='https://archives.bulbagarden.net/wiki/Special:Search?search='+encodeURIComponent(group[2][0]);link.target='_blank';link.rel='noopener';link.textContent='Rechercher la carte originale dans les archives';maps.append(link)}else{const credit=document.createElement('small');credit.textContent='Source : Bulbagarden Archives — toucher la carte pour agrandir.';maps.append(credit)}})();return true
 }
 const guideCache=new Map();
 async function guideFetch(url){if(!guideCache.has(url)){guideCache.set(url,fetch(url).then(r=>{if(!r.ok)throw Error();return r.json()}).catch(e=>{guideCache.delete(url);throw e}))}return guideCache.get(url)}
