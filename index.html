@@ -87,7 +87,7 @@ select[hidden]{display:none!important}.symbolChoices{display:flex;flex-wrap:wrap
 <select id="status"><option value="all">Tous les statuts</option><option value="ok">Conforme</option><option value="warn">À vérifier / dérogation</option><option value="bad">Non conforme</option><option value="empty">Pas encore obtenu</option></select>
 </section>
 <div id="list"></div>
-<p class="notice">Les noms français sont chargés depuis PokéAPI lors de la première consultation puis conservés sur cet appareil. Tes fiches restent enregistrées localement dans ce navigateur.</p>
+<p class="notice">Les noms français sont chargés lors de la première consultation puis conservés sur cet appareil. Tes fiches restent enregistrées localement dans ce navigateur.</p>
 </main>
 <footer><button class="secondary" id="export">Exporter ma sauvegarde</button><button class="secondary" id="import">Importer une sauvegarde</button><input id="file" type="file" accept="application/json" hidden></footer>
 <div id="editor"><div class="sheet">
@@ -167,7 +167,7 @@ async function generalEvolution(s,n,box,token){
  }await walk(root,null);if(token!==generalToken||current!==n)return;content.replaceChildren();if(rows.length===1){content.textContent='Ce Pokémon ne possède pas d’évolution connue.';return}
  for(const row of rows){const block=document.createElement('div');block.className='evoGeneralRow';if(row.parent){const from=document.createElement('small');from.textContent=row.parent.name+' → '+row.name;block.append(from);for(const m of row.methods){const p=document.createElement('p');p.textContent=m.method;block.append(p);if(!m.generic&&m.groups.size){const v=document.createElement('small');v.textContent='Jeux : '+Object.keys(gameGroup).filter(g=>m.groups.has(gameGroup[g])).map(g=>versionFR[g]||g).join(', ');if(v.textContent!=='Jeux : ')block.append(v)}}if(!row.methods.length){const p=document.createElement('p');p.textContent='Méthode non documentée.';block.append(p)}}
  const b=document.createElement('button');b.type='button';b.className='secondary evoGeneralPokemon';const img=document.createElement('img');img.src=artwork(row.id,{});img.alt='';img.width=64;img.height=64;const label=document.createElement('span');label.textContent=row.name+(row.id===n?' — fiche actuelle':'');b.append(img,label);b.onclick=()=>navigateDex(row.id-current);b.disabled=row.id===n;block.append(b);content.append(block)}
- const note=document.createElement('small');note.textContent='Les méthodes peuvent varier selon les jeux et les formes. Source : PokéAPI.';content.append(note);
+ 
  }catch{if(token===generalToken&&current===n)content.textContent='Informations d’évolution indisponibles.'}
 }
 
