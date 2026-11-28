@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#172554"><link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png"><title>Mon Living Dex</title>
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--ink:#172033;--muted:#667085;--blue:#2448a5;--line:#e4e8f0;--green:#147d4b;--amber:#9a6200;--red:#b42318}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px system-ui,-apple-system,Segoe UI,sans-serif}
+header{background:#172554;color:white;padding:20px 16px 18px;position:sticky;top:0;z-index:3;box-shadow:0 2px 8px #0002}
+h1{font-size:22px;margin:0 0 4px}header p{margin:0;color:#dbe5ff;font-size:13px}
+main{max-width:760px;margin:auto;padding:14px 12px 90px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+.stat,.panel,.entry{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.stat b{font-size:21px;display:block}.stat span{font-size:11px;color:var(--muted)}
+.progress{height:8px;background:#e6eaf2;border-radius:20px;overflow:hidden;margin:10px 0 16px}.progress div{height:100%;background:#2c9b68;width:0}
+.controls{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
+input,select,button,textarea{font:inherit;border:1px solid #d5dbe7;border-radius:10px;padding:11px;background:white;color:var(--ink);min-width:0}
+#search{grid-column:1/-1}button{background:var(--blue);color:white;border:0;font-weight:600;cursor:pointer}
+button.secondary{background:#eef2ff;color:#203b86;border:1px solid #d9e1ff}button.danger{background:#fff0ef;color:var(--red);border:1px solid #ffd4d0}
+.entry{display:flex;align-items:center;gap:10px;margin:8px 0;padding:11px}
+.num{width:42px;height:42px;border-radius:12px;background:#eef2ff;color:#203b86;display:grid;place-items:center;font-weight:700;font-size:12px;flex-shrink:0}
+.info{flex:1;min-width:0}.info strong{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.info small{color:var(--muted)}
+.pill{font-size:11px;padding:4px 7px;border-radius:20px;background:#eef1f6;color:#475467;white-space:nowrap}
+.pill.ok{background:#e8f7ef;color:var(--green)}.pill.warn{background:#fff4db;color:var(--amber)}.pill.bad{background:#ffebe9;color:var(--red)}
+.entry button{padding:8px 10px;font-size:12px}
+#editor{display:none;position:fixed;inset:0;background:#0007;z-index:5;overflow:auto;padding:12px}
+.sheet{max-width:620px;margin:20px auto;background:white;border-radius:18px;padding:16px}
+.sheet h2{margin:0 0 4px}.sheet p{color:var(--muted);font-size:13px;margin:0 0 12px}
+.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:9px}.field{display:flex;flex-direction:column;gap:4px}.field label{font-size:12px;color:#475467;font-weight:600}.wide{grid-column:1/-1}
+.actions{display:flex;gap:8px;margin-top:14px}.actions button{flex:1}
+.notice{font-size:12px;color:var(--muted);line-height:1.45;margin:12px 2px}
+footer{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;gap:8px;justify-content:center;z-index:2}
+footer button{max-width:360px;flex:1}
+@media(min-width:600px){.entry{padding:13px}.controls{grid-template-columns:2fr 1fr 1fr}.controls #search{grid-column:auto}}
+</style></head>
+<body>
+<header><h1>Mon Living Dex</h1><p>Suivi des 1 025 Pokémon · règles personnalisées</p></header>
+<main>
+<section class="stats">
+<div class="stat"><b id="count">0</b><span>Fiches renseignées</span></div>
+<div class="stat"><b id="valid">0</b><span>Conformes</span></div>
+<div class="stat"><b id="percent">0%</b><span>Progression du dex</span></div>
+</section>
+<div class="progress"><div id="bar"></div></div>
+<section class="controls">
+<input id="search" placeholder="Rechercher un nom ou un numéro…">
+<select id="gen"><option value="all">Toutes les générations</option><option value="1">Génération 1</option><option value="2">Génération 2</option><option value="3">Génération 3</option><option value="4">Génération 4</option><option value="5">Génération 5</option><option value="6">Génération 6</option><option value="7">Génération 7</option><option value="8">Génération 8</option><option value="9">Génération 9</option></select>
+<select id="status"><option value="all">Tous les statuts</option><option value="ok">Conforme</option><option value="warn">À vérifier / dérogation</option><option value="bad">Non conforme</option><option value="empty">Non renseigné</option></select>
+</section>
+<div id="list"></div>
+<p class="notice">Les noms français sont chargés depuis PokéAPI lors de la première consultation puis conservés sur cet appareil. Tes fiches restent enregistrées localement dans ce navigateur.</p>
+</main>
+<footer><button class="secondary" id="export">Exporter ma sauvegarde</button><button class="secondary" id="import">Importer une sauvegarde</button><input id="file" type="file" accept="application/json" hidden></footer>
+<div id="editor"><div class="sheet">
+<h2 id="editTitle">Pokémon</h2><p id="editSub">Renseigne sa provenance et vérifie tes règles.</p>
+<div class="formgrid">
+<div class="field"><label>Statut d'obtention</label><select id="obt"><option value="not">Pas encore obtenu</option><option value="captured">Obtenu</option></select></div>
+<div class="field"><label>Sexe</label><select id="sex"><option value="">Non renseigné</option><option>Mâle</option><option>Femelle</option><option>Asexué</option></select></div>
+<div class="field"><label>Ball</label><select id="ball"><option value="">Non renseignée</option><option>Poké Ball</option><option>Super Ball</option><option>Hyper Ball</option><option>Master Ball</option><option>Autre</option></select></div>
+<div class="field"><label>Jeu d'origine</label><input id="game" placeholder="Ex. Pokémon Émeraude"></div>
+<div class="field"><label>Génération d'obtention</label><select id="generation"><option value="">Non renseignée</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option></select></div>
+<div class="field"><label>Méthode</label><select id="method"><option value="">Non renseignée</option><option>Capture sauvage</option><option>Starter / cadeau</option><option>Fossile</option><option>Œuf / reproduction</option><option>Événement officiel</option><option>Événement débloqué par glitch</option><option>Échange</option><option>Autre</option></select></div>
+<div class="field"><label>Forme obtenue</label><select id="form"><option value="">Non renseignée</option><option>Forme de base</option><option>Déjà évolué</option><option>Bébé obtenu par reproduction</option></select></div>
+<div class="field"><label>Évolution faite dans la bonne génération ?</label><select id="evolution"><option value="">Non renseigné / sans objet</option><option>Oui</option><option>Non</option></select></div>
+<div class="field wide"><label>Notes / preuve de provenance / dérogation</label><textarea id="notes" rows="3" placeholder="Détails utiles…"></textarea></div>
+</div>
+<p class="notice" id="verdict"></p>
+<div class="actions"><button class="secondary" id="close">Annuler</button><button id="save">Enregistrer</button></div>
+</div></div>
+<script>
+const KEY='livingDex.v1', NAMES='livingDex.names.v1';
+let data=JSON.parse(localStorage.getItem(KEY)||'{}'), names=JSON.parse(localStorage.getItem(NAMES)||'{}'), current=0;
+const $=id=>document.getElementById(id);
+function genOf(n){return n<=151?1:n<=251?2:n<=386?3:n<=493?4:n<=649?5:n<=721?6:n<=809?7:n<=905?8:9}
+function saveData(){localStorage.setItem(KEY,JSON.stringify(data));render()}
+function verdict(d,n){
+ if(!d||d.obt!=='captured')return 'empty';
+ let issues=[];
+ if(d.ball && d.ball!=='Poké Ball')issues.push('ball');
+ if(d.sex==='Femelle')issues.push('sex');
+ if(d.generation && Number(d.generation)!==genOf(n) && !(n<=151&&['Rouge Feu','Vert Feuille'].some(x=>(d.game||'').includes(x))) && !(n>=152&&n<=251&&/HeartGold|SoulSilver|Or/i.test(d.game||'')))issues.push('generation');
+ if(d.form==='Déjà évolué')issues.push('form');
+ if(d.evolution==='Non')issues.push('evolution');
+ if(!d.ball||!d.sex||!d.game||!d.generation||!d.method||!d.form) return issues.length?'bad':'warn';
+ if(issues.length)return 'bad';
+ if(d.method==='Événement débloqué par glitch'||d.method==='Événement officiel')return 'warn';
+ return 'ok';
+}
+function statusLabel(s){return ({ok:'Conforme',warn:'À vérifier',bad:'Non conforme',empty:'Non renseigné'})[s]}
+const pending=new Map();
+async function getName(n){
+ if(names[n])return names[n];
+ if(pending.has(n))return pending.get(n);
+ const task=(async()=>{try{let r=await fetch('https://pokeapi.co/api/v2/pokemon-species/'+n);if(!r.ok)throw Error('HTTP '+r.status);let j=await r.json();let fr=j.names.find(x=>x.language.name==='fr');if(!fr)return 'Pokémon #'+n;names[n]=fr.name;localStorage.setItem(NAMES,JSON.stringify(names));return names[n]}catch(e){return 'Pokémon #'+n}})();pending.set(n,task);try{return await task}finally{pending.delete(n)}
+}
+let limit=80;
+function render(){
+ let entries=Object.keys(data).map(Number), done=entries.filter(n=>data[n].obt==='captured').length, good=entries.filter(n=>verdict(data[n],n)==='ok').length;
+ $('count').textContent=done;$('valid').textContent=good;$('percent').textContent=Math.round(done/1025*100)+'%';$('bar').style.width=(done/1025*100)+'%';
+ let q=$('search').value.toLocaleLowerCase('fr'),g=$('gen').value,s=$('status').value;
+ let ids=[];for(let n=1;n<=1025;n++){let st=verdict(data[n],n);if(g!=='all'&&genOf(n)!==+g)continue;if(s!=='all'&&st!==s)continue;let nm=(names[n]||'').toLocaleLowerCase('fr');if(q&&!String(n).includes(q)&&!nm.includes(q))continue;ids.push(n)}
+ let shown=ids.slice(0,limit);
+ $('list').innerHTML=shown.map(n=>{let st=verdict(data[n],n),name=names[n]||('Pokémon #'+n);return `<div class="entry"><div class="num">#${String(n).padStart(3,'0')}</div><div class="info"><strong id="name-${n}">${escapeHtml(name)}</strong><small>Génération ${genOf(n)} · ${data[n]?.obt==='captured'?'Obtenu':'Pas encore obtenu'}</small></div><span class="pill ${st}">${statusLabel(st)}</span><button onclick="edit(${n})">Fiche</button></div>`}).join('');
+ if(ids.length>limit){$('list').insertAdjacentHTML('beforeend',`<button id="more" class="secondary">Afficher plus (${ids.length-limit} restants)</button>`);$('more').onclick=()=>{limit+=80;render()}}
+ shown.forEach(async n=>{if(!names[n]){let nm=await getName(n);let el=$('name-'+n);if(el)el.textContent=nm;if(current===n&&$('editor').style.display==='block')$('editTitle').textContent=nm+' · #'+n}});
+}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function edit(n){current=n;let d=data[n]||{};$('editTitle').textContent=(names[n]||'Pokémon #'+n)+' · #'+n;$('editSub').textContent='Génération du Pokédex : '+genOf(n);
+ for(let id of ['obt','sex','ball','game','generation','method','form','evolution','notes'])$(id).value=d[id]|| (id==='obt'?'not':'');
+ updateVerdict();$('editor').style.display='block'}
+function updateVerdict(){let d={};for(let id of ['obt','sex','ball','game','generation','method','form','evolution','notes'])d[id]=$(id).value;let v=verdict(d,current);$('verdict').textContent='Évaluation indicative : '+statusLabel(v)+'. Vérifie les exceptions propres à cette espèce et à ton règlement avant de valider.'}
+$('save').onclick=()=>{let d={};for(let id of ['obt','sex','ball','game','generation','method','form','evolution','notes'])d[id]=$(id).value;data[current]=d;saveData();$('editor').style.display='none'};
+$('close').onclick=()=>$('editor').style.display='none';
+['obt','sex','ball','game','generation','method','form','evolution'].forEach(id=>$(id).addEventListener('change',updateVerdict));
+['search','gen','status'].forEach(id=>$(id).addEventListener('input',()=>{limit=80;render()}));
+$('export').onclick=()=>{let blob=new Blob([JSON.stringify({version:1,data,names},null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='ma-sauvegarde-living-dex.json';a.click();URL.revokeObjectURL(a.href)};
+$('import').onclick=()=>$('file').click();
+$('file').onchange=async e=>{let f=e.target.files[0];if(!f)return;try{let j=JSON.parse(await f.text());if(!j.data)throw Error();data=j.data;names={...names,...(j.names||{})};localStorage.setItem(KEY,JSON.stringify(data));localStorage.setItem(NAMES,JSON.stringify(names));render();alert('Sauvegarde importée.')}catch(err){alert('Fichier de sauvegarde invalide.')}e.target.value=''};
+if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+render();
+</script></body></html>
