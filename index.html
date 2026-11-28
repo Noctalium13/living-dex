@@ -59,7 +59,7 @@ select[hidden]{display:none!important}.symbolChoices{display:flex;flex-wrap:wrap
 .controls [data-field="status"] .symbolChoice:nth-child(4).selected{background:#a83240;border-color:#e66a76}
 .controls [data-field="status"] .symbolChoice:nth-child(5).selected{background:#526176;border-color:#8290a4}
 @media(max-width:360px){.controls .symbolChoice{font-size:9px}.controls .symbolChoices[data-field]{gap:4px;padding:6px}}
-.encMap{margin-top:10px;font-size:12px;color:var(--muted)}.encMap img{display:block;width:100%;height:auto;object-fit:contain;border-radius:8px;background:var(--bg)}.encMap small{display:block;margin-top:4px}</style></head>
+.encMap{margin-top:10px;font-size:12px;color:var(--muted)}.encMap img{display:block;width:100%;height:auto;object-fit:contain;border-radius:8px;background:var(--bg)}.encMap small{display:block;margin-top:4px}.dexNav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:12px}.dexNav button{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0;font-size:13px;padding:10px}.dexNav button span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.dexNav button:disabled{opacity:.3;cursor:default}</style></head>
 <body>
 <header><h1>Mon Living Dex</h1><p>Suivi des 1 025 Pokémon · règles personnalisées</p></header>
 <main>
@@ -79,7 +79,7 @@ select[hidden]{display:none!important}.symbolChoices{display:flex;flex-wrap:wrap
 </main>
 <footer><button class="secondary" id="export">Exporter ma sauvegarde</button><button class="secondary" id="import">Importer une sauvegarde</button><input id="file" type="file" accept="application/json" hidden></footer>
 <div id="editor"><div class="sheet">
-<img id="editArt" alt="" width="144" height="144"><h2 id="editTitle">Pokémon</h2><p id="editSub">Renseigne sa provenance et vérifie tes règles.</p>
+<nav class="dexNav" aria-label="Navigation Pokémon"><button type="button" class="secondary" id="prevDex" aria-label="Pokémon précédent">‹ <span id="prevDexName"></span></button><button type="button" class="secondary" id="nextDex" aria-label="Pokémon suivant"><span id="nextDexName"></span> ›</button></nav><img id="editArt" alt="" width="144" height="144"><h2 id="editTitle">Pokémon</h2><p id="editSub">Renseigne sa provenance et vérifie tes règles.</p>
 <section class="encounters"><h3>Où obtenir ce Pokémon ?</h3><p class="notice">Jeux de la génération d’origine et remakes autorisés par tes règles.</p><div class="field"><label>Choisir un jeu</label><div id="encGame" class="gameCovers" role="group" aria-label="Choisir un jeu Pokémon"></div></div><div id="encResults" aria-live="polite"></div></section><div class="formgrid">
 <div class="field"><label>Statut d'obtention</label><select id="obt"><option value="not">Pas encore obtenu</option><option value="captured">Obtenu</option></select></div>
 <div class="field"><label>Sexe</label><select id="sex"><option value="">Non renseigné</option><option>Mâle</option><option>Femelle</option><option>Asexué</option></select></div>
@@ -133,9 +133,9 @@ function render(){
  shown.forEach(async n=>{if(!names[n]){let nm=await getName(n);let el=$('name-'+n);if(el)el.textContent=nm;if(current===n&&$('editor').style.display==='block')$('editTitle').textContent=nm+' · #'+n}});
 }
 function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function edit(n){current=n;loadEncounters(n);$('editArt').src=artwork(n);let d=data[n]||{};$('editTitle').textContent=(names[n]||'Pokémon #'+n)+' · #'+n;$('editSub').textContent='Génération du Pokédex : '+genOf(n);
+function edit(n){current=n;updateDexNav(n);loadEncounters(n);$('editArt').src=artwork(n);let d=data[n]||{};$('editTitle').textContent=(names[n]||'Pokémon #'+n)+' · #'+n;$('editSub').textContent='Génération du Pokédex : '+genOf(n);
  for(let id of ['obt','sex','ball','form','evolution','notes'])$(id).value=d[id]|| (id==='obt'?'not':'');
- syncChoices();updateVerdict();$('editor').style.display='block'}
+ syncChoices();updateVerdict();$('editor').style.display='block';$('editor').scrollTop=0;getName(n).then(name=>{if(current===n)$('editTitle').textContent=name+' · #'+n})}
 function updateVerdict(){let d={...(data[current]||{})};for(let id of ['obt','sex','ball','form','evolution','notes'])d[id]=$(id).value;let v=verdict(d,current);$('verdict').textContent='Évaluation indicative : '+statusLabel(v)+'. Vérifie les exceptions propres à cette espèce et à ton règlement avant de valider.'}
 $('save').onclick=()=>{let d={...(data[current]||{})};for(let id of ['obt','sex','ball','form','evolution','notes'])d[id]=$(id).value;data[current]=d;saveData();$('editor').style.display='none'};
 $('close').onclick=()=>$('editor').style.display='none';
@@ -207,6 +207,13 @@ for(const [id,icons] of Object.entries(choiceIcons)){
  choiceSync.push(sync);sync();
 }
 function syncChoices(){choiceSync.forEach(f=>f())}
+
+
+const navFields=['obt','sex','ball','form','evolution','notes'];
+function updateDexNav(n){for(const [id,target] of [['prevDex',n-1],['nextDex',n+1]]){const b=$(id),label=$(id+'Name');b.disabled=target<1||target>1025;label.textContent=b.disabled?'—':'#'+String(target).padStart(3,'0')+(names[target]?' '+names[target]:'');if(!b.disabled)getName(target).then(name=>{if(current===n)label.textContent='#'+String(target).padStart(3,'0')+' '+name})}}
+function navigateDex(delta){let n=current+delta;if(n<1||n>1025)return;const old=data[current]||{};const changed=navFields.some(id=>$(id).value!==(old[id]||(id==='obt'?'not':'')));if(changed){if(!confirm('Enregistrer les modifications avant de passer au Pokémon suivant ou précédent ? Annuler pour rester sur cette fiche.'))return;let d={...old};for(const id of navFields)d[id]=$(id).value;data[current]=d;saveData()}edit(n)}
+$('prevDex').onclick=()=>navigateDex(-1);$('nextDex').onclick=()=>navigateDex(1);
+let swipeStart=null;const art=$('editArt');art.style.touchAction='pan-y';art.addEventListener('touchstart',e=>{swipeStart=e.touches.length===1?[e.touches[0].clientX,e.touches[0].clientY]:null},{passive:true});art.addEventListener('touchend',e=>{if(!swipeStart)return;let dx=e.changedTouches[0].clientX-swipeStart[0],dy=e.changedTouches[0].clientY-swipeStart[1];swipeStart=null;if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)*1.5)navigateDex(dx<0?1:-1)},{passive:true});art.addEventListener('touchcancel',()=>swipeStart=null);
 
 render();
 </script></body></html>
