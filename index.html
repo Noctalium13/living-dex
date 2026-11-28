@@ -86,7 +86,7 @@ select[hidden]{display:none!important}.symbolChoices{display:flex;flex-wrap:wrap
 <select id="gen"><option value="all">Toutes les générations</option><option value="1">Génération 1</option><option value="2">Génération 2</option><option value="3">Génération 3</option><option value="4">Génération 4</option><option value="5">Génération 5</option><option value="6">Génération 6</option><option value="7">Génération 7</option><option value="8">Génération 8</option><option value="9">Génération 9</option></select>
 <select id="status"><option value="all">Tous les statuts</option><option value="ok">Conforme</option><option value="warn">À vérifier / dérogation</option><option value="bad">Non conforme</option><option value="empty">Pas encore obtenu</option><option value="partial">Partiellement obtenu</option></select>
 </section>
-<div id="list"></div>
+<p id="selectionCount" role="status" style="margin:12px 0;color:var(--muted);font-weight:600"></p><div id="list"></div>
 <p class="notice">Les noms français sont chargés lors de la première consultation puis conservés sur cet appareil. Tes fiches restent enregistrées localement dans ce navigateur.</p>
 </main>
 <footer><button class="secondary" id="export">Exporter ma sauvegarde</button><button class="secondary" id="import">Importer une sauvegarde</button><input id="file" type="file" accept="application/json" hidden></footer>
@@ -138,10 +138,10 @@ function artwork(n,d=displayRecord(n)){if(arguments.length===1)n=Number(data[n]?
 let limit=80;
 function render(){
  let entries=Object.keys(data).map(Number), done=entries.filter(n=>collectionState(n).complete).length, good=entries.filter(n=>collectionState(n).status==='ok').length;
- $('count').textContent=done;$('valid').textContent=good;$('percent').textContent=Math.round(done/1025*100)+'%';$('bar').style.width=(done/1025*100)+'%';
+ $('count').textContent=entries.filter(n=>collectionState(n).status!=='empty').length;$('valid').textContent=good;$('percent').textContent=Math.round(done/1025*100)+'%';$('bar').style.width=(done/1025*100)+'%';
  let q=$('search').value.toLocaleLowerCase('fr'),g=$('gen').value,s=$('status').value;
  let ids=[];for(let n=1;n<=1025;n++){let st=collectionState(n).status;if(g!=='all'&&genOf(n)!==+g)continue;if(s!=='all'&&st!==s)continue;let nm=(names[n]||'').toLocaleLowerCase('fr');if(q&&!String(n).includes(q)&&!nm.includes(q))continue;ids.push(n)}
- let shown=ids.slice(0,limit);
+ $('selectionCount').textContent=ids.length+' Pokémon dans la sélection';let shown=ids.slice(0,limit);
  $('list').innerHTML=shown.map(n=>{let st=collectionState(n).status,name=names[n]||('Pokémon #'+n);return `<div class="entry ${st}" role="button" tabindex="0" onclick="edit(${n})" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();edit(${n})}"><div class="num">#${String(n).padStart(3,'0')}${displayRecord(n)?.shiny==='yes'&&displayRecord(n)?.showShiny==='yes'?'<span class="shinyStars" aria-label="Shiny">✦ ✧</span>':''}</div><div class="art"><img src="${artwork(n)}" loading="lazy" decoding="async" alt="" width="112" height="112" onerror="this.style.visibility='hidden'"></div><div class="info"><strong id="name-${n}">${escapeHtml(name)}</strong><small>Génération ${genOf(n)} · ${st==='partial'?'Formes manquantes':collectionState(n).complete?'Obtenu':'Pas encore obtenu'}</small></div><div class="entryBottom"><span class="pill ${st}">${statusLabel(st)}</span>${Number.isInteger(Number(displayRecord(n)?.level))&&Number(displayRecord(n)?.level)>=1&&Number(displayRecord(n)?.level)<=100?`<span class="entryLevel">Niv. ${Number(displayRecord(n).level)}</span>`:""}</div></div>`}).join('');
  if(ids.length>limit){$('list').insertAdjacentHTML('beforeend',`<button id="more" class="secondary">Afficher plus (${ids.length-limit} restants)</button>`);$('more').onclick=()=>{limit+=80;render()}}
  shown.forEach(async n=>{if(!names[n]){let nm=await getName(n);let el=$('name-'+n);if(el)el.textContent=nm;if(current===n&&$('editor').style.display==='block')$('editTitle').textContent=nm+' · #'+n}});
