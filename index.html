@@ -59,7 +59,7 @@ select[hidden]{display:none!important}.symbolChoices{display:flex;flex-wrap:wrap
 .controls [data-field="status"] .symbolChoice:nth-child(4).selected{background:#a83240;border-color:#e66a76}
 .controls [data-field="status"] .symbolChoice:nth-child(5).selected{background:#526176;border-color:#8290a4}
 @media(max-width:360px){.controls .symbolChoice{font-size:9px}.controls .symbolChoices[data-field]{gap:4px;padding:6px}}
-</style></head>
+.encMap{margin-top:10px;font-size:12px;color:var(--muted)}.encMap img{display:block;width:100%;height:auto;object-fit:contain;border-radius:8px;background:var(--bg)}.encMap small{display:block;margin-top:4px}</style></head>
 <body>
 <header><h1>Mon Living Dex</h1><p>Suivi des 1 025 Pokémon · règles personnalisées</p></header>
 <main>
@@ -146,6 +146,34 @@ $('import').onclick=()=>$('file').click();
 $('file').onchange=async e=>{let f=e.target.files[0];if(!f)return;try{let j=JSON.parse(await f.text());if(!j.data)throw Error();data=j.data;names={...names,...(j.names||{})};localStorage.setItem(KEY,JSON.stringify(data));localStorage.setItem(NAMES,JSON.stringify(names));render();alert('Sauvegarde importée.')}catch(err){alert('Fichier de sauvegarde invalide.')}e.target.value=''};
 if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
 
+
+const areaMapCache=new Map();
+async function loadAreaMap(row,box){
+ box.textContent='Recherche de la carte…';
+ const key=row.version+'|'+row.area;
+ try{
+ let url=areaMapCache.get(key);
+ if(!url){
+ const area=row.area.replaceAll('-',' ').replace(/ area$/,'');
+ const aliases={red:'RBY',blue:'RBY',yellow:'RBY',gold:'GSC',silver:'GSC',crystal:'GSC',firered:'FRLG',leafgreen:'FRLG',ruby:'RSE',sapphire:'RSE',emerald:'RSE',diamond:'DP',pearl:'DP',platinum:'Pt',heartgold:'HGSS',soulsilver:'HGSS',black:'BW',white:'BW','black-2':'B2W2','white-2':'B2W2'};
+ const tag=aliases[row.version]||row.version;
+ const q=area+' '+tag;
+ const api='https://archives.bulbagarden.net/w/api.php?origin=*&action=query&generator=search&gsrnamespace=6&gsrlimit=15&gsrsearch='+encodeURIComponent(q)+'&prop=imageinfo&iiprop=url&format=json';
+ const res=await fetch(api);if(!res.ok)throw Error();
+ const json=await res.json();
+ const norm=x=>x.toLowerCase().replace(/[^a-z0-9]/g,'');
+ const areaKey=norm(area),tagKey=norm(tag);
+ const pages=Object.values(json.query?.pages||{});
+ const match=pages.find(p=>{let t=norm(p.title);return t.includes(areaKey)&&t.includes(tagKey)&&/\.(png|jpe?g|webp)$/i.test(p.title)});
+ url=match?.imageinfo?.[0]?.url;
+ if(url)areaMapCache.set(key,url);
+ }
+ if(!url)throw Error();
+ const img=document.createElement('img');img.alt='Carte de '+row.area;img.loading='lazy';img.onerror=()=>{box.textContent='Carte indisponible pour cette zone et ce jeu.'};img.src=url;
+ const credit=document.createElement('small');credit.textContent='Source : Bulbagarden Archives';box.replaceChildren(img,credit);
+ }catch(e){box.textContent='Carte indisponible pour cette zone et ce jeu.'}
+}
+
 const encounterCache=new Map();let encounterRows=[],encToken=0;
 const versionGroups=[['red','blue','yellow'],['gold','silver','crystal'],['ruby','sapphire','emerald','firered','leafgreen'],['diamond','pearl','platinum','heartgold','soulsilver'],['black','white','black-2','white-2'],['x','y','omega-ruby','alpha-sapphire'],['sun','moon','ultra-sun','ultra-moon','lets-go-pikachu','lets-go-eevee'],['sword','shield','brilliant-diamond','shining-pearl','legends-arceus'],['scarlet','violet']];
 const versionFR={'red':'Rouge','blue':'Bleu','yellow':'Jaune','gold':'Or','silver':'Argent','crystal':'Cristal','ruby':'Rubis','sapphire':'Saphir','emerald':'Émeraude','firered':'Rouge Feu','leafgreen':'Vert Feuille','diamond':'Diamant','pearl':'Perle','platinum':'Platine','heartgold':'Or HeartGold','soulsilver':'Argent SoulSilver','black':'Noir','white':'Blanc','black-2':'Noir 2','white-2':'Blanc 2','x':'X','y':'Y','omega-ruby':'Rubis Oméga','alpha-sapphire':'Saphir Alpha','sun':'Soleil','moon':'Lune','ultra-sun':'Ultra-Soleil','ultra-moon':'Ultra-Lune','sword':'Épée','shield':'Bouclier','scarlet':'Écarlate','violet':'Violet'};
@@ -155,7 +183,7 @@ let selectedGame='';
 const coverTitles={red:'Red Version',blue:'Blue Version',yellow:'Yellow Version - Special Pikachu Edition',gold:'Gold Version',silver:'Silver Version',crystal:'Crystal Version',ruby:'Ruby Version',sapphire:'Sapphire Version',emerald:'Emerald Version',firered:'FireRed Version',leafgreen:'LeafGreen Version',diamond:'Diamond Version',pearl:'Pearl Version',platinum:'Platinum Version',heartgold:'HeartGold Version',soulsilver:'SoulSilver Version',black:'Black Version',white:'White Version','black-2':'Black Version 2','white-2':'White Version 2',x:'X',y:'Y','omega-ruby':'Omega Ruby','alpha-sapphire':'Alpha Sapphire',sun:'Sun',moon:'Moon','ultra-sun':'Ultra Sun','ultra-moon':'Ultra Moon'};
 function coverURL(v){let group=versionGroups.findIndex(g=>g.includes(v));let system=['Nintendo - Game Boy','Nintendo - Game Boy Color','Nintendo - Game Boy Advance','Nintendo - Nintendo DS','Nintendo - Nintendo DS','Nintendo - Nintendo 3DS','Nintendo - Nintendo 3DS'][group];if(v==='yellow')system='Nintendo - Game Boy Color';if(!system||!coverTitles[v])return '';let title='Pokemon - '+coverTitles[v]+' (USA)';if(['gold','silver','crystal','yellow','ruby','sapphire','emerald','firered','leafgreen'].includes(v))title+=' (USA and Europe)'.replace(' (USA and Europe)','');return 'https://raw.githubusercontent.com/libretro-thumbnails/'+encodeURIComponent(system)+'/master/Named_Boxarts/'+encodeURIComponent(title)+'.png'}
 function encGames(){let games=[...new Set(encounterRows.map(x=>x.version))].filter(encAllowed);if(!games.includes(selectedGame))selectedGame='';$('encGame').replaceChildren();for(const v of games){let b=document.createElement('button');b.type='button';b.className='gameCover'+(v===selectedGame?' selected':'');b.setAttribute('aria-pressed',String(v===selectedGame));let art=document.createElement('div');art.className='coverArt';let fallback=document.createElement('span');fallback.textContent='POKÉMON';art.append(fallback);let url=coverURL(v);if(url){let img=document.createElement('img');img.alt='';img.loading='lazy';img.onload=()=>{fallback.hidden=true};img.onerror=()=>img.remove();img.src=url;art.append(img)}let label=document.createElement('span');label.textContent=versionFR[v]||v;b.append(art,label);b.onclick=()=>{selectedGame=v;for(const x of $('encGame').children){x.classList.toggle('selected',x===b);x.setAttribute('aria-pressed',String(x===b))}encRender()};$('encGame').append(b)}encRender()}
-function encRender(){let game=selectedGame;let rows=encounterRows.filter(x=>encAllowed(x.version)&&game===x.version);$('encResults').replaceChildren();if(!game&&$('encGame').children.length){$('encResults').textContent='Sélectionne la jaquette d’un jeu pour afficher ses lieux de rencontre.';return}if(!rows.length){$('encResults').textContent='Aucune rencontre répertoriée pour ce filtre. Cela ne signifie pas que le Pokémon est impossible à obtenir : évolution, cadeau, événement et jeux récents peuvent manquer.';return}for(const row of rows){let card=document.createElement('article');card.className='encCard';let h=document.createElement('strong');h.textContent='Pokémon '+(versionFR[row.version]||row.version);let p=document.createElement('p');p.textContent=row.area.replaceAll('-',' ');let ul=document.createElement('div');for(const d of row.details){let line=document.createElement('p');line.textContent=(methodsFR[d.method.name]||d.method.name)+' · Niv. '+d.min_level+'–'+d.max_level+' · '+d.chance+' %'+(d.condition_values.length?' · '+d.condition_values.map(c=>c.name).join(', '):'');ul.append(line)}let a=document.createElement('a');a.textContent='Rechercher la carte de cette zone ↗';a.href='https://www.google.com/search?tbm=isch&q='+encodeURIComponent('Pokémon '+row.version+' '+row.area.replaceAll('-',' ')+' map');a.target='_blank';a.rel='noopener noreferrer';card.append(h,p,ul,a);$('encResults').append(card)}}
+function encRender(){let game=selectedGame;let rows=encounterRows.filter(x=>encAllowed(x.version)&&game===x.version);$('encResults').replaceChildren();if(!game&&$('encGame').children.length){$('encResults').textContent='Sélectionne la jaquette d’un jeu pour afficher ses lieux de rencontre.';return}if(!rows.length){$('encResults').textContent='Aucune rencontre répertoriée pour ce filtre. Cela ne signifie pas que le Pokémon est impossible à obtenir : évolution, cadeau, événement et jeux récents peuvent manquer.';return}for(const row of rows){let card=document.createElement('article');card.className='encCard';let h=document.createElement('strong');h.textContent='Pokémon '+(versionFR[row.version]||row.version);let p=document.createElement('p');p.textContent=row.area.replaceAll('-',' ');let ul=document.createElement('div');for(const d of row.details){let line=document.createElement('p');line.textContent=(methodsFR[d.method.name]||d.method.name)+' · Niv. '+d.min_level+'–'+d.max_level+' · '+d.chance+' %'+(d.condition_values.length?' · '+d.condition_values.map(c=>c.name).join(', '):'');ul.append(line)}let map=document.createElement('div');map.className='encMap';card.append(h,p,ul,map);loadAreaMap(row,map);$('encResults').append(card)}}
 async function loadEncounters(n){let token=++encToken;encounterRows=[];selectedGame='';$('encGame').replaceChildren();$('encResults').textContent='Recherche des lieux de rencontre…';try{let raw=encounterCache.get(n);if(!raw){let res=await fetch('https://pokeapi.co/api/v2/pokemon/'+n+'/encounters');if(!res.ok)throw Error();raw=await res.json();encounterCache.set(n,raw)}if(token!==encToken)return;encounterRows=raw.flatMap(x=>x.version_details.map(v=>({area:x.location_area.name,version:v.version.name,details:v.encounter_details})));encGames()}catch(e){if(token===encToken)$('encResults').textContent='Impossible de charger les rencontres. Vérifie ta connexion puis rouvre la fiche.'}}
 
 
