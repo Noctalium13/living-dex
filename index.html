@@ -155,7 +155,26 @@ async function loadGender(n){if(Object.hasOwn(genderRates,n)){applyGender(n);ret
 
 async function generalEvolution(s,n,box,token){
  const section=document.createElement('section');section.className='generalCard';const h=document.createElement('h3');h.textContent='Chaîne d’évolution';section.append(h);const content=document.createElement('div');content.textContent='Chargement…';section.append(content);box.append(section);
- try{const chain=await guideFetch(s.evolution_chain.url);const root=chain.chain;const rows=[];
+ try{const variant=activeForm;const regionalChains=[
+[[19,20],[10091,10092],['Niveau 20, de nuit']],
+[[27,28],[10101,10102],['Pierre Glace']],
+[[37,38],[10103,10104],['Pierre Glace']],
+[[50,51],[10105,10106],['Niveau 26']],
+[[52,53],[10107,10108],['Bonheur élevé']],
+[[52,863],[10161,863],['Niveau 28']],
+[[77,78],[10162,10163],['Niveau 40']],
+[[79,80],[10164,10165],['Bracelet Galanoa']],
+[[79,199],[10164,10172],['Couronne Galanoa']],
+[[83,865],[10166,865],['Trois coups critiques dans un combat']],
+[[122,866],[10168,866],['Niveau 42']],
+[[222,864],[10173,864],['Niveau 38']],
+[[263,264,862],[10174,10175,862],['Niveau 20','Niveau 35, de nuit']],
+[[554,555],[10176,10177],['Pierre Glace']],
+[[562,867],[10179,867],['Perdre au moins 49 PV puis passer sous l’arche de la Fosse des Sables']],
+[[211,904],[10234,904],['Utiliser Multitoxik 20 fois en Style Puissant dans Légendes Pokémon : Arceus, ou monter de niveau en connaissant Multitoxik dans Écarlate et Violet']],
+[[215,903],[10235,903],['Griffe Rasoir, de jour']]
+];const matches=regionalChains.filter(([species,forms])=>forms.includes(variant||n));if(matches.length){content.replaceChildren();for(const [species,forms,methods] of matches){for(let i=0;i<species.length;i++){const block=document.createElement('div');block.className='evoGeneralRow';const name=await getName(species[i]);if(token!==generalToken)return;const img=document.createElement('img');img.src=artwork(forms[i],{});img.width=64;img.height=64;img.alt='';const label=document.createElement('strong');label.textContent=name;block.append(img,label);if(i){const p=document.createElement('p');p.textContent=methods[i-1];block.append(p)}content.append(block)}}return}if(variant){content.textContent='Chaîne propre à cette forme non vérifiée.';return}
+const chain=await guideFetch(s.evolution_chain.url);const root=chain.chain;const rows=[];
  async function walk(node,parent){const id=Number(node.species.url.split('/').filter(Boolean).pop());const name=await frResource(node.species);const methods=[];
  for(const d of node.evolution_details||[]){const parts=[];const triggers={'level-up':'Monter de niveau','use-item':'Utiliser un objet','trade':'Échange','shed':'Évolution spéciale de Ningale','spin':'Tourner sur soi-même','tower-of-darkness':'Tour des Ténèbres','tower-of-waters':'Tour de l’Eau','three-critical-hits':'Trois coups critiques dans un combat','take-damage':'Subir des dégâts','other':'Condition spéciale'};parts.push(triggers[d.trigger?.name]||await frResource(d.trigger)||'Méthode inconnue');
  for(const [k,l] of Object.entries({min_level:'Niveau',min_happiness:'Bonheur minimum',min_affection:'Affection minimum',min_beauty:'Beauté minimum',min_steps:'Pas minimum',min_move_count:'Utilisations de capacité',min_damage_taken:'Dégâts reçus'}))if(d[k]!=null)parts.push(l+' : '+d[k]);
@@ -165,7 +184,7 @@ async function generalEvolution(s,n,box,token){
  }
  rows.push({id,name,parent,methods});for(const child of node.evolves_to||[])await walk(child,{id,name});
  }await walk(root,null);if(token!==generalToken||current!==n)return;content.replaceChildren();if(rows.length===1){content.textContent='Ce Pokémon ne possède pas d’évolution connue.';return}
- for(const row of rows){const block=document.createElement('div');block.className='evoGeneralRow';if(row.parent){const from=document.createElement('small');from.textContent=row.parent.name+' → '+row.name;block.append(from);for(const m of row.methods){const p=document.createElement('p');p.textContent=m.method;block.append(p);if(!m.generic&&m.groups.size){const v=document.createElement('small');v.textContent='Jeux : '+Object.keys(gameGroup).filter(g=>m.groups.has(gameGroup[g])).map(g=>versionFR[g]||g).join(', ');if(v.textContent!=='Jeux : ')block.append(v)}}if(!row.methods.length){const p=document.createElement('p');p.textContent='Méthode non documentée.';block.append(p)}}
+ for(const row of rows.filter(row=>![863,865,866,864,862,867,904,903].includes(row.id)||row.id===n)){const block=document.createElement('div');block.className='evoGeneralRow';if(row.parent){const from=document.createElement('small');from.textContent=row.parent.name+' → '+row.name;block.append(from);for(const m of row.methods){const p=document.createElement('p');p.textContent=m.method;block.append(p);if(!m.generic&&m.groups.size){const v=document.createElement('small');v.textContent='Jeux : '+Object.keys(gameGroup).filter(g=>m.groups.has(gameGroup[g])).map(g=>versionFR[g]||g).join(', ');if(v.textContent!=='Jeux : ')block.append(v)}}if(!row.methods.length){const p=document.createElement('p');p.textContent='Méthode non documentée.';block.append(p)}}
  const b=document.createElement('button');b.type='button';b.className='secondary evoGeneralPokemon';const img=document.createElement('img');img.src=artwork(row.id,{});img.alt='';img.width=64;img.height=64;const label=document.createElement('span');label.textContent=row.name+(row.id===n?' — fiche actuelle':'');b.append(img,label);b.onclick=()=>navigateDex(row.id-current);b.disabled=row.id===n;block.append(b);content.append(block)}
  
  }catch{if(token===generalToken&&current===n)content.textContent='Informations d’évolution indisponibles.'}
