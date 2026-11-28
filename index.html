@@ -171,7 +171,7 @@ function edit(n){if($('editor').style.display!=='block')setSheetTab('info');curr
  for(let id of ['obt','sex','ball','form','evolution','notes'])$(id).value=d[id]|| (id==='obt'?'not':'');
  syncChoices();updateVerdict();$('editor').style.display='block';$('editor').scrollTop=0;getName(n).then(name=>{if(current===n)$('editTitle').textContent=name+' · #'+n})}
 function updateVerdict(){let d={...(data[current]||{})};for(let id of ['obt','sex','ball','form','evolution','notes'])d[id]=$(id).value;let v=verdict(d,current);$('verdict').textContent='Évaluation indicative : '+statusLabel(v)+'. Vérifie les exceptions propres à cette espèce et à ton règlement avant de valider.'}
-$('save').onclick=()=>{let d={...(data[current]||{})};for(let id of ['obt','sex','ball','form','evolution','notes'])d[id]=$(id).value;data[current]=d;saveData();$('editor').style.display='none'};
+$('save').onclick=()=>{let d={...(data[current]||{})};for(let id of ['obt','sex','ball','form','evolution','notes'])d[id]=$(id).value;data[current]=d;saveData();if(current<1025)edit(current+1);else $('editor').style.display='none'};
 $('close').onclick=()=>$('editor').style.display='none';
 ['obt','sex','ball','form','evolution'].forEach(id=>$(id).addEventListener('change',updateVerdict));
 $('search').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key==='Escape'){e.preventDefault();$('search').blur()}});
