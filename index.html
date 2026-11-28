@@ -70,9 +70,9 @@ select[hidden]{display:none!important}.symbolChoices{display:flex;flex-wrap:wrap
 <div class="field"><label>Statut d'obtention</label><select id="obt"><option value="not">Pas encore obtenu</option><option value="captured">Obtenu</option></select></div>
 <div class="field"><label>Sexe</label><select id="sex"><option value="">Non renseigné</option><option>Mâle</option><option>Femelle</option><option>Asexué</option></select></div>
 <div class="field"><label>Ball</label><select id="ball"><option value="">Non renseignée</option><option>Poké Ball</option><option>Super Ball</option><option>Hyper Ball</option><option>Master Ball</option><option>Autre</option></select></div>
-<div class="field"><label>Jeu d'origine</label><input id="game" placeholder="Ex. Pokémon Émeraude"></div>
-<div class="field"><label>Génération d'obtention</label><select id="generation"><option value="">Non renseignée</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option></select></div>
-<div class="field"><label>Méthode</label><select id="method"><option value="">Non renseignée</option><option>Capture sauvage</option><option>Starter / cadeau</option><option>Fossile</option><option>Œuf / reproduction</option><option>Événement officiel</option><option>Événement débloqué par glitch</option><option>Échange</option><option>Autre</option></select></div>
+
+
+
 <div class="field"><label>Forme obtenue</label><select id="form"><option value="">Non renseignée</option><option>Forme de base</option><option>Déjà évolué</option><option>Bébé obtenu par reproduction</option></select></div>
 <div class="field"><label>Évolution faite dans la bonne génération ?</label><select id="evolution"><option value="">Non renseigné / sans objet</option><option>Oui</option><option>Non</option></select></div>
 <div class="field wide"><label>Notes / preuve de provenance / dérogation</label><textarea id="notes" rows="3" placeholder="Détails utiles…"></textarea></div>
@@ -94,7 +94,7 @@ function verdict(d,n){
  if(d.generation && Number(d.generation)!==genOf(n) && !(n<=151&&['Rouge Feu','Vert Feuille'].some(x=>(d.game||'').includes(x))) && !(n>=152&&n<=251&&/HeartGold|SoulSilver|Or/i.test(d.game||'')))issues.push('generation');
  if(d.form==='Déjà évolué')issues.push('form');
  if(d.evolution==='Non')issues.push('evolution');
- if(!d.ball||!d.sex||!d.game||!d.generation||!d.method||!d.form) return issues.length?'bad':'warn';
+ if(!d.ball||!d.sex||!d.form) return issues.length?'bad':'warn';
  if(issues.length)return 'bad';
  if(d.method==='Événement débloqué par glitch'||d.method==='Événement officiel')return 'warn';
  return 'ok';
@@ -120,12 +120,12 @@ function render(){
 }
 function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function edit(n){current=n;loadEncounters(n);$('editArt').src=artwork(n);let d=data[n]||{};$('editTitle').textContent=(names[n]||'Pokémon #'+n)+' · #'+n;$('editSub').textContent='Génération du Pokédex : '+genOf(n);
- for(let id of ['obt','sex','ball','game','generation','method','form','evolution','notes'])$(id).value=d[id]|| (id==='obt'?'not':'');
+ for(let id of ['obt','sex','ball','form','evolution','notes'])$(id).value=d[id]|| (id==='obt'?'not':'');
  syncChoices();updateVerdict();$('editor').style.display='block'}
-function updateVerdict(){let d={};for(let id of ['obt','sex','ball','game','generation','method','form','evolution','notes'])d[id]=$(id).value;let v=verdict(d,current);$('verdict').textContent='Évaluation indicative : '+statusLabel(v)+'. Vérifie les exceptions propres à cette espèce et à ton règlement avant de valider.'}
-$('save').onclick=()=>{let d={};for(let id of ['obt','sex','ball','game','generation','method','form','evolution','notes'])d[id]=$(id).value;data[current]=d;saveData();$('editor').style.display='none'};
+function updateVerdict(){let d={...(data[current]||{})};for(let id of ['obt','sex','ball','form','evolution','notes'])d[id]=$(id).value;let v=verdict(d,current);$('verdict').textContent='Évaluation indicative : '+statusLabel(v)+'. Vérifie les exceptions propres à cette espèce et à ton règlement avant de valider.'}
+$('save').onclick=()=>{let d={...(data[current]||{})};for(let id of ['obt','sex','ball','form','evolution','notes'])d[id]=$(id).value;data[current]=d;saveData();$('editor').style.display='none'};
 $('close').onclick=()=>$('editor').style.display='none';
-['obt','sex','ball','game','generation','method','form','evolution'].forEach(id=>$(id).addEventListener('change',updateVerdict));
+['obt','sex','ball','form','evolution'].forEach(id=>$(id).addEventListener('change',updateVerdict));
 ['search','gen','status'].forEach(id=>$(id).addEventListener('input',()=>{limit=80;render()}));
 $('export').onclick=()=>{let blob=new Blob([JSON.stringify({version:1,data,names},null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='ma-sauvegarde-living-dex.json';a.click();URL.revokeObjectURL(a.href)};
 $('import').onclick=()=>$('file').click();
