@@ -71,7 +71,7 @@ select[hidden]{display:none!important}.symbolChoices{display:flex;flex-wrap:wrap
 .formgrid [data-field="obt"] .symbolChoice:nth-child(2).selected,.formgrid [data-field="evolution"] .symbolChoice:nth-child(2).selected{background:#147d4b;border-color:#36ad76}
 .formgrid [data-field="evolution"] .symbolChoice:nth-child(3).selected{background:#a83240;border-color:#e66a76}
 .formgrid [data-field="ball"] .ballSprite{width:40px;height:40px}
-.encCard ol{padding-left:22px;line-height:1.55}.encCard li{margin-bottom:8px}.encCard a{color:#7893ff}.searchWrap{display:flex;gap:8px;align-items:stretch;width:100%;grid-column:1/-1}.searchWrap input{flex:1;min-width:0;width:100%}.searchWrap button{flex:0 0 48px;border-radius:12px;background:#4059bd;color:white;font-size:22px;border:0}</style></head>
+.encCard ol{padding-left:22px;line-height:1.55}.encCard li{margin-bottom:8px}.encCard a{color:#7893ff}.searchWrap{display:flex;gap:8px;align-items:stretch;width:100%;grid-column:1/-1}.searchWrap input{flex:1;min-width:0;width:100%}.searchWrap button{flex:0 0 48px;border-radius:12px;background:#4059bd;color:white;font-size:22px;border:0}.sheetTabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:5px;border:1px solid var(--line);border-radius:14px;background:var(--bg);margin:14px 0}.sheetTabs button{background:transparent;color:var(--muted);min-height:44px;padding:8px}.sheetTabs button[aria-selected="true"]{background:#405ecb;color:white}.sheet [hidden]{display:none!important}</style></head>
 <body>
 <header><h1>Mon Living Dex</h1><p>Suivi des 1 025 Pokémon · règles personnalisées</p></header>
 <main>
@@ -92,7 +92,7 @@ select[hidden]{display:none!important}.symbolChoices{display:flex;flex-wrap:wrap
 <footer><button class="secondary" id="export">Exporter ma sauvegarde</button><button class="secondary" id="import">Importer une sauvegarde</button><input id="file" type="file" accept="application/json" hidden></footer>
 <div id="editor"><div class="sheet">
 <nav class="dexNav" aria-label="Navigation Pokémon"><button type="button" class="secondary" id="prevDex" aria-label="Pokémon précédent">‹ <span id="prevDexName"></span></button><button type="button" class="secondary" id="nextDex" aria-label="Pokémon suivant"><span id="nextDexName"></span> ›</button></nav><img id="editArt" alt="" width="144" height="144"><h2 id="editTitle">Pokémon</h2><p id="editSub">Renseigne sa provenance et vérifie tes règles.</p>
-<section class="encounters"><h3>Où obtenir ce Pokémon ?</h3><p class="notice">Jeux de la génération d’origine et remakes autorisés par tes règles.</p><div class="field"><label>Choisir un jeu</label><div id="encGame" class="gameCovers" role="group" aria-label="Choisir un jeu Pokémon"></div></div><div id="encResults" aria-live="polite"></div></section><div class="formgrid">
+<div class="sheetTabs" role="tablist" aria-label="Fiche Pokémon"><button type="button" id="infoTab" role="tab" aria-controls="infoPanel" aria-selected="true">Informations</button><button type="button" id="captureTab" role="tab" aria-controls="capturePanel" aria-selected="false" tabindex="-1">Ma capture</button></div><div id="infoPanel" role="tabpanel" aria-labelledby="infoTab"><section class="encounters"><h3>Où obtenir ce Pokémon ?</h3><p class="notice">Jeux de la génération d’origine et remakes autorisés par tes règles.</p><div class="field"><label>Choisir un jeu</label><div id="encGame" class="gameCovers" role="group" aria-label="Choisir un jeu Pokémon"></div></div><div id="encResults" aria-live="polite"></div></section></div><div id="capturePanel" role="tabpanel" aria-labelledby="captureTab" hidden><div class="formgrid">
 <div class="field"><label>Statut d'obtention</label><select id="obt"><option value="not">Pas encore obtenu</option><option value="captured">Obtenu</option></select></div>
 <div class="field"><label>Sexe</label><select id="sex"><option value="">Non renseigné</option><option>Mâle</option><option>Femelle</option><option>Asexué</option></select></div>
 <div class="field"><label>Ball</label><select id="ball"><option value="">Non renseignée</option><option>Poké Ball</option><option>Super Ball</option><option>Hyper Ball</option><option>Master Ball</option><option>Autre</option></select></div>
@@ -103,7 +103,7 @@ select[hidden]{display:none!important}.symbolChoices{display:flex;flex-wrap:wrap
 <div class="field"><label>Évolution faite dans la bonne génération ?</label><select id="evolution"><option value="">Non renseigné / sans objet</option><option>Oui</option><option>Non</option></select></div>
 <div class="field wide"><label>Notes / preuve de provenance / dérogation</label><textarea id="notes" rows="3" placeholder="Détails utiles…"></textarea></div>
 </div>
-<p class="notice" id="verdict"></p>
+<p class="notice" id="verdict"></p></div>
 <div class="actions"><button class="secondary" id="close">Annuler</button><button id="save">Enregistrer</button></div>
 </div></div>
 <script>
@@ -145,7 +145,10 @@ function render(){
  shown.forEach(async n=>{if(!names[n]){let nm=await getName(n);let el=$('name-'+n);if(el)el.textContent=nm;if(current===n&&$('editor').style.display==='block')$('editTitle').textContent=nm+' · #'+n}});
 }
 function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function edit(n){current=n;updateDexNav(n);loadEncounters(n);$('editArt').src=artwork(n);let d=data[n]||{};$('editTitle').textContent=(names[n]||'Pokémon #'+n)+' · #'+n;$('editSub').textContent='Génération du Pokédex : '+genOf(n);
+function setSheetTab(capture){for(const [id,active] of [['infoTab',!capture],['captureTab',capture]]){$(id).setAttribute('aria-selected',String(active));$(id).tabIndex=active?0:-1}$('infoPanel').hidden=capture;$('capturePanel').hidden=!capture}
+$('infoTab').onclick=()=>setSheetTab(false);$('captureTab').onclick=()=>setSheetTab(true);
+document.querySelector('.sheetTabs').addEventListener('keydown',e=>{if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;e.preventDefault();let capture=e.key==='End'||(e.key!=='Home'&&e.target.id==='infoTab');setSheetTab(capture);$(capture?'captureTab':'infoTab').focus()});
+function edit(n){if($('editor').style.display!=='block')setSheetTab(false);current=n;updateDexNav(n);loadEncounters(n);$('editArt').src=artwork(n);let d=data[n]||{};$('editTitle').textContent=(names[n]||'Pokémon #'+n)+' · #'+n;$('editSub').textContent='Génération du Pokédex : '+genOf(n);
  for(let id of ['obt','sex','ball','form','evolution','notes'])$(id).value=d[id]|| (id==='obt'?'not':'');
  syncChoices();updateVerdict();$('editor').style.display='block';$('editor').scrollTop=0;getName(n).then(name=>{if(current===n)$('editTitle').textContent=name+' · #'+n})}
 function updateVerdict(){let d={...(data[current]||{})};for(let id of ['obt','sex','ball','form','evolution','notes'])d[id]=$(id).value;let v=verdict(d,current);$('verdict').textContent='Évaluation indicative : '+statusLabel(v)+'. Vérifie les exceptions propres à cette espèce et à ton règlement avant de valider.'}
