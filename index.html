@@ -32,6 +32,9 @@ button.secondary{background:#eef2ff;color:#203b86;border:1px solid #d9e1ff}butto
 footer{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;gap:8px;justify-content:center;z-index:2}
 footer button{max-width:360px;flex:1}
 @media(min-width:600px){.entry{padding:13px}.controls{grid-template-columns:2fr 1fr 1fr}.controls #search{grid-column:auto}}
+
+:root{--bg:#f1f4fa;--card:#fff;--ink:#182238;--muted:#64748b;--blue:#334db5;--line:#dce4ef}
+body{background:var(--bg)}header{background:linear-gradient(125deg,#172554,#334db5);padding:24px 20px;position:relative;overflow:hidden}header:after{content:'';position:absolute;right:-28px;top:-35px;width:150px;height:150px;border:24px solid #ffffff15;border-radius:50%;pointer-events:none}h1{font-size:29px;letter-spacing:-1px}main{max-width:1000px;padding:18px 12px 110px}.stat{border:0;box-shadow:0 4px 18px #1725540a;padding:14px 10px}.stat b{font-size:25px}.progress{height:12px}.progress div{background:linear-gradient(90deg,#2c9b68,#53cda1);transition:width .3s}input,select,textarea{background:var(--card);border-color:var(--line)}.controls{margin:20px 0 14px}#list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.entry{position:relative;display:flex;flex-direction:column;align-items:stretch;gap:8px;margin:0;padding:12px;border-radius:20px;box-shadow:0 4px 12px #17255408;overflow:hidden}.entry.ok{border-color:#67b99a}.entry.warn{border-color:#e4b85c}.entry.bad{border-color:#e38c85}.num{width:auto;height:auto;align-self:flex-start;background:transparent;color:var(--muted);font-size:12px}.art{height:112px;display:grid;place-items:center;background:radial-gradient(ellipse,#dce5ff 0%,transparent 72%);border-radius:14px}.art img{width:112px;height:112px;object-fit:contain;filter:drop-shadow(0 6px 5px #0002)}.info strong{font-size:16px;white-space:normal}.info small{font-size:11px}.pill{align-self:flex-start;max-width:100%;white-space:normal}.entry button{padding:10px;font-size:13px;border-radius:12px}#more{grid-column:1/-1;padding:14px}.sheet{background:var(--card);box-shadow:0 12px 50px #0004}.sheet h2{text-align:center}.sheet p#editSub{text-align:center}#editArt{display:block;width:144px;height:144px;object-fit:contain;margin:0 auto 10px}footer{background:var(--card)}footer button{font-size:12px}.field label{color:var(--muted)}@media(min-width:650px){#list{grid-template-columns:repeat(4,minmax(0,1fr))}}@media(prefers-color-scheme:dark){:root{--bg:#101827;--card:#1b2639;--ink:#f1f5ff;--muted:#aab8cf;--line:#34435b;--blue:#425cc5;--green:#147d4b}.art{background:radial-gradient(ellipse,#344568 0%,transparent 72%)}.progress{background:#34435b}button.secondary{background:#263755;color:#dbe5ff;border-color:#425475}.num{color:var(--muted)}}
 </style></head>
 <body>
 <header><h1>Mon Living Dex</h1><p>Suivi des 1 025 Pokémon · règles personnalisées</p></header>
@@ -52,7 +55,7 @@ footer button{max-width:360px;flex:1}
 </main>
 <footer><button class="secondary" id="export">Exporter ma sauvegarde</button><button class="secondary" id="import">Importer une sauvegarde</button><input id="file" type="file" accept="application/json" hidden></footer>
 <div id="editor"><div class="sheet">
-<h2 id="editTitle">Pokémon</h2><p id="editSub">Renseigne sa provenance et vérifie tes règles.</p>
+<img id="editArt" alt="" width="144" height="144"><h2 id="editTitle">Pokémon</h2><p id="editSub">Renseigne sa provenance et vérifie tes règles.</p>
 <div class="formgrid">
 <div class="field"><label>Statut d'obtention</label><select id="obt"><option value="not">Pas encore obtenu</option><option value="captured">Obtenu</option></select></div>
 <div class="field"><label>Sexe</label><select id="sex"><option value="">Non renseigné</option><option>Mâle</option><option>Femelle</option><option>Asexué</option></select></div>
@@ -93,6 +96,7 @@ async function getName(n){
  if(pending.has(n))return pending.get(n);
  const task=(async()=>{try{let r=await fetch('https://pokeapi.co/api/v2/pokemon-species/'+n);if(!r.ok)throw Error('HTTP '+r.status);let j=await r.json();let fr=j.names.find(x=>x.language.name==='fr');if(!fr)return 'Pokémon #'+n;names[n]=fr.name;localStorage.setItem(NAMES,JSON.stringify(names));return names[n]}catch(e){return 'Pokémon #'+n}})();pending.set(n,task);try{return await task}finally{pending.delete(n)}
 }
+function artwork(n){return 'https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/'+n+'.png'}
 let limit=80;
 function render(){
  let entries=Object.keys(data).map(Number), done=entries.filter(n=>data[n].obt==='captured').length, good=entries.filter(n=>verdict(data[n],n)==='ok').length;
@@ -100,12 +104,12 @@ function render(){
  let q=$('search').value.toLocaleLowerCase('fr'),g=$('gen').value,s=$('status').value;
  let ids=[];for(let n=1;n<=1025;n++){let st=verdict(data[n],n);if(g!=='all'&&genOf(n)!==+g)continue;if(s!=='all'&&st!==s)continue;let nm=(names[n]||'').toLocaleLowerCase('fr');if(q&&!String(n).includes(q)&&!nm.includes(q))continue;ids.push(n)}
  let shown=ids.slice(0,limit);
- $('list').innerHTML=shown.map(n=>{let st=verdict(data[n],n),name=names[n]||('Pokémon #'+n);return `<div class="entry"><div class="num">#${String(n).padStart(3,'0')}</div><div class="info"><strong id="name-${n}">${escapeHtml(name)}</strong><small>Génération ${genOf(n)} · ${data[n]?.obt==='captured'?'Obtenu':'Pas encore obtenu'}</small></div><span class="pill ${st}">${statusLabel(st)}</span><button onclick="edit(${n})">Fiche</button></div>`}).join('');
+ $('list').innerHTML=shown.map(n=>{let st=verdict(data[n],n),name=names[n]||('Pokémon #'+n);return `<div class="entry ${st}"><div class="num">#${String(n).padStart(3,'0')}</div><div class="art"><img src="${artwork(n)}" loading="lazy" decoding="async" alt="" width="112" height="112" onerror="this.style.visibility='hidden'"></div><div class="info"><strong id="name-${n}">${escapeHtml(name)}</strong><small>Génération ${genOf(n)} · ${data[n]?.obt==='captured'?'Obtenu':'Pas encore obtenu'}</small></div><span class="pill ${st}">${statusLabel(st)}</span><button onclick="edit(${n})">Fiche</button></div>`}).join('');
  if(ids.length>limit){$('list').insertAdjacentHTML('beforeend',`<button id="more" class="secondary">Afficher plus (${ids.length-limit} restants)</button>`);$('more').onclick=()=>{limit+=80;render()}}
  shown.forEach(async n=>{if(!names[n]){let nm=await getName(n);let el=$('name-'+n);if(el)el.textContent=nm;if(current===n&&$('editor').style.display==='block')$('editTitle').textContent=nm+' · #'+n}});
 }
 function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function edit(n){current=n;let d=data[n]||{};$('editTitle').textContent=(names[n]||'Pokémon #'+n)+' · #'+n;$('editSub').textContent='Génération du Pokédex : '+genOf(n);
+function edit(n){current=n;$('editArt').src=artwork(n);let d=data[n]||{};$('editTitle').textContent=(names[n]||'Pokémon #'+n)+' · #'+n;$('editSub').textContent='Génération du Pokédex : '+genOf(n);
  for(let id of ['obt','sex','ball','game','generation','method','form','evolution','notes'])$(id).value=d[id]|| (id==='obt'?'not':'');
  updateVerdict();$('editor').style.display='block'}
 function updateVerdict(){let d={};for(let id of ['obt','sex','ball','game','generation','method','form','evolution','notes'])d[id]=$(id).value;let v=verdict(d,current);$('verdict').textContent='Évaluation indicative : '+statusLabel(v)+'. Vérifie les exceptions propres à cette espèce et à ton règlement avant de valider.'}
