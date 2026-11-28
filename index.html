@@ -92,7 +92,7 @@ select[hidden]{display:none!important}.symbolChoices{display:flex;flex-wrap:wrap
 <footer><button class="secondary" id="export">Exporter ma sauvegarde</button><button class="secondary" id="import">Importer une sauvegarde</button><input id="file" type="file" accept="application/json" hidden></footer>
 <div id="editor"><div class="sheet">
 <nav class="dexNav" aria-label="Navigation Pokémon"><button type="button" class="secondary" id="prevDex" aria-label="Pokémon précédent">‹ <span id="prevDexName"></span></button><button type="button" class="secondary" id="nextDex" aria-label="Pokémon suivant"><span id="nextDexName"></span> ›</button></nav><img id="editArt" alt="" width="144" height="144"><h2 id="editTitle">Pokémon</h2><p id="editSub">Renseigne sa provenance et vérifie tes règles.</p>
-<div class="sheetTabs" role="tablist" aria-label="Fiche Pokémon"><button type="button" id="infoTab" role="tab" aria-controls="infoPanel" aria-selected="true">Informations</button><button type="button" id="obtainTab" role="tab" aria-controls="obtainPanel" aria-selected="false" tabindex="-1">Obtention</button><button type="button" id="captureTab" role="tab" aria-controls="capturePanel" aria-selected="false" tabindex="-1">Ma capture</button></div><div id="infoPanel" role="tabpanel" aria-labelledby="infoTab"><div id="generalInfo" aria-live="polite"></div></div><div id="obtainPanel" role="tabpanel" aria-labelledby="obtainTab" hidden><section class="encounters"><h3>Où obtenir ce Pokémon ?</h3><p class="notice">Jeux de la génération d’origine et remakes autorisés par tes règles.</p><div class="field"><label>Choisir un jeu</label><div id="encGame" class="gameCovers" role="group" aria-label="Choisir un jeu Pokémon"></div></div><div id="encResults" aria-live="polite"></div></section></div><div id="capturePanel" role="tabpanel" aria-labelledby="captureTab" hidden><div class="formgrid">
+<div class="sheetTabs" role="tablist" aria-label="Fiche Pokémon"><button type="button" id="infoTab" role="tab" aria-controls="infoPanel" aria-selected="true">Informations</button><button type="button" id="obtainTab" role="tab" aria-controls="obtainPanel" aria-selected="false" tabindex="-1">Obtention</button><button type="button" id="captureTab" role="tab" aria-controls="capturePanel" aria-selected="false" tabindex="-1">Ma capture</button><button type="button" id="personalTab" role="tab" aria-controls="personalPanel" aria-selected="false" tabindex="-1">Mon Pokémon</button></div><div id="infoPanel" role="tabpanel" aria-labelledby="infoTab"><div id="generalInfo" aria-live="polite"></div></div><div id="obtainPanel" role="tabpanel" aria-labelledby="obtainTab" hidden><section class="encounters"><h3>Où obtenir ce Pokémon ?</h3><p class="notice">Jeux de la génération d’origine et remakes autorisés par tes règles.</p><div class="field"><label>Choisir un jeu</label><div id="encGame" class="gameCovers" role="group" aria-label="Choisir un jeu Pokémon"></div></div><div id="encResults" aria-live="polite"></div></section></div><div id="capturePanel" role="tabpanel" aria-labelledby="captureTab" hidden><div class="formgrid">
 <div class="field"><label>Statut d'obtention</label><select id="obt"><option value="not">Pas encore obtenu</option><option value="captured">Obtenu</option></select></div>
 <div class="field"><label>Sexe</label><select id="sex"><option value="">Non renseigné</option><option>Mâle</option><option>Femelle</option><option>Asexué</option></select></div>
 <div class="field"><label>Ball</label><select id="ball"><option value="">Non renseignée</option><option>Poké Ball</option><option>Super Ball</option><option>Hyper Ball</option><option>Master Ball</option><option>Autre</option></select></div>
@@ -104,7 +104,7 @@ select[hidden]{display:none!important}.symbolChoices{display:flex;flex-wrap:wrap
 <div class="field wide"><label>Notes / preuve de provenance / dérogation</label><textarea id="notes" rows="3" placeholder="Détails utiles…"></textarea></div>
 </div>
 <p class="notice" id="verdict"></p></div>
-<div class="actions"><button class="secondary" id="close">Annuler</button><button id="save">Enregistrer</button></div>
+<div id="personalPanel" role="tabpanel" aria-labelledby="personalTab" hidden><div class="formgrid"><div class="field"><label for="level">Niveau actuel</label><input id="level" type="number" min="1" max="100" step="1" inputmode="numeric" placeholder="Non renseigné"></div><div class="field"><label for="shiny">Pokémon chromatique (Shiny)</label><select id="shiny"><option value="">Non renseigné</option><option value="yes">Oui — Shiny</option><option value="no">Non — Normal</option></select></div></div></div><div class="actions"><button class="secondary" id="close">Annuler</button><button id="save">Enregistrer</button></div>
 </div></div>
 <script>
 const KEY='livingDex.v1', NAMES='livingDex.names.v1';
@@ -145,10 +145,10 @@ function render(){
  shown.forEach(async n=>{if(!names[n]){let nm=await getName(n);let el=$('name-'+n);if(el)el.textContent=nm;if(current===n&&$('editor').style.display==='block')$('editTitle').textContent=nm+' · #'+n}});
 }
 function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-const sheetTabs=['info','obtain','capture'];
+const sheetTabs=['info','obtain','capture','personal'];
 function setSheetTab(tab){for(const id of sheetTabs){let active=id===tab;$(id+'Tab').setAttribute('aria-selected',String(active));$(id+'Tab').tabIndex=active?0:-1;$(id+'Panel').hidden=!active}}
 for(const id of sheetTabs)$(id+'Tab').onclick=()=>setSheetTab(id);
-document.querySelector('.sheetTabs').addEventListener('keydown',e=>{if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;e.preventDefault();let i=sheetTabs.findIndex(id=>$(id+'Tab')===e.target);i=e.key==='Home'?0:e.key==='End'?2:(i+(e.key==='ArrowRight'?1:2))%3;setSheetTab(sheetTabs[i]);$(sheetTabs[i]+'Tab').focus()});
+document.querySelector('.sheetTabs').addEventListener('keydown',e=>{if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;e.preventDefault();let i=sheetTabs.findIndex(id=>$(id+'Tab')===e.target);i=e.key==='Home'?0:e.key==='End'?sheetTabs.length-1:(i+(e.key==='ArrowRight'?1:sheetTabs.length-1))%sheetTabs.length;setSheetTab(sheetTabs[i]);$(sheetTabs[i]+'Tab').focus()});
 let generalToken=0;
 async function loadGeneral(n){
  const token=++generalToken,box=$('generalInfo');box.textContent='Chargement des informations…';
@@ -168,10 +168,10 @@ async function loadGeneral(n){
  }catch{if(token===generalToken&&current===n){box.textContent='Informations indisponibles. ';let b=document.createElement('button');b.type='button';b.textContent='Réessayer';b.onclick=()=>loadGeneral(n);box.append(b)}}
 }
 function edit(n){if($('editor').style.display!=='block')setSheetTab('info');current=n;updateDexNav(n);loadGeneral(n);loadEncounters(n);$('editArt').src=artwork(n);let d=data[n]||{};$('editTitle').textContent=(names[n]||'Pokémon #'+n)+' · #'+n;$('editSub').textContent='Génération du Pokédex : '+genOf(n);
- for(let id of ['obt','sex','ball','form','evolution','notes'])$(id).value=d[id]|| (id==='obt'?'not':'');
+ for(let id of ['obt','sex','ball','form','evolution','notes','level','shiny'])$(id).value=d[id]|| (id==='obt'?'not':'');
  syncChoices();updateVerdict();$('editor').style.display='block';$('editor').scrollTop=0;getName(n).then(name=>{if(current===n)$('editTitle').textContent=name+' · #'+n})}
-function updateVerdict(){let d={...(data[current]||{})};for(let id of ['obt','sex','ball','form','evolution','notes'])d[id]=$(id).value;let v=verdict(d,current);$('verdict').textContent='Évaluation indicative : '+statusLabel(v)+'. Vérifie les exceptions propres à cette espèce et à ton règlement avant de valider.'}
-$('save').onclick=()=>{let d={...(data[current]||{})};for(let id of ['obt','sex','ball','form','evolution','notes'])d[id]=$(id).value;data[current]=d;saveData();if(current<1025)edit(current+1);else $('editor').style.display='none'};
+function updateVerdict(){let d={...(data[current]||{})};for(let id of ['obt','sex','ball','form','evolution','notes','level','shiny'])d[id]=$(id).value;let v=verdict(d,current);$('verdict').textContent='Évaluation indicative : '+statusLabel(v)+'. Vérifie les exceptions propres à cette espèce et à ton règlement avant de valider.'}
+$('save').onclick=()=>{if(!$('level').checkValidity()){setSheetTab('personal');$('level').reportValidity();return}let d={...(data[current]||{})};for(let id of ['obt','sex','ball','form','evolution','notes','level','shiny'])d[id]=$(id).value;data[current]=d;saveData();if(current<1025)edit(current+1);else $('editor').style.display='none'};
 $('close').onclick=()=>$('editor').style.display='none';
 ['obt','sex','ball','form','evolution'].forEach(id=>$(id).addEventListener('change',updateVerdict));
 $('search').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key==='Escape'){e.preventDefault();$('search').blur()}});
@@ -303,9 +303,9 @@ for(const [id,icons] of Object.entries(choiceIcons)){
 function syncChoices(){choiceSync.forEach(f=>f())}
 
 
-const navFields=['obt','sex','ball','form','evolution','notes'];
+const navFields=['obt','sex','ball','form','evolution','notes','level','shiny'];
 function updateDexNav(n){for(const [id,target] of [['prevDex',n-1],['nextDex',n+1]]){const b=$(id),label=$(id+'Name');b.disabled=target<1||target>1025;label.textContent=b.disabled?'—':'#'+String(target).padStart(3,'0')+(names[target]?' '+names[target]:'');if(!b.disabled)getName(target).then(name=>{if(current===n)label.textContent='#'+String(target).padStart(3,'0')+' '+name})}}
-function navigateDex(delta){let n=current+delta;if(n<1||n>1025)return;const old=data[current]||{};const changed=navFields.some(id=>$(id).value!==(old[id]||(id==='obt'?'not':'')));if(changed){if(!confirm('Enregistrer les modifications avant de passer au Pokémon suivant ou précédent ? Annuler pour rester sur cette fiche.'))return;let d={...old};for(const id of navFields)d[id]=$(id).value;data[current]=d;saveData()}edit(n)}
+function navigateDex(delta){let n=current+delta;if(n<1||n>1025)return;const old=data[current]||{};const changed=navFields.some(id=>$(id).value!==(old[id]||(id==='obt'?'not':'')));if(changed){if(!$('level').checkValidity()){setSheetTab('personal');$('level').reportValidity();return}if(!confirm('Enregistrer les modifications avant de passer au Pokémon suivant ou précédent ? Annuler pour rester sur cette fiche.'))return;let d={...old};for(const id of navFields)d[id]=$(id).value;data[current]=d;saveData()}edit(n)}
 $('prevDex').onclick=()=>navigateDex(-1);$('nextDex').onclick=()=>navigateDex(1);
 let swipeStart=null;const art=$('editArt');art.style.touchAction='pan-y';art.addEventListener('touchstart',e=>{swipeStart=e.touches.length===1?[e.touches[0].clientX,e.touches[0].clientY]:null},{passive:true});art.addEventListener('touchend',e=>{if(!swipeStart)return;let dx=e.changedTouches[0].clientX-swipeStart[0],dy=e.changedTouches[0].clientY-swipeStart[1];swipeStart=null;if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)*1.5)navigateDex(dx<0?1:-1)},{passive:true});art.addEventListener('touchcancel',()=>swipeStart=null);
 
