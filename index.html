@@ -71,7 +71,7 @@ select[hidden]{display:none!important}.symbolChoices{display:flex;flex-wrap:wrap
 .formgrid [data-field="obt"] .symbolChoice:nth-child(2).selected,.formgrid [data-field="evolution"] .symbolChoice:nth-child(2).selected{background:#147d4b;border-color:#36ad76}
 .formgrid [data-field="evolution"] .symbolChoice:nth-child(3).selected{background:#a83240;border-color:#e66a76}
 .formgrid [data-field="ball"] .ballSprite{width:40px;height:40px}
-.encCard ol{padding-left:22px;line-height:1.55}.encCard li{margin-bottom:8px}.encCard a{color:#7893ff}</style></head>
+.encCard ol{padding-left:22px;line-height:1.55}.encCard li{margin-bottom:8px}.encCard a{color:#7893ff}.searchWrap{display:flex;gap:8px;align-items:stretch;width:100%;grid-column:1/-1}.searchWrap input{flex:1;min-width:0;width:100%}.searchWrap button{flex:0 0 48px;border-radius:12px;background:#4059bd;color:white;font-size:22px;border:0}</style></head>
 <body>
 <header><h1>Mon Living Dex</h1><p>Suivi des 1 025 Pokémon · règles personnalisées</p></header>
 <main>
@@ -82,7 +82,7 @@ select[hidden]{display:none!important}.symbolChoices{display:flex;flex-wrap:wrap
 </section>
 <div class="progress"><div id="bar"></div></div>
 <section class="controls">
-<input id="search" placeholder="Rechercher un nom ou un numéro…">
+<div class="searchWrap"><input id="search" type="search" enterkeyhint="search" autocomplete="off" placeholder="Rechercher un nom ou un numéro…"><button id="searchDone" type="button" aria-label="Valider la recherche et fermer le clavier">✓</button></div>
 <select id="gen"><option value="all">Toutes les générations</option><option value="1">Génération 1</option><option value="2">Génération 2</option><option value="3">Génération 3</option><option value="4">Génération 4</option><option value="5">Génération 5</option><option value="6">Génération 6</option><option value="7">Génération 7</option><option value="8">Génération 8</option><option value="9">Génération 9</option></select>
 <select id="status"><option value="all">Tous les statuts</option><option value="ok">Conforme</option><option value="warn">À vérifier / dérogation</option><option value="bad">Non conforme</option><option value="empty">Non renseigné</option></select>
 </section>
@@ -152,6 +152,10 @@ function updateVerdict(){let d={...(data[current]||{})};for(let id of ['obt','se
 $('save').onclick=()=>{let d={...(data[current]||{})};for(let id of ['obt','sex','ball','form','evolution','notes'])d[id]=$(id).value;data[current]=d;saveData();$('editor').style.display='none'};
 $('close').onclick=()=>$('editor').style.display='none';
 ['obt','sex','ball','form','evolution'].forEach(id=>$(id).addEventListener('change',updateVerdict));
+$('search').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key==='Escape'){e.preventDefault();$('search').blur()}});
+$('searchDone').addEventListener('pointerdown',e=>e.preventDefault());
+$('searchDone').addEventListener('click',()=>{$('search').blur()});
+document.addEventListener('pointerdown',e=>{if(document.activeElement===$('search')&&!e.target.closest('.searchWrap'))$('search').blur()});
 ['search','gen','status'].forEach(id=>$(id).addEventListener('input',()=>{limit=80;render()}));
 $('export').onclick=()=>{let blob=new Blob([JSON.stringify({version:1,data,names},null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='ma-sauvegarde-living-dex.json';a.click();URL.revokeObjectURL(a.href)};
 $('import').onclick=()=>$('file').click();
