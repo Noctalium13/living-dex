@@ -116,7 +116,7 @@ function verdict(d,n){
  if(!d||d.obt!=='captured')return 'empty';
  let issues=[];if(d.actualName==='no')issues.push('name');
  if(d.ball && d.ball!=='Poké Ball')issues.push('ball');
- if(d.sex==='Femelle')issues.push('sex');
+ if(d.sex==='Femelle'&&genderRates[n]!==8)issues.push('sex');
  if(d.generation && Number(d.generation)!==genOf(n) && !(n<=151&&['Rouge Feu','Vert Feuille'].some(x=>(d.game||'').includes(x))) && !(n>=152&&n<=251&&/HeartGold|SoulSilver|Or/i.test(d.game||'')))issues.push('generation');
  if(d.form==='Déjà évolué')issues.push('form');
  if(d.evolution==='Non')issues.push('evolution');
@@ -149,7 +149,9 @@ const sheetTabs=['info','obtain','capture','personal'];
 function setSheetTab(tab){for(const id of sheetTabs){let active=id===tab;$(id+'Tab').setAttribute('aria-selected',String(active));$(id+'Tab').tabIndex=active?0:-1;$(id+'Panel').hidden=!active}}
 for(const id of sheetTabs)$(id+'Tab').onclick=()=>setSheetTab(id);
 document.querySelector('.sheetTabs').addEventListener('keydown',e=>{if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;e.preventDefault();let i=sheetTabs.findIndex(id=>$(id+'Tab')===e.target);i=e.key==='Home'?0:e.key==='End'?sheetTabs.length-1:(i+(e.key==='ArrowRight'?1:sheetTabs.length-1))%sheetTabs.length;setSheetTab(sheetTabs[i]);$(sheetTabs[i]+'Tab').focus()});
-let generalToken=0;
+let genderRates={};try{genderRates=JSON.parse(localStorage.getItem('livingDex.genderRates')||'{}')}catch{};let generalToken=0;
+function applyGender(n){if(current!==n)return;const rate=genderRates[n],select=$('sex');const allowed=rate===-1?['Asexué']:rate===0?['Mâle']:rate===8?['Femelle']:rate>=1&&rate<=7?['Mâle','Femelle']:['Mâle','Femelle','Asexué'];for(const opt of select.options){opt.disabled=!!opt.value&&!allowed.includes(opt.value)}if(allowed.length===1)select.value=allowed[0];else if(select.value&&!allowed.includes(select.value))select.value='';syncChoices();updateVerdict()}
+async function loadGender(n){if(Object.hasOwn(genderRates,n)){applyGender(n);return}try{const s=await guideFetch('https://pokeapi.co/api/v2/pokemon-species/'+n);genderRates[n]=s.gender_rate;localStorage.setItem('livingDex.genderRates',JSON.stringify(genderRates));applyGender(n);render()}catch{}}
 async function loadGeneral(n){
  const token=++generalToken,box=$('generalInfo');box.textContent='Chargement des informations…';
  try{
@@ -169,7 +171,7 @@ async function loadGeneral(n){
 }
 function edit(n){if($('editor').style.display!=='block')setSheetTab('info');current=n;updateDexNav(n);loadGeneral(n);loadEncounters(n);$('editArt').src=artwork(n);let d=data[n]||{};$('editTitle').textContent=(names[n]||'Pokémon #'+n)+' · #'+n;$('editSub').textContent='Génération du Pokédex : '+genOf(n);
  for(let id of ['obt','sex','ball','form','evolution','notes','level','shiny','shinyLevel','actualName'])$(id).value=id==='actualName'?(['yes','no'].includes(d[id])?d[id]:''):(d[id]|| (id==='obt'?'not':id==='shiny'?'no':''));
- syncChoices();updateVerdict();$('editor').style.display='block';$('editor').scrollTop=0;getName(n).then(name=>{if(current===n){$('editTitle').textContent=name+' · #'+n;updateVerdict()}})}
+ applyGender(n);loadGender(n);$('editor').style.display='block';$('editor').scrollTop=0;getName(n).then(name=>{if(current===n){$('editTitle').textContent=name+' · #'+n;updateVerdict()}})}
 function updateVerdict(){let d={...(data[current]||{})};for(let id of ['obt','sex','ball','form','evolution','notes','level','shiny','shinyLevel','actualName'])d[id]=$(id).value;let v=verdict(d,current);$('verdict').textContent='Évaluation indicative : '+statusLabel(v)+(d.actualName==='no'?' — Nom différent du nom français officiel':'')+'. Vérifie les exceptions propres à cette espèce et à ton règlement avant de valider.'}
 $('save').onclick=()=>{for(const id of ['level','shinyLevel'])if(!$(id).checkValidity()){setSheetTab('personal');$(id).reportValidity();return}let d={...(data[current]||{})};for(let id of ['obt','sex','ball','form','evolution','notes','level','shiny','shinyLevel','actualName'])d[id]=$(id).value;data[current]=d;saveData();if(current<1025)edit(current+1);else $('editor').style.display='none'};
 $('showRules').onclick=()=>$('rulesDialog').showModal();$('closeRules').onclick=()=>$('rulesDialog').close();$('actualName').addEventListener('input',updateVerdict);$('close').onclick=()=>$('editor').style.display='none';
@@ -297,7 +299,7 @@ for(const [id,icons] of Object.entries(choiceIcons)){
  const group=document.createElement('div');group.className='symbolChoices';group.dataset.field=id;group.setAttribute('role','group');group.setAttribute('aria-label',select.previousElementSibling?.textContent||({gen:'Génération',status:'Statut'}[id]||id));
  select.hidden=true;select.insertAdjacentElement('afterend',group);
  const buttons=Array.from(select.options).map((opt,i)=>{if(opt.hidden)return null;const b=document.createElement('button');b.type='button';b.className='symbolChoice';const icon=document.createElement('span');icon.className='choiceIcon';icon.textContent=icons[i]||'•';if(id==='ball'){const sprite={'Poké Ball':'poke-ball','Super Ball':'great-ball','Hyper Ball':'ultra-ball','Master Ball':'master-ball'}[opt.value];if(sprite){const img=document.createElement('img');img.className='ballSprite';img.alt='';img.width=40;img.height=40;img.onload=()=>icon.replaceChildren(img);img.src='https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/'+sprite+'.png';}}const label=document.createElement('span');label.textContent=id==='gen'?(i===0?'Toutes':'Gén. '+i):id==='status'?['Tous','Conforme','À vérifier','Non conforme','Pas encore obtenu'][i]:opt.textContent;b.append(icon,label);b.setAttribute('aria-label',opt.textContent);b.onclick=()=>{select.value=opt.value;sync();select.dispatchEvent(new Event('input',{bubbles:true}));select.dispatchEvent(new Event('change',{bubbles:true}))};group.append(b);return b});
- function sync(){buttons.forEach((b,i)=>{if(!b)return;const active=select.selectedIndex===i;b.classList.toggle('selected',active);b.setAttribute('aria-pressed',String(active))})}
+ function sync(){buttons.forEach((b,i)=>{if(!b)return;b.hidden=select.options[i].disabled;b.style.display=b.hidden?'none':'';const active=select.selectedIndex===i;b.classList.toggle('selected',active);b.setAttribute('aria-pressed',String(active))})}
  choiceSync.push(sync);sync();
 }
 function syncChoices(){choiceSync.forEach(f=>f())}
@@ -305,7 +307,7 @@ function syncChoices(){choiceSync.forEach(f=>f())}
 
 const navFields=['obt','sex','ball','form','evolution','notes','level','shiny','shinyLevel','actualName'];
 function updateDexNav(n){for(const [id,target] of [['prevDex',n-1],['nextDex',n+1]]){const b=$(id),label=$(id+'Name');b.disabled=target<1||target>1025;label.textContent=b.disabled?'—':'#'+String(target).padStart(3,'0')+(names[target]?' '+names[target]:'');if(!b.disabled)getName(target).then(name=>{if(current===n)label.textContent='#'+String(target).padStart(3,'0')+' '+name})}}
-function navigateDex(delta){let n=current+delta;if(n<1||n>1025)return;const old=data[current]||{};const changed=navFields.some(id=>$(id).value!==(old[id]||(id==='obt'?'not':id==='shiny'?'no':'')));if(changed){for(const id of ['level','shinyLevel'])if(!$(id).checkValidity()){setSheetTab('personal');$(id).reportValidity();return}if(!confirm('Enregistrer les modifications avant de passer au Pokémon suivant ou précédent ? Annuler pour rester sur cette fiche.'))return;let d={...old};for(const id of navFields)d[id]=$(id).value;data[current]=d;saveData()}edit(n)}
+function navigateDex(delta){let n=current+delta;if(n<1||n>1025)return;const old=data[current]||{};const changed=navFields.some(id=>$(id).value!==(old[id]||(id==='obt'?'not':id==='shiny'?'no':id==='sex'?(genderRates[current]===-1?'Asexué':genderRates[current]===0?'Mâle':genderRates[current]===8?'Femelle':''):'')));if(changed){for(const id of ['level','shinyLevel'])if(!$(id).checkValidity()){setSheetTab('personal');$(id).reportValidity();return}if(!confirm('Enregistrer les modifications avant de passer au Pokémon suivant ou précédent ? Annuler pour rester sur cette fiche.'))return;let d={...old};for(const id of navFields)d[id]=$(id).value;data[current]=d;saveData()}edit(n)}
 $('prevDex').onclick=()=>navigateDex(-1);$('nextDex').onclick=()=>navigateDex(1);
 let swipeStart=null;const art=$('editArt');art.style.touchAction='pan-y';art.addEventListener('touchstart',e=>{swipeStart=e.touches.length===1?[e.touches[0].clientX,e.touches[0].clientY]:null},{passive:true});art.addEventListener('touchend',e=>{if(!swipeStart)return;let dx=e.changedTouches[0].clientX-swipeStart[0],dy=e.changedTouches[0].clientY-swipeStart[1];swipeStart=null;if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)*1.5)navigateDex(dx<0?1:-1)},{passive:true});art.addEventListener('touchcancel',()=>swipeStart=null);
 
