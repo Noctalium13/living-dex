@@ -44,7 +44,7 @@ body{background:var(--bg)}header{background:linear-gradient(125deg,#172554,#334d
 .field input,.field select,.field textarea{width:100%;min-width:0;max-width:100%;box-sizing:border-box}
 .actions button{min-width:0}
 @media(max-width:480px){#editor{padding:10px}.sheet{margin:8px auto;padding:14px}.formgrid{grid-template-columns:minmax(0,1fr);gap:12px}.wide{grid-column:1/-1}#editArt{width:120px;height:120px}.actions{position:sticky;bottom:0;background:var(--card);padding:10px 0 calc(4px + env(safe-area-inset-bottom));z-index:1}}
-</style></head>
+.encounters{margin:16px 0;padding:14px;border:1px solid var(--line);border-radius:16px}.encounters h3{margin:0 0 12px}.encounters .field{margin-bottom:10px}.encCard{padding:12px;border:1px solid var(--line);border-radius:12px;margin:8px 0}.encCard p{margin:5px 0;text-align:left;overflow-wrap:anywhere}.encCard a{color:inherit;text-decoration:underline;font-size:13px}#encResults{max-height:340px;overflow:auto;overflow-wrap:anywhere}</style></head>
 <body>
 <header><h1>Mon Living Dex</h1><p>Suivi des 1 025 Pokémon · règles personnalisées</p></header>
 <main>
@@ -65,7 +65,7 @@ body{background:var(--bg)}header{background:linear-gradient(125deg,#172554,#334d
 <footer><button class="secondary" id="export">Exporter ma sauvegarde</button><button class="secondary" id="import">Importer une sauvegarde</button><input id="file" type="file" accept="application/json" hidden></footer>
 <div id="editor"><div class="sheet">
 <img id="editArt" alt="" width="144" height="144"><h2 id="editTitle">Pokémon</h2><p id="editSub">Renseigne sa provenance et vérifie tes règles.</p>
-<div class="formgrid">
+<section class="encounters"><h3>Où obtenir ce Pokémon ?</h3><div class="field"><label for="encScope">Jeux à afficher</label><select id="encScope"><option value="all">Tous les jeux</option><option value="origin">Génération d'origine</option></select></div><div class="field"><label for="encGame">Choisir un jeu</label><select id="encGame"></select></div><div id="encResults" aria-live="polite"></div></section><div class="formgrid">
 <div class="field"><label>Statut d'obtention</label><select id="obt"><option value="not">Pas encore obtenu</option><option value="captured">Obtenu</option></select></div>
 <div class="field"><label>Sexe</label><select id="sex"><option value="">Non renseigné</option><option>Mâle</option><option>Femelle</option><option>Asexué</option></select></div>
 <div class="field"><label>Ball</label><select id="ball"><option value="">Non renseignée</option><option>Poké Ball</option><option>Super Ball</option><option>Hyper Ball</option><option>Master Ball</option><option>Autre</option></select></div>
@@ -118,7 +118,7 @@ function render(){
  shown.forEach(async n=>{if(!names[n]){let nm=await getName(n);let el=$('name-'+n);if(el)el.textContent=nm;if(current===n&&$('editor').style.display==='block')$('editTitle').textContent=nm+' · #'+n}});
 }
 function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function edit(n){current=n;$('editArt').src=artwork(n);let d=data[n]||{};$('editTitle').textContent=(names[n]||'Pokémon #'+n)+' · #'+n;$('editSub').textContent='Génération du Pokédex : '+genOf(n);
+function edit(n){current=n;loadEncounters(n);$('editArt').src=artwork(n);let d=data[n]||{};$('editTitle').textContent=(names[n]||'Pokémon #'+n)+' · #'+n;$('editSub').textContent='Génération du Pokédex : '+genOf(n);
  for(let id of ['obt','sex','ball','game','generation','method','form','evolution','notes'])$(id).value=d[id]|| (id==='obt'?'not':'');
  updateVerdict();$('editor').style.display='block'}
 function updateVerdict(){let d={};for(let id of ['obt','sex','ball','game','generation','method','form','evolution','notes'])d[id]=$(id).value;let v=verdict(d,current);$('verdict').textContent='Évaluation indicative : '+statusLabel(v)+'. Vérifie les exceptions propres à cette espèce et à ton règlement avant de valider.'}
@@ -130,5 +130,16 @@ $('export').onclick=()=>{let blob=new Blob([JSON.stringify({version:1,data,names
 $('import').onclick=()=>$('file').click();
 $('file').onchange=async e=>{let f=e.target.files[0];if(!f)return;try{let j=JSON.parse(await f.text());if(!j.data)throw Error();data=j.data;names={...names,...(j.names||{})};localStorage.setItem(KEY,JSON.stringify(data));localStorage.setItem(NAMES,JSON.stringify(names));render();alert('Sauvegarde importée.')}catch(err){alert('Fichier de sauvegarde invalide.')}e.target.value=''};
 if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+
+const encounterCache=new Map();let encounterRows=[],encToken=0;
+const versionGroups=[['red','blue','yellow'],['gold','silver','crystal'],['ruby','sapphire','emerald','firered','leafgreen'],['diamond','pearl','platinum','heartgold','soulsilver'],['black','white','black-2','white-2'],['x','y','omega-ruby','alpha-sapphire'],['sun','moon','ultra-sun','ultra-moon','lets-go-pikachu','lets-go-eevee'],['sword','shield','brilliant-diamond','shining-pearl','legends-arceus'],['scarlet','violet']];
+const versionFR={'red':'Rouge','blue':'Bleu','yellow':'Jaune','gold':'Or','silver':'Argent','crystal':'Cristal','ruby':'Rubis','sapphire':'Saphir','emerald':'Émeraude','firered':'Rouge Feu','leafgreen':'Vert Feuille','diamond':'Diamant','pearl':'Perle','platinum':'Platine','heartgold':'Or HeartGold','soulsilver':'Argent SoulSilver','black':'Noir','white':'Blanc','black-2':'Noir 2','white-2':'Blanc 2','x':'X','y':'Y','omega-ruby':'Rubis Oméga','alpha-sapphire':'Saphir Alpha','sun':'Soleil','moon':'Lune','ultra-sun':'Ultra-Soleil','ultra-moon':'Ultra-Lune','sword':'Épée','shield':'Bouclier','scarlet':'Écarlate','violet':'Violet'};
+const methodsFR={'walk':'Marche / herbes','surf':'Surf','old-rod':'Canne','good-rod':'Super Canne','super-rod':'Méga Canne','rock-smash':'Éclate-Roc','headbutt':'Coup d’Boule'};
+function encAllowed(v){if($('encScope').value==='all')return true;return versionGroups[genOf(current)-1].includes(v)||(current<=151&&['firered','leafgreen'].includes(v))||(current>=152&&current<=251&&['heartgold','soulsilver'].includes(v))}
+function encGames(){let games=[...new Set(encounterRows.map(x=>x.version))].filter(encAllowed);$('encGame').replaceChildren(new Option('Tous les jeux disponibles','all'),...games.map(v=>new Option(versionFR[v]||v,v)));encRender()}
+function encRender(){let game=$('encGame').value;let rows=encounterRows.filter(x=>encAllowed(x.version)&&(game==='all'||game===x.version));$('encResults').replaceChildren();if(!rows.length){$('encResults').textContent='Aucune rencontre répertoriée pour ce filtre. Cela ne signifie pas que le Pokémon est impossible à obtenir : évolution, cadeau, événement et jeux récents peuvent manquer.';return}for(const row of rows){let card=document.createElement('article');card.className='encCard';let h=document.createElement('strong');h.textContent='Pokémon '+(versionFR[row.version]||row.version);let p=document.createElement('p');p.textContent=row.area.replaceAll('-',' ');let ul=document.createElement('div');for(const d of row.details){let line=document.createElement('p');line.textContent=(methodsFR[d.method.name]||d.method.name)+' · Niv. '+d.min_level+'–'+d.max_level+' · '+d.chance+' %'+(d.condition_values.length?' · '+d.condition_values.map(c=>c.name).join(', '):'');ul.append(line)}let a=document.createElement('a');a.textContent='Rechercher la carte de cette zone ↗';a.href='https://www.google.com/search?tbm=isch&q='+encodeURIComponent('Pokémon '+row.version+' '+row.area.replaceAll('-',' ')+' map');a.target='_blank';a.rel='noopener noreferrer';card.append(h,p,ul,a);$('encResults').append(card)}}
+async function loadEncounters(n){let token=++encToken;encounterRows=[];$('encGame').replaceChildren(new Option('Chargement…','all'));$('encResults').textContent='Recherche des lieux de rencontre…';try{let raw=encounterCache.get(n);if(!raw){let res=await fetch('https://pokeapi.co/api/v2/pokemon/'+n+'/encounters');if(!res.ok)throw Error();raw=await res.json();encounterCache.set(n,raw)}if(token!==encToken)return;encounterRows=raw.flatMap(x=>x.version_details.map(v=>({area:x.location_area.name,version:v.version.name,details:v.encounter_details})));encGames()}catch(e){if(token===encToken)$('encResults').textContent='Impossible de charger les rencontres. Vérifie ta connexion puis rouvre la fiche.'}}
+$('encScope').addEventListener('change',encGames);$('encGame').addEventListener('change',encRender);
+
 render();
 </script></body></html>
