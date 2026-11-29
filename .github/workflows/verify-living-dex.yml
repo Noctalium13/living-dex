@@ -45,7 +45,15 @@ jobs:
           await page.evaluate(()=>{document.querySelector('#editor').style.display='none'});
           const keys=['livingDex.v1','livingDex.rules','livingDex.trainers'];
           const snapshot=()=>page.evaluate(keys=>keys.map(k=>localStorage.getItem(k)),keys);
+          await page.evaluate(()=>{
+            localStorage.setItem('livingDex.v1',JSON.stringify({1:{obt:'captured',sex:'Mâle',shiny:'no',trainerName:'Test',trainerId:'00123'}}));
+            localStorage.setItem('livingDex.rules',JSON.stringify({shiny:false}));
+            localStorage.setItem('livingDex.trainers',JSON.stringify([{name:'Test',id:'00123'}]));
+          });
+          await page.reload();
+          await page.waitForSelector('#list .entry',{timeout:30000});
           const before=await snapshot();
+          assert(before.every(v=>v!==null),'Nonempty storage fixtures missing');
           for(const lang of ['fr','en','es','de','it','pt','pl','ja','ko','zh']){
             await page.evaluate(lang=>{
               document.querySelector('#languageOpen').click();
