@@ -41,6 +41,47 @@ jobs:
             await page.waitForSelector('#shinyGuide h3');
             console.log('Fiche testée :',id);
           }
+          const assert=(condition,message)=>{if(!condition)throw Error(message)};
+          await page.evaluate(()=>{document.querySelector('#editor').style.display='none'});
+          const keys=['livingDex.v1','livingDex.rules','livingDex.trainers'];
+          const snapshot=()=>page.evaluate(keys=>keys.map(k=>localStorage.getItem(k)),keys);
+          await page.evaluate(()=>{
+            localStorage.setItem('livingDex.v1',JSON.stringify({1:{obt:'captured',sex:'Mâle',shiny:'no',trainerName:'Test',trainerId:'00123'}}));
+            localStorage.setItem('livingDex.rules',JSON.stringify({shiny:false}));
+            localStorage.setItem('livingDex.trainers',JSON.stringify([{name:'Test',id:'00123'}]));
+          });
+          await page.reload();
+          await page.waitForSelector('#list .entry',{timeout:30000});
+          const before=await snapshot();
+          assert(before.every(v=>v!==null),'Nonempty storage fixtures missing');
+          for(const lang of ['fr','en','es','de','it','pt','pl','ja','ko','zh']){
+            await page.evaluate(lang=>{
+              document.querySelector('#languageOpen').click();
+              document.querySelector('#languageChoices button[lang="'+lang+'"]').click();
+              document.querySelector('#languageClose').click();
+            },lang);
+            assert(await page.evaluate(()=>window.livingDexLanguage())===lang,'Language selection: '+lang);
+            assert(JSON.stringify(await snapshot())===JSON.stringify(before),'Collection changed: '+lang);
+            console.log('Langue testée :',lang);
+          }
+          await page.reload();
+          await page.waitForSelector('#list .entry',{timeout:30000});
+          assert(await page.evaluate(()=>window.livingDexLanguage())==='zh','Language persistence');
+          assert(JSON.stringify(await snapshot())===JSON.stringify(before),'Collection changed after reload');
+          const legacy={version:1,data:{4:{obt:'captured',sex:'Mâle',trainerId:'00123'}},names:{}};
+          const messages=[];
+          page.on('dialog',async d=>{messages.push(d.type());await d.accept()});
+          await page.locator('#file').setInputFiles({name:'legacy.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(legacy))});
+          await page.waitForFunction(expected=>localStorage.getItem('livingDex.v1')===expected,JSON.stringify(legacy.data));
+          assert(messages.includes('confirm'),'Import confirmation missing');
+          const downloadPromise=page.waitForEvent('download');
+          await page.evaluate(()=>document.querySelector('#export').click());
+          const download=await downloadPromise;
+          const exported=JSON.parse(fs.readFileSync(await download.path(),'utf8'));
+          assert(exported.version===2,'Export version changed');
+          assert(JSON.stringify(exported.data)===JSON.stringify(legacy.data),'Export data mismatch');
+          assert(exported.rules&&exported.names,'Export fields missing');
+          console.log('Import historique et export JSON : OK');
           await browser.close();
           if(errors.length)throw Error(errors.join('\n'));
           JS
