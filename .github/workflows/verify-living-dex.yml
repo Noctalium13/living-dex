@@ -149,6 +149,11 @@ jobs:
           assert.equal(permanent(648,'scarlet').shiny,false);
           assert.equal(c(25,'lets-go-pikachu',0,'go').status,'Incompatible');
           assert.equal(r('sword','scarlet',25).status,'Conditionnel');
+          const checkForm=new Function('formList','current','activeForm','encounterRows',s.slice(s.indexOf('function transferCompatibility('),s.indexOf('function transferRoute('))+';return transferCompatibility')([{id:10001,key:'rattata-alola',transform:false},{id:10002,key:'rattata-mega',transform:true}],19,10001,[{version:'lets-go-pikachu'}]);
+          assert.equal(checkForm(19,'brilliant-diamond',10001).status,'Incompatible');
+          assert.equal(checkForm(19,'scarlet',10002).status,'Incompatible');
+          assert.equal(checkForm(19,'lets-go-pikachu',10001,'lets-go-eevee').status,'Conditionnel');
+          assert.equal(checkForm(19,'scarlet',10001).status,'Non vérifiée');
           JS
       - name: Tester la collection mobile et sa persistance
         run: |
