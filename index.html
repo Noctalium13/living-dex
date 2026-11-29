@@ -565,7 +565,7 @@ function acquisitionEvidence(n,game,rows,form=0){
  if(giftDonors[n+':'+game]||(starterSets[game]||[]).includes(n))add('Cadeau','Répertorié',giftDonors[n+':'+game]||'Cadeau en jeu ; conditions à vérifier.');
  if(n===151&&['lets-go-pikachu','lets-go-eevee','sword','shield'].includes(game))add('Accessoire officiel','Conditionnel','Poké Ball Plus contenant encore son Mew. Un seul retrait par accessoire, tous jeux compatibles confondus.','https://support.pokemon.com/hc/fr/articles/360001450383');
  const bonus=officialSaveBonus(n,game);if(bonus)add(bonus.type,'Conditionnel',bonus.detail,bonus.url);
- const permanent=permanentMythical(n,game);if(permanent&&!bonus&&!(n===151&&['lets-go-pikachu','lets-go-eevee','sword','shield'].includes(game))){add('Mission permanente','Conditionnel',permanent.detail);if(!permanent.shiny)add('Chromatique','Impossible par cette méthode','Cette rencontre fixe est verrouillée ; les autres provenances restent distinctes.');}
+ const permanent=permanentMythical(n,game);if(permanent&&!bonus&&!(n===151&&['lets-go-pikachu','lets-go-eevee','sword','shield'].includes(game))){add('Méthode permanente','Conditionnel',permanent.detail,permanent.url||'https://www.pokepedia.fr/');if(permanent.shiny===false)add('Chromatique','Impossible par cette méthode','Ce cadeau ou cette rencontre fixe est verrouillé ; les autres provenances restent distinctes.');if(permanent.shiny===true)add('Chromatique','Possible par cette méthode','La rencontre peut être chromatique, sous réserve des conditions de la version.');}
 
  if(bonus&&[151,385,491,492].includes(n))add('Chromatique','Impossible par cette méthode','Ce cadeau ou cette rencontre est shiny-lock ; une récompense HOME éventuelle reste une méthode distincte.');
  if(bonus&&n===493)add('Chromatique','Possible','La rencontre d’Arceus aux Colonnes Lances peut être chromatique.');
@@ -581,8 +581,9 @@ function acquisitionEvidence(n,game,rows,form=0){
  if(!form&&homeReward(n))out.push(homeReward(n));
  if(!form&&n===801&&['sun','moon','ultra-sun','ultra-moon'].includes(game))add('Précision régionale','Conditionnel','Utiliser uniquement le QR Code officiel compatible avec la région de la console.');
 
- if(!out.some(e=>e.type!=='Récompense Pokémon HOME')&&!form&&confirmedGames.includes(game))add('Obtention indirecte','À vérifier','Version retenue par le calcul de disponibilité : consulter les prérequis d’évolution ou de cadeau ci-dessous. Ce résultat ne prouve pas une capture directe.');
- if(!out.some(e=>e.type!=='Récompense Pokémon HOME'))add('Obtention','Non confirmée','Les données disponibles ne prouvent ni une capture ni une évolution possible dans cette version.');
+ const nativeEvidence=()=>out.some(e=>['Rencontre','Échange interne','Cadeau ou œuf','Cadeau','Accessoire officiel','Méthode permanente','Obtention indirecte'].includes(e.type)||e.status==='Conditionnel'&&e.type!=='Précision régionale'&&e.type!=='Échange local');
+ if(!nativeEvidence()&&!form&&confirmedGames.includes(game))add('Obtention indirecte','À vérifier','Version retenue par le calcul de disponibilité : consulter les prérequis d’évolution ou de cadeau ci-dessous. Ce résultat ne prouve pas une capture directe.');
+ if(!nativeEvidence())add('Obtention','Non confirmée','Les données disponibles ne prouvent ni une capture ni une évolution possible dans cette version.');
  add('Transfert ou échange externe','Compatibilité non vérifiée','Vérifier la compatibilité exacte du jeu, de la forme et du service officiel. Un transfert ne change pas le jeu d’origine.');
  return out;
 }
