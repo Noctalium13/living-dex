@@ -1,10 +1,7 @@
 name: Vérification des évolutions
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - '.github/workflows/verify-evolutions.yml'
-      - 'index.html'
+  workflow_call:
 jobs:
   evolution:
     runs-on: ubuntu-latest
@@ -40,6 +37,10 @@ jobs:
           fs.writeFileSync('evolutions.json',JSON.stringify(rows,null,2));
           console.log(JSON.stringify(rows,null,2));
           await browser.close();
+          const issues=rows.filter(r=>r.status==='missing' || r.status==='source-error');
+          for(const r of issues) console.log('::warning::'+JSON.stringify(r));
+          if(rows.some(r=>r.status==='missing')) throw Error('Evolution absente');
+
           JS
       - uses: actions/upload-artifact@v4
         if: always()
