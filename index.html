@@ -887,6 +887,10 @@ async function pocketMetadata(c,lang){
  const key=lang+':'+pocketKey(c);if(pocketDetailCache.has(key))return pocketDetailCache.get(key);
  const promise=fetch('https://api.tcgdex.net/v2/'+lang+'/cards/'+encodeURIComponent(c.set+'-'+String(c.number).padStart(3,'0'))).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(d=>{if(String(d.localId).replace(/^0+/,'')!==String(c.number).replace(/^0+/,'')||d.set?.id!==c.set)throw Error('Card mismatch');return d}).catch(e=>{pocketDetailCache.delete(key);throw e});pocketDetailCache.set(key,promise);return promise;
 }
+function pocketDetailText(i){
+ const messages={fr:['Chargement des caractéristiques…','Caractéristiques indisponibles','Attaques et talents indisponibles','Illustration indisponible'],en:['Loading details…','Details unavailable','Attacks and abilities unavailable','Artwork unavailable'],es:['Cargando características…','Características no disponibles','Ataques y habilidades no disponibles','Imagen no disponible'],de:['Details werden geladen…','Details nicht verfügbar','Attacken und Fähigkeiten nicht verfügbar','Bild nicht verfügbar'],it:['Caricamento caratteristiche…','Caratteristiche non disponibili','Attacchi e abilità non disponibili','Immagine non disponibile'],pt:['Carregando características…','Características indisponíveis','Ataques e habilidades indisponíveis','Imagem indisponível'],pl:['Wczytywanie szczegółów…','Szczegóły niedostępne','Ataki i zdolności niedostępne','Ilustracja niedostępna'],ja:['詳細読込中…','詳細情報なし','ワザと特性の情報なし','画像なし'],ko:['상세 정보 로딩 중…','상세 정보 없음','공격 및 특성 정보 없음','이미지 없음'],zh:['載入詳細資料中…','詳細資料無法取得','招式與特性無法取得','圖片無法取得']};
+ return (messages[window.livingDexLanguage?.()||'fr']||messages.fr)[i];
+}
 async function pocketMetadataFallback(c,lang){
  const supported=['fr','en','de','es','it','pt','ja','ko','zh'];
  for(const candidate of new Set([supported.includes(lang)?lang:'fr','fr','en'])){
@@ -898,7 +902,7 @@ function pocketArtwork(img,c){
  const lang=window.livingDexLanguage?.()||'fr',supported=['fr','en','de','es','it','pt','ja','ko','zh'].includes(lang)?lang:'fr';
  const id=encodeURIComponent(c.set)+'/'+String(c.number).padStart(3,'0');
  const urls=[...new Set([supported,'fr','en'])].map(l=>'https://assets.tcgdex.net/'+l+'/tcgp/'+id+'/high.webp');
- let i=0;img.onerror=()=>{if(++i<urls.length)img.src=urls[i];else{img.onerror=null;pocketMetadataFallback(c,supported).then(d=>{if(typeof d.image!=='string'||!d.image.startsWith('https://assets.tcgdex.net/'))throw Error('Image unavailable');img.onerror=()=>{img.onerror=null;img.removeAttribute('src')};img.src=d.image+'/high.webp'}).catch(()=>{img.removeAttribute('src');img.alt=c.name+' — illustration indisponible'})}};img.src=urls[0];
+ let i=0;img.onerror=()=>{if(++i<urls.length)img.src=urls[i];else{img.onerror=null;pocketMetadataFallback(c,supported).then(d=>{if(typeof d.image!=='string'||!d.image.startsWith('https://assets.tcgdex.net/'))throw Error('Image unavailable');img.onerror=()=>{img.onerror=null;img.removeAttribute('src')};img.src=d.image+'/high.webp'}).catch(()=>{img.removeAttribute('src');img.alt=c.name+' — '+pocketDetailText(3)})}};img.src=urls[0];
 }
 function pocketKey(c){return c.set+':'+c.number}
 function pocketQuantity(c){return pocketOwned[pocketKey(c)]||0}
@@ -926,9 +930,9 @@ function showPocketDetail(c){
  const fact=(label,value)=>{if(value===undefined||value===null||value==='')return;const p=document.createElement('p');p.textContent=label+' : '+value;facts.append(p)};
  fact(ptxt("Extension"),pocketSets.find(s=>s.code===c.set)?.name[window.livingDexLanguage?.()||'fr']||c.set);fact(ptxt("Rareté"),pocketRarityLabel(c.rarity));fact(ptxt("Boosters"),c.packs?.join(' · ')||ptxt("Non renseignés"));fact(ptxt("Quantité possédée"),pocketQuantity(c));
  const lang=window.livingDexLanguage?.()||'fr';
- pocketMetadataFallback(c,lang).then(d=>{if(!facts.isConnected)return;for(const ability of Array.isArray(d.abilities)?d.abilities:[])fact(ability.name,ability.effect);for(const attack of Array.isArray(d.attacks)?d.attacks:[])fact(attack.name,[attack.damage,attack.effect].filter(v=>v!==undefined&&v!=='').join(' — '))}).catch(()=>{});
- const status=document.createElement('p');status.textContent='Chargement des caractéristiques…';facts.append(status);
- pocketExtra().then(map=>{if(!facts.isConnected)return;status.remove();const d=map.get(pocketKey(c));if(!d){fact('Caractéristiques','Non renseignées');return}for(const [key,label] of Object.entries({type:ptxt("Catégorie"),element:ptxt("Type"),stage:ptxt("Stade"),health:ptxt("PV"),retreatCost:ptxt("Coût de retraite"),weakness:ptxt("Faiblesse")}))fact(label,d[key])}).catch(()=>{if(facts.isConnected)status.textContent='Caractéristiques indisponibles'});
+ pocketMetadataFallback(c,lang).then(d=>{if(!facts.isConnected)return;for(const ability of Array.isArray(d.abilities)?d.abilities:[])fact(ability.name,ability.effect);for(const attack of Array.isArray(d.attacks)?d.attacks:[])fact(attack.name,[attack.damage,attack.effect].filter(v=>v!==undefined&&v!=='').join(' — '))}).catch(()=>{if(facts.isConnected){const p=document.createElement('p');p.textContent=pocketDetailText(2);facts.append(p)}});
+ const status=document.createElement('p');status.textContent=pocketDetailText(0);facts.append(status);
+ pocketExtra().then(map=>{if(!facts.isConnected)return;status.remove();const d=map.get(pocketKey(c));if(!d){fact(ptxt('Catégorie'),ptxt('Non renseignés'));return}for(const [key,label] of Object.entries({type:ptxt("Catégorie"),element:ptxt("Type"),stage:ptxt("Stade"),health:ptxt("PV"),retreatCost:ptxt("Coût de retraite"),weakness:ptxt("Faiblesse")}))fact(label,d[key])}).catch(()=>{if(facts.isConnected)status.textContent=pocketDetailText(1)});
 }
 function renderPocketCards(){
  const list=$('pocketList');list.replaceChildren();const back=document.createElement('button');back.textContent=ptxt("‹ Extensions");back.onclick=()=>{pocketSelected='';pocketPack='';++pocketRequest;renderPocketSets()};list.append(back);
