@@ -1,0 +1,47 @@
+name: Vérification des évolutions
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/verify-evolutions.yml'
+jobs:
+  evolution:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          python3 -m http.server 8765 &
+          node --input-type=module <<'JS'
+          import {chromium} from 'playwright';
+          import fs from 'node:fs';
+          const browser=await chromium.launch();
+          const page=await browser.newPage();
+          await page.goto('http://127.0.0.1:8765/');
+          const rows=await page.evaluate(async()=>{
+            const cases=[[106,'gold'],[107,'gold'],[237,'gold'],[134,'red'],[196,'gold'],[197,'silver'],[470,'diamond'],[471,'platinum'],[700,'x'],[266,'ruby'],[268,'ruby'],[350,'ruby'],[350,'sword'],[687,'x'],[869,'sword'],[862,'sword'],[899,'legends-arceus'],[900,'legends-arceus']];
+            const rows=[];
+            for(const [id,game] of cases){
+              const box=document.createElement('div');
+              document.body.append(box);
+              await evolutionGuide(id,game,box);
+              const detail=box.textContent;
+              rows.push({id,game,detail,status:!box.isConnected||!detail?'missing':/indisponibles/.test(detail)?'source-error':/à confirmer|à vérifier/.test(detail)?'review':'present'});
+              box.remove();
+            }
+            return rows;
+          });
+          fs.writeFileSync('evolutions.json',JSON.stringify(rows,null,2));
+          console.log(JSON.stringify(rows,null,2));
+          await browser.close();
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rapport-evolutions
+          path: evolutions.json
