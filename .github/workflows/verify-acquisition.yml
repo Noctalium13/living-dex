@@ -20,7 +20,7 @@ jobs:
           const start=s.indexOf('function officialSaveBonus(');
           const end=s.indexOf('function renderAcquisitionEvidence(',start);
           const f=new Function('const giftDonors={},starterSets={},confirmedGames=[];'+s.slice(start,end)+';return acquisitionEvidence')();
-          const cases=[[151,'brilliant-diamond','Cadeau permanent'],[385,'shining-pearl','Cadeau permanent'],[491,'legends-arceus','Mission permanente'],[151,'lets-go-pikachu','Accessoire officiel'],[151,'emerald','Distribution historique']];
+          const cases=[[151,'brilliant-diamond','Cadeau permanent'],[385,'shining-pearl','Cadeau permanent'],[491,'legends-arceus','Mission permanente'],[492,'legends-arceus','Mission permanente'],[151,'lets-go-pikachu','Accessoire officiel'],[151,'emerald','Distribution historique']];
           for(const [id,game,type] of cases){
             const result=f(id,game,[]);
             assert(result.some(x=>x.type===type),id+' '+game);
