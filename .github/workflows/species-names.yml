@@ -1,0 +1,29 @@
+name: Multilingual species catalog
+on:
+  push:
+    branches: [phase-7-resume]
+    paths:
+      - scripts/build-species-names.cjs
+      - .github/workflows/species-names.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/build-species-names.cjs
+      - run: |
+          node -e "const a=require('./data/species-names.json');if(Object.keys(a).length!==1025||a[6].fr!=='Dracaufeu'||a[6].en!=='Charizard'||a[6].de!=='Glurak')process.exit(1)"
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/species-names.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Generate multilingual species catalog"
+            git push origin HEAD:phase-7-resume
+          fi
