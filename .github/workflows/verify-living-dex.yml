@@ -44,8 +44,14 @@ jobs:
           JS
   acquisition:
     uses: ./.github/workflows/verify-acquisition.yml
+  covers:
+    uses: ./.github/workflows/verify-covers.yml
+  descriptions:
+    uses: ./.github/workflows/verify-descriptions.yml
+  evolutions:
+    uses: ./.github/workflows/verify-evolutions.yml
   deploy:
-    needs: [smoke, acquisition]
+    needs: [smoke, acquisition, covers, descriptions, evolutions]
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
