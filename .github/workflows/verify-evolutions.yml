@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - '.github/workflows/verify-evolutions.yml'
+      - 'index.html'
 jobs:
   evolution:
     runs-on: ubuntu-latest
