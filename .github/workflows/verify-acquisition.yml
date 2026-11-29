@@ -20,12 +20,13 @@ jobs:
           const start=s.indexOf('function officialSaveBonus(');
           const end=s.indexOf('function renderAcquisitionEvidence(',start);
           const f=new Function('const giftDonors={},starterSets={},confirmedGames=[];'+s.slice(start,end)+';return acquisitionEvidence')();
-          const cases=[[151,'brilliant-diamond','Cadeau permanent'],[385,'shining-pearl','Cadeau permanent'],[491,'legends-arceus','Mission permanente'],[492,'legends-arceus','Mission permanente'],[151,'lets-go-pikachu','Accessoire officiel'],[151,'emerald','Distribution historique']];
+          const cases=[[151,'brilliant-diamond','Cadeau permanent'],[385,'shining-pearl','Cadeau permanent'],[491,'legends-arceus','Mission permanente'],[492,'legends-arceus','Mission permanente'],[493,'brilliant-diamond','Mission permanente'],[491,'brilliant-diamond','Distribution historique'],[492,'shining-pearl','Distribution historique'],[490,'brilliant-diamond','Distribution historique'],[151,'lets-go-pikachu','Accessoire officiel'],[151,'emerald','Distribution historique']];
           for(const [id,game,type] of cases){
             const result=f(id,game,[]);
             assert(result.some(x=>x.type===type),id+' '+game);
             assert(!f(id,game,[],12345).some(x=>x.type===type));
             console.log(id,game,JSON.stringify(result));
           }
+          assert(f(491,'brilliant-diamond',[]).some(x=>x.status==='Expirée'));
           assert(!f(491,'red',[]).some(x=>x.type==='Mission permanente'));
           JS
