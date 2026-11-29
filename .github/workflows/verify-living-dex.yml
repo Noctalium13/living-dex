@@ -41,6 +41,25 @@ jobs:
             await page.waitForSelector('#shinyGuide h3');
             console.log('Fiche testée :',id);
           }
+          const assert=(condition,message)=>{if(!condition)throw Error(message)};
+          await page.evaluate(()=>{document.querySelector('#editor').style.display='none'});
+          const keys=['livingDex.v1','livingDex.rules','livingDex.trainers'];
+          const snapshot=()=>page.evaluate(keys=>keys.map(k=>localStorage.getItem(k)),keys);
+          const before=await snapshot();
+          for(const lang of ['fr','en','es','de','it','pt','pl','ja','ko','zh']){
+            await page.evaluate(lang=>{
+              document.querySelector('#languageOpen').click();
+              document.querySelector('#languageChoices button[lang="'+lang+'"]').click();
+              document.querySelector('#languageClose').click();
+            },lang);
+            assert(await page.evaluate(()=>window.livingDexLanguage())===lang,'Language selection: '+lang);
+            assert(JSON.stringify(await snapshot())===JSON.stringify(before),'Collection changed: '+lang);
+            console.log('Langue testée :',lang);
+          }
+          await page.reload();
+          await page.waitForSelector('#list .entry',{timeout:30000});
+          assert(await page.evaluate(()=>window.livingDexLanguage())==='zh','Language persistence');
+          assert(JSON.stringify(await snapshot())===JSON.stringify(before),'Collection changed after reload');
           await browser.close();
           if(errors.length)throw Error(errors.join('\n'));
           JS
