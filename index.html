@@ -686,11 +686,11 @@ const goalLimits=new Map();
 const goalSpeciesChains=new Map();
 function goalHistoricalEvent(n,v){if(!['brilliant-diamond','shining-pearl'].includes(v))return '';return ({491:'Carte Membre déjà reçue',492:'Lettre Chen déjà reçue',490:'Œuf de Manaphy déjà reçu'})[n]||''}
 function goalNeedsWork(n){const d=data[n]||{};const ids=Array.isArray(d.formIds)?d.formIds:[0,...Object.keys(d.forms||{}).map(Number)];const required=n===327?[0]:ids.filter(id=>!d.optionalFormIds?.includes(id));return (required.length?required:[0]).some(id=>{const record=id?d.forms?.[id]:d;return record?.obt!=='captured'||(rules.shiny&&record.shiny!=='yes')})}
-function paintGoals(v){const cached=goalCache.get(v);if(!cached)return;const {found,failures,indirect=new Set()}=cached,box=$('goalResults');
- const ids=Array.from({length:1025},(_,i)=>i+1).filter(n=>goalNeedsWork(n)&&(!rules.generation||allowedGenerationGame(n,v))&&(found.has(n)||indirect.has(n)||goalHistoricalEvent(n,v)||(starterSets[v]||[]).includes(n)||giftDonors[n+':'+v]||officialSaveBonus(n,v)));
+function paintGoals(v){const cached=goalCache.get(v);if(!cached)return;const {found,failures,indirect=new Set(),uncertain=new Set()}=cached,box=$('goalResults');
+ const ids=Array.from({length:1025},(_,i)=>i+1).filter(n=>goalNeedsWork(n)&&(!rules.generation||allowedGenerationGame(n,v))&&(found.has(n)||indirect.has(n)||uncertain.has(n)||goalHistoricalEvent(n,v)||(starterSets[v]||[]).includes(n)||giftDonors[n+':'+v]||officialSaveBonus(n,v)));
  box.replaceChildren();const p=document.createElement('p');p.textContent=ids.length+' espèces à compléter avec une méthode référencée ou conditionnelle. '+(failures?'Recherche partielle : '+failures+' erreurs. ':'')+(rules.shiny?'Règle chromatique active : disponibilité à confirmer pour chaque méthode. ':'')+'Évolutions, formes spécifiques et distributions non exhaustives.';box.append(p);
  const limit=goalLimits.get(v)||40;
- for(const n of ids.slice(0,limit)){const b=document.createElement('button');b.type='button';b.className='secondary';const method=goalHistoricalEvent(n,v)?'Distribution expirée · '+goalHistoricalEvent(n,v)+' uniquement ; alternative dans la fiche':found.has(n)?'Rencontre documentée':officialSaveBonus(n,v)?'Bonus conditionnel':(starterSets[v]||[]).includes(n)||giftDonors[n+':'+v]?'Cadeau ou starter':'Évolution documentée · prérequis à vérifier';const notes=rules.shiny?shinyEvidence(n,v):[];const suffix=' · '+method+(rules.shiny?(notes.length?' · Shiny : '+notes.join(' '):' · Shiny : disponibilité non confirmée'):'');b.textContent='#'+n+' '+(names[n]||'Pokémon')+suffix;b.onclick=()=>edit(n);box.append(b);if(!names[n])getName(n).then(name=>{if(b.isConnected)b.textContent='#'+n+' '+name+suffix})}
+ for(const n of ids.slice(0,limit)){const b=document.createElement('button');b.type='button';b.className='secondary';const method=goalHistoricalEvent(n,v)?'Distribution expirée · '+goalHistoricalEvent(n,v)+' uniquement ; alternative dans la fiche':found.has(n)?'Rencontre documentée':officialSaveBonus(n,v)?'Bonus conditionnel':(starterSets[v]||[]).includes(n)||giftDonors[n+':'+v]?'Cadeau ou starter':indirect.has(n)?'Évolution documentée · prérequis à vérifier':'Évolution possible · compatibilité de version non confirmée';const notes=rules.shiny?shinyEvidence(n,v):[];const suffix=' · '+method+(rules.shiny?(notes.length?' · Shiny : '+notes.join(' '):' · Shiny : disponibilité non confirmée'):'');b.textContent='#'+n+' '+(names[n]||'Pokémon')+suffix;b.onclick=()=>edit(n);box.append(b);if(!names[n])getName(n).then(name=>{if(b.isConnected)b.textContent='#'+n+' '+name+suffix})}
  if(ids.length>limit){const more=document.createElement('button');more.type='button';more.className='secondary';more.textContent='Afficher 40 objectifs supplémentaires ('+Math.min(limit,ids.length)+' / '+ids.length+')';more.onclick=()=>{goalLimits.set(v,limit+40);paintGoals(v)};box.append(more)}
 }
 function goalChoices(g){
@@ -706,14 +706,15 @@ async function loadGoals(v){
  const version=await guideFetch('https://pokeapi.co/api/v2/version/'+v);
  const group=await guideFetch(version.version_group.url);
  const areas=[...new Set((group.regions||[]).map(x=>x.url))];
- const regions=await Promise.all(areas.map(u=>guideFetch(u)));
+ let failures=0;
+ const regions=(await Promise.all(areas.map(async u=>{try{return await guideFetch(u)}catch(e){failures++;return null}}))).filter(Boolean);
  const locations=[...new Set(regions.flatMap(x=>x.locations.map(l=>l.url)))];
  const progress=(label,i,total)=>{if(token===goalToken)box.textContent=label+' '+Math.min(i,total)+' / '+total;};
- const found=new Set();let failures=0;
+ const found=new Set(),uncertain=new Set();
  for(let i=0;i<locations.length;i+=8){
  if(token!==goalToken)return;
  progress('Recherche des lieux :',i,locations.length);
- await Promise.all(locations.slice(i,i+8).map(async u=>{try{const l=await guideFetch(u);for(const a of l.areas){if(token!==goalToken)return;try{const d=await guideFetch(a.url);for(const p of d.pokemon_encounters)if(p.version_details.some(x=>x.version.name===v))found.add(Number(p.pokemon.url.split('/').filter(Boolean).pop()))}catch(e){failures++}}}catch(e){failures++}}));
+ await Promise.all(locations.slice(i,i+8).map(async u=>{try{const l=await guideFetch(u);for(const a of l.areas){if(token!==goalToken)return;try{const d=await guideFetch(a.url);for(const p of d.pokemon_encounters)if(p.version_details.some(x=>x.version.name===v)){const id=Number(p.pokemon.url.split('/').filter(Boolean).pop());if(id>=1&&id<=1025)found.add(id);else if(id>1025){try{const form=await guideFetch(p.pokemon.url);const species=Number(form.species.url.split('/').filter(Boolean).pop());if(species>=1&&species<=1025)found.add(species)}catch(e){failures++}}}}catch(e){failures++}}}catch(e){failures++}}));
  }
  if(token!==goalToken)return;
  const indirect=new Set();
@@ -730,10 +731,10 @@ async function loadGoals(v){
  for(let i=0;i<urls.length;i+=8){
  if(token!==goalToken)return;
  progress('Analyse des évolutions :',i,urls.length);
- await Promise.all(urls.slice(i,i+8).map(async u=>{try{const chain=await guideFetch(u);function index(node){const id=Number(node.species.url.split('/').filter(Boolean).pop());goalSpeciesChains.set(id,u);for(const child of node.evolves_to||[])index(child)}index(chain.chain);function visit(node,parentAvailable){const n=Number(node.species.url.split('/').filter(Boolean).pop());const possible=parentAvailable&&genOf(n)<=versionGroups.findIndex(g=>g.includes(v))+1&&node.evolution_details.some(d=>d.version_group?.name===gameGroup[v]);if(possible&&!roots.has(n))indirect.add(n);for(const child of node.evolves_to||[])visit(child,roots.has(n)||possible)}visit(chain.chain,false)}catch(e){failures++}}));
+ await Promise.all(urls.slice(i,i+8).map(async u=>{try{const chain=await guideFetch(u);function index(node){const id=Number(node.species.url.split('/').filter(Boolean).pop());goalSpeciesChains.set(id,u);for(const child of node.evolves_to||[])index(child)}index(chain.chain);function visit(node,parentAvailable,parentUncertain=false){const n=Number(node.species.url.split('/').filter(Boolean).pop());const eligible=genOf(n)<=versionGroups.findIndex(g=>g.includes(v))+1;const details=node.evolution_details||[];const specific=details.some(d=>d.version_group?.name===gameGroup[v]);const generic=details.some(d=>!d.version_group);const possible=parentAvailable&&eligible&&specific;const maybe=eligible&&((parentAvailable&&generic)||(parentUncertain&&(specific||generic)));if(possible&&!roots.has(n))indirect.add(n);else if(maybe&&!roots.has(n))uncertain.add(n);for(const child of node.evolves_to||[])visit(child,roots.has(n)||possible,!roots.has(n)&&!possible&&maybe)}visit(chain.chain,false)}catch(e){failures++}}));
  }
  if(token!==goalToken)return;
- goalCache.set(v,{found,failures,indirect});paintGoals(v);
+ goalCache.set(v,{found,failures,indirect,uncertain});paintGoals(v);
  }catch(e){if(token===goalToken)box.textContent='Données indisponibles. Réessayez en sélectionnant le jeu.'}
 }
 for(let g=1;g<=9;g++){const b=document.createElement('button');b.type='button';b.className='secondary';b.textContent='Gén. '+g;b.onclick=()=>{goalToken++;goalGame='';$('goalResults').replaceChildren();goalChoices(g)};$('goalGenerations').append(b)}
