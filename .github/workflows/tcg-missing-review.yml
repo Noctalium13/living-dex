@@ -1,0 +1,27 @@
+name: TCG missing card review
+on:
+  workflow_dispatch:
+  push:
+    branches: [phase-10]
+    paths:
+      - scripts/build-tcg-missing-review.cjs
+      - .github/workflows/tcg-missing-review.yml
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/reconcile-tcg-sets.cjs
+      - run: node scripts/reconcile-tcg-cards.cjs
+      - run: node scripts/build-tcg-missing-review.cjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tcg-missing-review
+          path: data/tcg-missing-review.json
+          if-no-files-found: error
