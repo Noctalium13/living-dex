@@ -537,6 +537,15 @@ function officialSaveBonus(n,game){
  if(n===491&&game==='legends-arceus')return {type:'Mission permanente',detail:'Sauvegarde Diamant Étincelant ou Perle Scintillante sur la Switch ; mission de recherche à Rusti-Cité après la fin du jeu.',url:'https://legends.arceus.pokemon.com/fr-be/shop/bonus-3/'};
  return null;
 }
+function permanentMythical(n,game){
+ const entries=[
+ {n:490,games:['legends-arceus'],detail:'La légende de la mer : mission secondaire 66, avec Mustébouée, Babimanta et Qwilpik dans l’équipe. Rencontre de Manaphy dans le Creux du Cap.',shiny:false},
+ {n:489,games:['legends-arceus'],detail:'La légende de la mer : rencontre de Phione dans le Creux du Cap après les prérequis de la mission 66.',shiny:false},
+ {n:493,games:['legends-arceus'],detail:'Terminer les missions principales et rencontrer les espèces requises du Pokédex de Hisui, puis jouer de la Flûte Azur au Temple de Sinnoh.',shiny:false},
+ {n:647,games:['sword','shield'],detail:'Extension Les terres enneigées de la Couronne : après les trois Lames de la Justice, préparer un curry sur l’îlot du lac Ballimere avec ces trois Pokémon dans l’équipe.',shiny:false}
+ ];
+ return entries.find(e=>e.n===n&&e.games.includes(game))||null;
+}
 function acquisitionEvidence(n,game,rows,form=0){
  const out=[];const add=(type,status,detail,url)=>out.push({type,status,detail,url});
  if(rows.some(r=>r.details.some(d=>!['gift','gift-egg','trade'].includes(d.method.name))))add('Rencontre','Répertoriée','Conditions et lieux selon PokéAPI ; vérifier les éventuels prérequis.');
@@ -546,6 +555,8 @@ function acquisitionEvidence(n,game,rows,form=0){
  if(giftDonors[n+':'+game]||(starterSets[game]||[]).includes(n))add('Cadeau','Répertorié',giftDonors[n+':'+game]||'Cadeau en jeu ; conditions à vérifier.');
  if(n===151&&['lets-go-pikachu','lets-go-eevee','sword','shield'].includes(game))add('Accessoire officiel','Conditionnel','Poké Ball Plus contenant encore son Mew. Un seul retrait par accessoire, tous jeux compatibles confondus.','https://support.pokemon.com/hc/fr/articles/360001450383');
  const bonus=officialSaveBonus(n,game);if(bonus)add(bonus.type,'Conditionnel',bonus.detail,bonus.url);
+ const permanent=permanentMythical(n,game);if(permanent){add('Mission permanente','Conditionnel',permanent.detail);if(!permanent.shiny)add('Chromatique','Impossible par cette méthode','Cette rencontre fixe est verrouillée ; les autres provenances restent distinctes.');}
+
  if(bonus&&[151,385,491,492].includes(n))add('Chromatique','Impossible par cette méthode','Ce cadeau ou cette rencontre est shiny-lock ; une récompense HOME éventuelle reste une méthode distincte.');
  if(bonus&&n===493)add('Chromatique','Possible','La rencontre d’Arceus aux Colonnes Lances peut être chromatique.');
  if(n===151&&['lets-go-pikachu','lets-go-eevee','sword','shield'].includes(game))add('Chromatique','Impossible par cette méthode','Le Mew de la Poké Ball Plus est shiny-lock.');
@@ -748,13 +759,13 @@ function goalHomeRewards(v){
  return Object.keys(games).map(Number).filter(n=>games[n].includes(v)&&goalNeedsWork(n)&&homeReward(n));
 }
 function paintGoals(v){const cached=goalCache.get(v);if(!cached)return;const {found,failures,indirect=new Set(),uncertain=new Set()}=cached,box=$('goalResults');
- const ids=Array.from({length:1025},(_,i)=>i+1).filter(n=>goalNeedsWork(n)&&(!rules.generation||allowedGenerationGame(n,v))&&(found.has(n)||indirect.has(n)||uncertain.has(n)||goalHistoricalEvent(n,v)||(starterSets[v]||[]).includes(n)||giftDonors[n+':'+v]||officialSaveBonus(n,v)));
+ const ids=Array.from({length:1025},(_,i)=>i+1).filter(n=>goalNeedsWork(n)&&(!rules.generation||allowedGenerationGame(n,v))&&(found.has(n)||indirect.has(n)||uncertain.has(n)||goalHistoricalEvent(n,v)||(starterSets[v]||[]).includes(n)||giftDonors[n+':'+v]||officialSaveBonus(n,v)||permanentMythical(n,v)));
  box.replaceChildren();const p=document.createElement('p');p.textContent=ids.length+' espèces à compléter avec une méthode référencée ou conditionnelle. '+(failures?'Recherche partielle : '+failures+' erreurs. ':'')+(rules.shiny?'Règle chromatique active : disponibilité à confirmer pour chaque méthode. ':'')+'Évolutions, formes spécifiques et distributions non exhaustives.';box.append(p);
  const rewards=goalHomeRewards(v);
  if(rewards.length){const h=document.createElement('h4');h.textContent='Récompenses HOME liées à ces jeux (hors obtention native)';box.append(h);
  for(const n of rewards){const reward=homeReward(n),b=document.createElement('button');b.type='button';b.className='secondary';b.textContent='#'+n+' '+(names[n]||'Pokémon')+' · '+reward.status;b.onclick=()=>edit(n);box.append(b);const detail=document.createElement('p');detail.textContent=reward.detail+(rules.generation?' Attention : provenance HOME, conformité à la règle de génération non garantie.':'');box.append(detail)}}
  const limit=goalLimits.get(v)||40;
- for(const n of ids.slice(0,limit)){const b=document.createElement('button');b.type='button';b.className='secondary';const method=goalHistoricalEvent(n,v)?'Distribution expirée · '+goalHistoricalEvent(n,v)+' uniquement ; alternative dans la fiche':found.has(n)?'Rencontre documentée':officialSaveBonus(n,v)?'Bonus conditionnel':(starterSets[v]||[]).includes(n)||giftDonors[n+':'+v]?'Cadeau ou starter':indirect.has(n)?'Évolution documentée · prérequis à vérifier':'Évolution possible · compatibilité de version non confirmée';const notes=rules.shiny?shinyEvidence(n,v):[];const suffix=' · '+method+(rules.shiny?(notes.length?' · Shiny : '+notes.join(' '):' · Shiny : disponibilité non confirmée'):'');b.textContent='#'+n+' '+(names[n]||'Pokémon')+suffix;b.onclick=()=>edit(n);box.append(b);if(!names[n])getName(n).then(name=>{if(b.isConnected)b.textContent='#'+n+' '+name+suffix})}
+ for(const n of ids.slice(0,limit)){const b=document.createElement('button');b.type='button';b.className='secondary';const method=goalHistoricalEvent(n,v)?'Distribution expirée · '+goalHistoricalEvent(n,v)+' uniquement ; alternative dans la fiche':found.has(n)?'Rencontre documentée':officialSaveBonus(n,v)||permanentMythical(n,v)?'Mission ou bonus conditionnel':(starterSets[v]||[]).includes(n)||giftDonors[n+':'+v]?'Cadeau ou starter':indirect.has(n)?'Évolution documentée · prérequis à vérifier':'Évolution possible · compatibilité de version non confirmée';const notes=rules.shiny?shinyEvidence(n,v):[];const suffix=' · '+method+(rules.shiny?(notes.length?' · Shiny : '+notes.join(' '):' · Shiny : disponibilité non confirmée'):'');b.textContent='#'+n+' '+(names[n]||'Pokémon')+suffix;b.onclick=()=>edit(n);box.append(b);if(!names[n])getName(n).then(name=>{if(b.isConnected)b.textContent='#'+n+' '+name+suffix})}
  if(ids.length>limit){const more=document.createElement('button');more.type='button';more.className='secondary';more.textContent='Afficher 40 objectifs supplémentaires ('+Math.min(limit,ids.length)+' / '+ids.length+')';more.onclick=()=>{goalLimits.set(v,limit+40);paintGoals(v)};box.append(more)}
 }
 function goalChoices(g){
