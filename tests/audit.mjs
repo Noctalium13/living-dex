@@ -16,6 +16,8 @@ async function check(){
  await page.evaluate(()=>setSheetTab('obtain'));
  try{await page.waitForFunction(()=>!document.querySelector('#encResults').textContent.startsWith('Recherche'),null,{timeout:25000})}catch{add('error','obtention','Délai dépassé')}
  const enc=await page.locator('#encResults').textContent();
+ const covers=await page.locator('#encGame img').evaluateAll(async imgs=>Promise.all(imgs.map(async img=>{try{await Promise.race([img.decode(),new Promise((_,reject)=>setTimeout(()=>reject(Error()),10000))]);return {loaded:img.naturalWidth>0,lang:img.dataset.coverLanguage||'unknown',game:img.closest('button')?.textContent}}catch{return {loaded:false,game:img.closest('button')?.textContent}}})));
+ for(const c of covers)if(!c.loaded)add('warning','jaquette',c.game+' : image non chargée');else if(c.lang!=='fr')add('review','jaquette',c.game+' : langue non certifiée');
  if(/Impossible de charger/.test(enc))add('error','obtention',enc);
  else if(/Aucune méthode vérifiée|Aucune rencontre/.test(enc))add('review','obtention',enc.slice(0,400));
  await page.evaluate(()=>setSheetTab('shiny'));
@@ -31,7 +33,7 @@ for(id=start;id<=end;id++){
  if(!s){add('error','source','Espèce inaccessible');continue}
  if(!s.names.some(x=>x.language.name==='fr'))add('warning','nom','Nom français absent');
  const missing=await page.evaluate(s=>versionGroups.flat().filter(v=>versionGroups.findIndex(g=>g.includes(v))+1>=genOf(s.id)&&!s.flavor_text_entries.some(e=>e.language.name==='fr'&&e.version.name===v)),s);
- for(const v of missing)add('review','description',v+' : texte absent de PokéAPI ; disponibilité et source historique à vérifier');
+ const historical=await page.evaluate(async ({s,missing})=>{const name=s.names.find(x=>x.language.name==='fr')?.name;if(!name)return [];return Promise.all(missing.map(async v=>{const g=versionGroups.findIndex(x=>x.includes(v))+1;try{return {v,found:!!await historicalDescription(name+'/Génération '+g,v)}}catch{return {v,found:false,unreachable:true}}}))},{s,missing});for(const h of historical)if(!h.found)add('review','description',h.v+(h.unreachable?' : source historique inaccessible':' : texte non confirmé'));
  await page.evaluate(async n=>{edit(n);await loadForms(n)},id);
  await check();
  const forms=await page.evaluate(()=>formList.map(f=>({id:f.id,label:f.label})));
