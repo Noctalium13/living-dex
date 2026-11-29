@@ -252,14 +252,25 @@ function historicalVersionMatch(label,v){
  const aliases={red:['rouge','rouge et bleu'],blue:['bleu','rouge et bleu'],yellow:['jaune'],gold:['or','or et argent'],silver:['argent','or et argent'],crystal:['cristal'],ruby:['rubis','rubis et saphir'],sapphire:['saphir','rubis et saphir'],emerald:['emeraude'],'firered':['rouge feu','rouge feu et vert feuille'],'leafgreen':['vert feuille','rouge feu et vert feuille'],diamond:['diamant','diamant et perle'],pearl:['perle','diamant et perle'],platinum:['platine'],heartgold:['or heartgold','or heartgold et argent soulsilver'],soulsilver:['argent soulsilver','or heartgold et argent soulsilver'],black:['noir','noir et blanc'],white:['blanc','noir et blanc'],'black-2':['noir 2','noir 2 et blanc 2'],'white-2':['blanc 2','noir 2 et blanc 2'],x:['x','x et y'],y:['y','x et y'],'omega-ruby':['rubis omega','rubis omega et saphir alpha'],'alpha-sapphire':['saphir alpha','rubis omega et saphir alpha'],sun:['soleil','soleil et lune'],moon:['lune','soleil et lune'],'ultra-sun':['ultra soleil','ultra soleil et ultra lune'],'ultra-moon':['ultra lune','ultra soleil et ultra lune'],sword:['epee','epee et bouclier'],shield:['bouclier','epee et bouclier'],scarlet:['ecarlate','ecarlate et violet'],violet:['violet','ecarlate et violet']};
  return (aliases[v]||[norm(explorerGames[v]||v).replace(/^pokemon /,'')]).includes(clean);
 }
+const historicalDocuments=new Map();
 async function historicalDescription(page,v){
- if(!historicalPages.has(page)){const url='https://www.pokepedia.fr/api.php?origin=*&action=parse&format=json&prop=text&redirects=1&disableeditsection=1&page='+encodeURIComponent(page);historicalPages.set(page,guideFetch(url))}
- let j;try{j=await historicalPages.get(page)}catch(e){historicalPages.delete(page);throw e}
- const doc=new DOMParser().parseFromString(j.parse?.text?.['*']||'','text/html');
- const heading=[...doc.querySelectorAll('h2,h3')].find(h=>/descriptions? du pokédex/i.test(h.textContent));
- if(!heading)return null;
+ if(!historicalDocuments.has(page)){
+ const pending=(async()=>{const url='https://www.pokepedia.fr/api.php?origin=*&action=parse&format=json&prop=text&redirects=1&disableeditsection=1&page='+encodeURIComponent(page);const j=await guideFetch(url);return new DOMParser().parseFromString(j.parse?.text?.['*']||'','text/html')})();
+ historicalDocuments.set(page,pending);pending.catch(()=>historicalDocuments.delete(page));
+ }
+ const doc=await historicalDocuments.get(page);
+ for(const heading of doc.querySelectorAll('h2,h3,h4')){
+ if(!/descriptions? du pokédex/i.test(heading.textContent))continue;
  const walker=doc.createTreeWalker(doc.body,1);walker.currentNode=heading;
- let node;while(node=walker.nextNode()){if(/^H[12]$/.test(node.tagName))break;if(node.tagName!=='DT')continue;const labels=[node.textContent,...Array.from(node.querySelectorAll('a'),a=>a.textContent)];if(!labels.some(t=>historicalVersionMatch(t,v)))continue;let dd=node.nextElementSibling;if(dd?.tagName==='DD')return dd.textContent.trim()}
+ let node;while(node=walker.nextNode()){
+ if(/^H[1-6]$/.test(node.tagName)&&Number(node.tagName[1])<=Number(heading.tagName[1]))break;
+ if(node.tagName!=='DT')continue;
+ const labels=[node.textContent,...Array.from(node.querySelectorAll('a'),a=>a.textContent)];
+ if(!labels.some(t=>historicalVersionMatch(t,v)))continue;
+ let dd=node.nextElementSibling;while(dd?.tagName==='DT')dd=dd.nextElementSibling;
+ if(dd?.tagName==='DD'&&dd.textContent.trim())return dd.textContent.trim();
+ }
+ }
  return null;
 }
 async function loadGeneral(n){
