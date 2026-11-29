@@ -1,0 +1,298 @@
+{
+  "version": 1,
+  "scope": "Catalogue initial des jeux principaux physiques en français ; éditions et consoles spéciales à compléter.",
+  "platforms": [
+    {
+      "id": "gb",
+      "name": "Game Boy"
+    },
+    {
+      "id": "gbc",
+      "name": "Game Boy Color"
+    },
+    {
+      "id": "gba",
+      "name": "Game Boy Advance"
+    },
+    {
+      "id": "nds",
+      "name": "Nintendo DS"
+    },
+    {
+      "id": "3ds",
+      "name": "Nintendo 3DS"
+    },
+    {
+      "id": "switch",
+      "name": "Nintendo Switch"
+    }
+  ],
+  "games": [
+    {
+      "id": "gb-1",
+      "name": "Rouge",
+      "platform": "gb",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "gb-2",
+      "name": "Bleu",
+      "platform": "gb",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "gb-3",
+      "name": "Jaune",
+      "platform": "gb",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "gbc-1",
+      "name": "Or",
+      "platform": "gbc",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "gbc-2",
+      "name": "Argent",
+      "platform": "gbc",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "gbc-3",
+      "name": "Cristal",
+      "platform": "gbc",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "gba-1",
+      "name": "Rubis",
+      "platform": "gba",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "gba-2",
+      "name": "Saphir",
+      "platform": "gba",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "gba-3",
+      "name": "Émeraude",
+      "platform": "gba",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "gba-4",
+      "name": "Rouge Feu",
+      "platform": "gba",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "gba-5",
+      "name": "Vert Feuille",
+      "platform": "gba",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "nds-1",
+      "name": "Diamant",
+      "platform": "nds",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "nds-2",
+      "name": "Perle",
+      "platform": "nds",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "nds-3",
+      "name": "Platine",
+      "platform": "nds",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "nds-4",
+      "name": "Or HeartGold",
+      "platform": "nds",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "nds-5",
+      "name": "Argent SoulSilver",
+      "platform": "nds",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "nds-6",
+      "name": "Noir",
+      "platform": "nds",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "nds-7",
+      "name": "Blanc",
+      "platform": "nds",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "nds-8",
+      "name": "Noir 2",
+      "platform": "nds",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "nds-9",
+      "name": "Blanc 2",
+      "platform": "nds",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "3ds-1",
+      "name": "X",
+      "platform": "3ds",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "3ds-2",
+      "name": "Y",
+      "platform": "3ds",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "3ds-3",
+      "name": "Rubis Oméga",
+      "platform": "3ds",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "3ds-4",
+      "name": "Saphir Alpha",
+      "platform": "3ds",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "3ds-5",
+      "name": "Soleil",
+      "platform": "3ds",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "3ds-6",
+      "name": "Lune",
+      "platform": "3ds",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "3ds-7",
+      "name": "Ultra-Soleil",
+      "platform": "3ds",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "3ds-8",
+      "name": "Ultra-Lune",
+      "platform": "3ds",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "switch-1",
+      "name": "Let's Go, Pikachu",
+      "platform": "switch",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "switch-2",
+      "name": "Let's Go, Évoli",
+      "platform": "switch",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "switch-3",
+      "name": "Épée",
+      "platform": "switch",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "switch-4",
+      "name": "Bouclier",
+      "platform": "switch",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "switch-5",
+      "name": "Diamant Étincelant",
+      "platform": "switch",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "switch-6",
+      "name": "Perle Scintillante",
+      "platform": "switch",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "switch-7",
+      "name": "Légendes Pokémon : Arceus",
+      "platform": "switch",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "switch-8",
+      "name": "Écarlate",
+      "platform": "switch",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "switch-9",
+      "name": "Violet",
+      "platform": "switch",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "switch-10",
+      "name": "Légendes Pokémon : Z-A",
+      "platform": "switch",
+      "region": "EUR",
+      "language": "fr"
+    }
+  ]
+}
