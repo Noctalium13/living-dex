@@ -511,6 +511,8 @@ function draw(){body.replaceChildren();const g=versionGroups.findIndex(x=>x.incl
 function selectGen(g){generation=g;versions.replaceChildren();const gs=games.filter(v=>versionGroups[g-1].includes(v));if(!gs.includes(game))game=gs[0];for(const v of gs){const b=shinyEl('button',explorerGames[v]||v,'secondary');b.type='button';b.dataset.game=v;b.onclick=()=>{game=v;draw()};versions.append(b)}for(const b of choices.children)b.setAttribute('aria-pressed',String(Number(b.dataset.gen)===g));draw()}
 for(let g=1;g<=9;g++){if(!games.some(v=>versionGroups[g-1].includes(v)))continue;const b=shinyEl('button','Gén. '+g,'secondary');b.type='button';b.dataset.gen=g;b.onclick=()=>selectGen(g);choices.append(b)}if(game)selectGen(generation)}
 function officialSaveBonus(n,game){
+ if(n===493&&['brilliant-diamond','shining-pearl'].includes(game))return {type:'Mission permanente',detail:'Version 1.3.0 ou ultérieure, sauvegarde Légendes Arceus avec toutes les missions principales terminées, Ligue et Pokédex national obtenus. Récupérer la Flûte Azur dans sa chambre puis rejoindre les Colonnes Lances.',url:'https://www.nintendo.com/us/whatsnew/mythical-pokemon-coming-to-pokemon-brilliant-diamond-and-shining/'};
+
  if(n===492&&game==='legends-arceus')return {type:'Mission permanente',detail:'Sauvegarde Épée ou Bouclier sur la même Switch ; mission de recherche à Rusti-Cité après la fin du jeu. Rencontre de Shaymin Forme Terrestre.',url:'https://legends.arceus.pokemon.com/fr-be/shop/bonus-3/'};
 
  if([151,385].includes(n)&&['brilliant-diamond','shining-pearl'].includes(game))return {type:'Cadeau permanent',detail:(n===151?'Sauvegarde Let’s Go ; parler à la Mondaine':'Sauvegarde Épée ou Bouclier ; parler au Gentleman')+' dans le champ de fleurs au sud-ouest de Floraville. Un exemplaire par partie.',url:'https://diamondpearl.pokemon.com/fr-fr/shop/other-games-bonus/'};
@@ -526,6 +528,10 @@ function acquisitionEvidence(n,game,rows,form=0){
  if(giftDonors[n+':'+game]||(starterSets[game]||[]).includes(n))add('Cadeau','Répertorié',giftDonors[n+':'+game]||'Cadeau en jeu ; conditions à vérifier.');
  if(n===151&&['lets-go-pikachu','lets-go-eevee','sword','shield'].includes(game))add('Accessoire officiel','Conditionnel','Poké Ball Plus contenant encore son Mew. Un seul retrait par accessoire, tous jeux compatibles confondus.','https://support.pokemon.com/hc/fr/articles/360001450383');
  const bonus=officialSaveBonus(n,game);if(bonus)add(bonus.type,'Conditionnel',bonus.detail,bonus.url);
+ if(['brilliant-diamond','shining-pearl'].includes(game)){
+ const event={491:['Carte Membre','1er au 30 avril 2022'],492:['Lettre Chen','27 février au 27 mars 2022'],490:['Œuf de Manaphy','19 novembre 2021 au 21 février 2022']}[n];
+ if(event)add('Distribution historique','Expirée',event[0]+' : '+event[1]+'. Plus de retrait officiel de cette distribution. '+(n===490?'Un œuf déjà reçu peut encore éclore.':'Si l’objet a été reçu légitimement, la rencontre reste possible sous les conditions du jeu.'),'https://www.serebii.net/brilliantdiamondshiningpearl/internetevents.shtml');
+ }
  if(n===151&&game==='emerald'){add('Distribution historique','Non disponible sur cartouche française','La Vieillecarte ne constitue pas une distribution officielle française.');add('Échange local','Conditionnel','Échanger avec une cartouche compatible contenant un Mew authentique et échangeable. Le Pokémon conserve sa provenance.');}
  }
  if(!out.length&&!form&&confirmedGames.includes(game))add('Obtention indirecte','À vérifier','Version retenue par le calcul de disponibilité : consulter les prérequis d’évolution ou de cadeau ci-dessous. Ce résultat ne prouve pas une capture directe.');
