@@ -554,7 +554,9 @@ function permanentMythical(n,game){
  {n:493,games:['legends-arceus'],detail:'Terminer les missions principales et rencontrer les espèces requises du Pokédex de Hisui, puis jouer de la Flûte Azur au Temple de Sinnoh.',shiny:false},
  {n:647,games:['sword','shield'],detail:'Extension Les terres enneigées de la Couronne : après les trois Lames de la Justice, préparer un curry sur l’îlot du lac de Ballimere avec ces trois Pokémon dans l’équipe.',shiny:false}
  ];
- return entries.find(e=>e.n===n&&e.games.includes(game))||null;
+ const entry=entries.find(e=>e.n===n&&e.games.includes(game));
+ const articles={151:'Mew',251:'Celebi',385:'Jirachi',386:'Deoxys',489:'Phione',490:'Manaphy',493:'Arceus',647:'Keldeo',648:'Meloetta',801:'Magearna',891:'Wushours'};
+ return entry?{...entry,url:'https://www.pokepedia.fr/'+articles[n]}:null;
 }
 function acquisitionEvidence(n,game,rows,form=0){
  const out=[];const add=(type,status,detail,url)=>out.push({type,status,detail,url});
