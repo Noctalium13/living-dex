@@ -2,10 +2,6 @@ name: Vérification des méthodes d'obtention
 on:
   workflow_dispatch:
   workflow_call:
-  push:
-    paths:
-      - '.github/workflows/verify-acquisition.yml'
-      - 'index.html'
 jobs:
   acquisition:
     runs-on: ubuntu-latest
