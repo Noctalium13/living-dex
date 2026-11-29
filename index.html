@@ -511,6 +511,8 @@ function draw(){body.replaceChildren();const g=versionGroups.findIndex(x=>x.incl
 function selectGen(g){generation=g;versions.replaceChildren();const gs=games.filter(v=>versionGroups[g-1].includes(v));if(!gs.includes(game))game=gs[0];for(const v of gs){const b=shinyEl('button',explorerGames[v]||v,'secondary');b.type='button';b.dataset.game=v;b.onclick=()=>{game=v;draw()};versions.append(b)}for(const b of choices.children)b.setAttribute('aria-pressed',String(Number(b.dataset.gen)===g));draw()}
 for(let g=1;g<=9;g++){if(!games.some(v=>versionGroups[g-1].includes(v)))continue;const b=shinyEl('button','Gén. '+g,'secondary');b.type='button';b.dataset.gen=g;b.onclick=()=>selectGen(g);choices.append(b)}if(game)selectGen(generation)}
 function officialSaveBonus(n,game){
+ if(n===492&&game==='legends-arceus')return {type:'Mission permanente',detail:'Sauvegarde Épée ou Bouclier sur la même Switch ; mission de recherche à Rusti-Cité après la fin du jeu. Rencontre de Shaymin Forme Terrestre.',url:'https://legends.arceus.pokemon.com/fr-be/shop/bonus-3/'};
+
  if([151,385].includes(n)&&['brilliant-diamond','shining-pearl'].includes(game))return {type:'Cadeau permanent',detail:(n===151?'Sauvegarde Let’s Go ; parler à la Mondaine':'Sauvegarde Épée ou Bouclier ; parler au Gentleman')+' dans le champ de fleurs au sud-ouest de Floraville. Un exemplaire par partie.',url:'https://diamondpearl.pokemon.com/fr-fr/shop/other-games-bonus/'};
  if(n===491&&game==='legends-arceus')return {type:'Mission permanente',detail:'Sauvegarde Diamant Étincelant ou Perle Scintillante sur la Switch ; mission de recherche à Rusti-Cité après la fin du jeu.',url:'https://legends.arceus.pokemon.com/fr-be/shop/bonus-3/'};
  return null;
