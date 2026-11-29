@@ -613,12 +613,16 @@ function transferCompatibility(n,game,form=0,origin='',viaOtherGame=false){
  if(game==='legends-arceus'&&n>905)return result('Incompatible','Espèce introduite après Légendes Arceus.');
  if(['sword','shield'].includes(game)&&n>898)return result('Incompatible','Espèce introduite après Épée et Bouclier.');
  if(form){
+ const selected=typeof formList!=='undefined'&&typeof current!=='undefined'&&current===n?formList.find(x=>x.id===form):null;
+ if(selected?.transform)return result('Incompatible','Transformation temporaire : transférer le Pokémon sous sa forme permanente, pas sous cette transformation.');
+ if(sinnoh.includes(game)&&selected&&/-(alola|galar|hisui|paldea)(-|$)/.test(selected.key))return result('Incompatible','Les formes régionales alternatives ne sont pas prises en charge dans ces remakes.');
+ if(lets.includes(game)&&selected&&/-(galar|hisui|paldea)(-|$)/.test(selected.key))return result('Incompatible','Cette forme régionale est postérieure à Let’s Go.');
  // Form IDs alone do not establish transferability; resolve the exact variety before drawing conclusions.
  return result('Non vérifiée','Forme alternative sélectionnée (identifiant '+form+'). Vérifier sa disponibilité exacte et ses restrictions dans HOME ; une compatibilité de l’espèce de base ne suffit pas.');
  }
  if(lets.includes(game)&&lets.includes(origin)&&!viaOtherGame)return result('Conditionnel','Espèce de base admissible ; retour possible si le Pokémon est bien issu de Let’s Go et n’a jamais rejoint un autre jeu Switch.');
  const documented={ 'sword':[151,25,647], 'shield':[151,25,647], 'brilliant-diamond':[151,385,493,25], 'shining-pearl':[151,385,493,25], 'legends-arceus':[489,490,491,492,493,25], 'scarlet':[25,906,909,912], 'violet':[25,906,909,912] };
- if(documented[game]?.includes(n))return result('Conditionnel','Espèce de base présente dans ce jeu ; vérifier les restrictions de provenance, notamment les légendaires et fabuleux issus de GO, ainsi que l’état individuel dans HOME.');
+ if(documented[game]?.includes(n)||(typeof current!=='undefined'&&current===n&&typeof encounterRows!=='undefined'&&typeof activeForm!=='undefined'&&!activeForm&&encounterRows.some(r=>r.version===game)))return result('Conditionnel','Espèce de base présente dans ce jeu ; vérifier les restrictions de provenance, notamment les légendaires et fabuleux issus de GO, ainsi que l’état individuel dans HOME.');
  return result('Non vérifiée','Une espèce admissible par génération ne garantit pas sa présence dans le jeu. Contrôler le Pokédex de destination et la provenance dans HOME.');
 }
 function transferRoute(origin,destination,n,form=0,viaOtherGame=false,now=Date.now()){
