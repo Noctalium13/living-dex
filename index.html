@@ -763,7 +763,7 @@ $('cloudStatus').textContent='Synchronisation…';const remote=[];for(let start=
 if(cloudUser?.id!==uid)return;const q=cloudQueue(),bases=cloudBases(),byId=new Map(remote.map(row=>[String(row.pokemon_id),row]));const snapshot=JSON.parse(JSON.stringify(data));
 for(const id of new Set([...Object.keys(snapshot),...byId.keys()])){if(cloudUser?.id!==uid)return;const row=byId.get(id),local=snapshot[id];let merged=row?.capture_data;if(local&&(!row||q[id]||!bases[id])){merged=row?mergeCloud(bases[id],local,row.capture_data,'Pokémon #'+id):local;if(!row||!equalCloud(merged,row.capture_data)){let result;if(row)result=await cloud.from('living_dex').update({capture_data:merged}).eq('user_id',uid).eq('pokemon_id',Number(id)).eq('revision',row.revision).select('revision');else result=await cloud.from('living_dex').insert({user_id:uid,pokemon_id:Number(id),capture_data:merged}).select('revision');if(result.error){if(result.error.code==='23505'){cloudAgain=true;continue}throw result.error}if(!result.data?.length){cloudAgain=true;continue}}}
 if(merged===undefined)continue;const latest=cloudQueue();if(latest[id]===q[id]){data[id]=merged;delete latest[id];localStorage.setItem(cloudQueueKey,JSON.stringify(latest))}else if(data[id]){data[id]=mergeCloud(local,data[id],merged,'Pokémon #'+id);cloudAgain=true}bases[id]=merged;localStorage.setItem('livingDex.cloudBases',JSON.stringify(bases));localStorage.setItem(KEY,JSON.stringify(data))}
-render();$('cloudStatus').textContent=Object.keys(cloudQueue()).length?'Modifications à synchroniser':'☁ Synchronisé';cloudMsg('Synchronisation terminée.');
+render();try{await syncPocket(uid)}catch(e){cloudMsg('Pocket : '+(e.message||'Synchronisation indisponible'));$('cloudStatus').textContent='Pokémon synchronisés — Pocket en attente';return}$('cloudStatus').textContent=Object.keys(cloudQueue()).length?'Modifications à synchroniser':'☁ Synchronisé';cloudMsg('Synchronisation terminée.');
 }catch(e){$('cloudStatus').textContent='Synchronisation en attente';cloudMsg(e.message||'Les données locales sont conservées.')}finally{cloudBusy=false;if(cloudAgain){cloudAgain=false;setTimeout(cloudSyncNow,500)}}}
 let realtimeChannel=null;
 async function cloudSession(session){const user=session?.user||null;if(user){const owner=localStorage.getItem(cloudOwnerKey);if(owner&&owner!==user.id){cloudMsg('Cet appareil contient la collection d’un autre compte. Exporte-la avant de changer de compte.');await cloud.auth.signOut();return}localStorage.setItem(cloudOwnerKey,user.id)}cloudUser=user;cloudReady=!!user;$('cloudLogin').hidden=!!user;$('cloudActions').hidden=!user;$('cloudAccount').textContent=user?user.email:'';$('cloudStatus').textContent=user?'Connecté — synchronisation en attente':'Sauvegarde locale';if(realtimeChannel){cloud.removeChannel(realtimeChannel);realtimeChannel=null}if(user){realtimeChannel=cloud.channel('living-dex-'+user.id).on('postgres_changes',{event:'*',schema:'public',table:'living_dex',filter:'user_id=eq.'+user.id},()=>{clearTimeout(cloudTimer);cloudTimer=setTimeout(cloudSyncNow,800)}).subscribe();cloudSyncNow()}}
@@ -856,14 +856,36 @@ let pocketOwned={};let pocketStorageError=false;
 try{const saved=JSON.parse(localStorage.getItem(POCKET_KEY)||'{}');if(!saved||Array.isArray(saved)||typeof saved!=='object'||!Object.values(saved).every(n=>Number.isSafeInteger(n)&&n>0))throw Error('Invalid collection');pocketOwned=saved}catch{pocketStorageError=true}
 function validPocketBackup(value){return !!value&&typeof value==='object'&&!Array.isArray(value)&&Object.entries(value).every(([k,n])=>/^[A-Za-z0-9-]+:[0-9]+$/.test(k)&&Number.isSafeInteger(n)&&n>0&&n<=999)}
 function exportPocket(){if(pocketStorageError){alert('Sauvegarde Pocket illisible.');return}const blob=new Blob([JSON.stringify({version:1,module:'tcg-pocket',collection:pocketOwned,exportedAt:new Date().toISOString()},null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='ma-collection-tcg-pocket.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
-async function importPocket(file){if(!file)return;try{const j=JSON.parse(await file.text());if(j.module!=='tcg-pocket'||j.version!==1||!validPocketBackup(j.collection))throw Error('Invalid backup');if(!confirm('Remplacer uniquement la collection TCG Pocket par cette sauvegarde ?'))return;if(pocketStorageError){alert('Sauvegarde locale illisible : restauration bloquée.');return}localStorage.setItem(POCKET_KEY,JSON.stringify(j.collection));pocketOwned=j.collection;if(pocketSelected)renderPocketCards();else renderPocketSets();alert('Collection Pocket restaurée.')}catch{alert('Import Pocket impossible. Aucune modification appliquée.')}}
+async function importPocket(file){if(!file)return;try{const j=JSON.parse(await file.text());if(j.module!=='tcg-pocket'||j.version!==1||!validPocketBackup(j.collection))throw Error('Invalid backup');if(!confirm('Remplacer uniquement la collection TCG Pocket par cette sauvegarde ?'))return;if(pocketStorageError){alert('Sauvegarde locale illisible : restauration bloquée.');return}localStorage.setItem(POCKET_KEY,JSON.stringify(j.collection));pocketOwned=j.collection;schedulePocketSync();if(pocketSelected)renderPocketCards();else renderPocketSets();alert('Collection Pocket restaurée.')}catch{alert('Import Pocket impossible. Aucune modification appliquée.')}}
 $('pocketExport').onclick=exportPocket;$('pocketImport').onclick=()=>$('pocketFile').click();$('pocketFile').onchange=async e=>{try{await importPocket(e.target.files[0])}finally{e.target.value=''}};
+async function syncPocket(uid){
+ if(pocketStorageError)return;
+ const snapshot={...pocketOwned},baseKey='livingDex.pocket.base.'+uid;
+ const base=JSON.parse(localStorage.getItem(baseKey)||'null');
+ const {data:row,error}=await cloud.from('living_dex_pocket').select('collection,revision').eq('user_id',uid).maybeSingle();
+ if(error)throw error;if(cloudUser?.id!==uid)return;
+ if(row&&!validPocketBackup(row.collection))throw Error('Sauvegarde Pocket distante invalide');
+ const remote=row?.collection||{},merged={};
+ for(const k of new Set([...Object.keys(snapshot),...Object.keys(remote),...Object.keys(base||{})])){
+ const v=base?mergeCloud(base[k],snapshot[k],remote[k],'Pocket '+k):snapshot[k]===undefined?remote[k]:remote[k]===undefined?snapshot[k]:mergeCloud(undefined,snapshot[k],remote[k],'Pocket '+k);
+ if(v!==undefined)merged[k]=v;
+ }
+ if(!row||!equalCloud(merged,remote)){
+ const revision=crypto.randomUUID();
+ const result=row?await cloud.from('living_dex_pocket').update({collection:merged,revision}).eq('user_id',uid).eq('revision',row.revision).select('revision'):await cloud.from('living_dex_pocket').insert({user_id:uid,collection:merged,revision}).select('revision');
+ if(result.error){if(result.error.code==='23505'){cloudAgain=true;return}throw result.error}if(!result.data?.length){cloudAgain=true;return}
+ }
+ if(cloudUser?.id!==uid)return;
+ const latest=mergeCloud(snapshot,pocketOwned,merged,'Pocket');localStorage.setItem(POCKET_KEY,JSON.stringify(latest));pocketOwned=latest;localStorage.setItem(baseKey,JSON.stringify(merged));if(!equalCloud(latest,merged))cloudAgain=true;
+ if(!$('pocketDialog').hidden){if(pocketSelected)renderPocketCards();else renderPocketSets()}
+}
+function schedulePocketSync(){if(cloudUser){clearTimeout(cloudTimer);cloudTimer=setTimeout(cloudSyncNow,500)}}
 function pocketKey(c){return c.set+':'+c.number}
 function pocketQuantity(c){return pocketOwned[pocketKey(c)]||0}
 function changePocketQuantity(c,delta){
  if(pocketStorageError){alert('Sauvegarde Pocket illisible : modification bloquée pour protéger vos données.');return false}
  const key=pocketKey(c),next=Math.max(0,Math.min(999,pocketQuantity(c)+delta)),updated={...pocketOwned};if(next)updated[key]=next;else delete updated[key];
- try{localStorage.setItem(POCKET_KEY,JSON.stringify(updated));pocketOwned=updated;return true}catch{alert('Impossible de sauvegarder la collection Pocket.');return false}
+ try{localStorage.setItem(POCKET_KEY,JSON.stringify(updated));pocketOwned=updated;schedulePocketSync();return true}catch{alert('Impossible de sauvegarder la collection Pocket.');return false}
 }
 function pocketStats(cards){const unique=new Map(cards.map(c=>[pocketKey(c),c]));let owned=0,total=0;for(const c of unique.values()){const n=pocketQuantity(c);if(n)owned++;total+=n}return {size:unique.size,owned,total,missing:unique.size-owned,duplicates:total-owned}}
 function pocketProgress(box,label,stats){const line=document.createElement('div');line.style.cssText='margin:8px 0';const text=document.createElement('div');text.textContent=label+' — '+stats.owned+' / '+stats.size+' ('+(stats.size?Math.round(stats.owned*100/stats.size):0)+' %)';const bar=document.createElement('progress');bar.max=stats.size||1;bar.value=stats.owned;bar.style.width='100%';bar.setAttribute('aria-label',label);line.append(text,bar);box.append(line)}
