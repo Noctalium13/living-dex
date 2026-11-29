@@ -13,7 +13,7 @@ async function fetchSet(id,lang){
  const manifest={version:1,source:'TCGdex',coverage:catalog.coverage,sets:[]};
  for(let i=0;i<catalog.sets.length;i+=4){
   const entries=await Promise.all(catalog.sets.slice(i,i+4).map(async set=>{
-   if(!/^[a-zA-Z0-9_-]+$/.test(set.id))throw Error('Unsafe set id');
+   if(typeof set.id!=='string'||!set.id)throw Error('Invalid set id');
    const languages={};
    for(const [lang,meta] of Object.entries(set.localized)){
     try{
@@ -23,7 +23,7 @@ async function fetchSet(id,lang){
      languages[lang]={expected,actual:cards.length,missingImages:cards.filter(c=>!c.image).length,status:expected===null?'unverified':expected===cards.length&&rows.length===cards.length?'matched':'incomplete',cards};
     }catch(e){languages[lang]={status:'unavailable',error:e.message,cards:[]};}
    }
-   const path=root+'/'+set.id+'.json';
+   const path=root+'/set-'+Buffer.from(set.id,'utf8').toString('hex')+'.json';
    await fs.writeFile(path,JSON.stringify({id:set.id,languages})+'\n');
    return {id:set.id,path,languages:Object.fromEntries(Object.entries(languages).map(([l,{cards,...m}])=>[l,m]))};
   }));
