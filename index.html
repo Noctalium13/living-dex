@@ -841,12 +841,30 @@ async function loadPocketSets(){
  pocketSets=sets;renderPocketSets();
  }catch(e){$('pocketCount').textContent='Catalogue indisponible. Réessayer.';const b=document.createElement('button');b.textContent='Réessayer';b.onclick=loadPocketSets;$('pocketList').replaceChildren(b)}finally{pocketLoading=false}
 }
+let pocketCards=[],pocketCardLang='',pocketSelected='',pocketPack='',pocketRequest=0;
+async function openPocketSet(code,pack=''){
+ pocketSelected=code;pocketPack=pack;const request=++pocketRequest;
+ const lang=window.livingDexLanguage?.()||'fr',sourceLang=['fr','de','es','it','pt','ja','ko','zh'].includes(lang)?lang:'fr';
+ $('pocketCount').textContent='Chargement des cartes…';
+ try{
+ if(pocketCardLang!==sourceLang){const response=await fetch(pocketSource+'cards.'+sourceLang+'.min.json');if(!response.ok)throw Error('HTTP '+response.status);const cards=await response.json();if(!Array.isArray(cards)||!cards.every(c=>c&&typeof c.set==='string'&&Number.isInteger(c.number)&&typeof c.name==='string'))throw Error('Catalogue invalide');if(request!==pocketRequest)return;pocketCards=cards;pocketCardLang=sourceLang}
+ if(request!==pocketRequest)return;renderPocketCards();
+ }catch(e){if(request!==pocketRequest)return;$('pocketCount').textContent='Cartes indisponibles';const b=document.createElement('button');b.textContent='Réessayer';b.onclick=()=>openPocketSet(code,pack);$('pocketList').replaceChildren(b)}
+}
+function renderPocketCards(){
+ const list=$('pocketList');list.replaceChildren();const back=document.createElement('button');back.textContent='‹ Extensions';back.onclick=()=>{pocketSelected='';pocketPack='';++pocketRequest;renderPocketSets()};list.append(back);
+ const set=pocketSets.find(s=>s.code===pocketSelected);if(!set)return;
+ const filters=document.createElement('div');filters.className='exploreChoices';
+ for(const pack of ['',...set.packs]){const b=document.createElement('button');b.className='secondary';b.textContent=pack||'Tous les boosters';b.setAttribute('aria-pressed',String(pack===pocketPack));b.onclick=()=>{pocketPack=pack;renderPocketCards()};filters.append(b)}list.append(filters);
+ const all=pocketCards.filter(c=>c.set===pocketSelected),cards=all.filter(c=>!pocketPack||c.packs?.includes(pocketPack));$('pocketCount').textContent=cards.length+' / '+all.length+' cartes — '+pocketSelected;
+ for(const c of cards){const row=document.createElement('div');row.className='generalCard';row.textContent=String(c.number).padStart(3,'0')+' — '+c.name+' · '+(c.rarity||'');list.append(row)}
+}
 function renderPocketSets(){
  const lang=window.livingDexLanguage?.()||'fr',list=$('pocketList');list.replaceChildren();
  $('pocketCount').textContent=pocketSets.length+' extensions référencées';
- for(const set of pocketSets){const card=document.createElement('div');card.className='generalCard';const title=document.createElement('h3');title.textContent=set.code+' — '+(set.name[lang]||set.name.fr||set.name.en||set.code);const details=document.createElement('p');details.textContent=[set.releaseDate,Number.isFinite(set.count)?set.count+' cartes':'',set.packs.join(' · ')].filter(Boolean).join(' — ');card.append(title,details);list.append(card)}
+ for(const set of pocketSets){const card=document.createElement('div');card.className='generalCard';const title=document.createElement('h3');title.textContent=set.code+' — '+(set.name[lang]||set.name.fr||set.name.en||set.code);const details=document.createElement('p');details.textContent=[set.releaseDate,Number.isFinite(set.count)?set.count+' cartes':'',set.packs.join(' · ')].filter(Boolean).join(' — ');const open=document.createElement('button');open.textContent='Voir les cartes';open.onclick=()=>openPocketSet(set.code);card.append(title,details,open);list.append(card)}
 }
-window.addEventListener('living-dex-language',()=>{if(pocketSets.length)renderPocketSets()});
+window.addEventListener('living-dex-language',()=>{if(pocketSelected)openPocketSet(pocketSelected,pocketPack);else if(pocketSets.length)renderPocketSets()});
 $('pocketOpen').onclick=()=>navigateModule('pocket');$('pocketClose').onclick=()=>navigateModule('');
 function navigateModule(route){if(location.hash.slice(1)===route){applyModuleRoute();return}if(route)location.hash=route;else{history.pushState(null,'',location.pathname+location.search);applyModuleRoute()}}
 window.addEventListener('hashchange',applyModuleRoute);window.addEventListener('popstate',applyModuleRoute);
