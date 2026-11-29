@@ -882,11 +882,16 @@ async function syncPocket(uid){
  if(!equalCloud(snapshot,latest)&&!$('pocketDialog').hidden&&!$('pocketList').contains(document.activeElement)){if(pocketSelected)renderPocketCards();else renderPocketSets()}
 }
 function schedulePocketSync(){if(cloudUser){clearTimeout(cloudTimer);cloudTimer=setTimeout(cloudSyncNow,500)}}
+const pocketDetailCache=new Map();
+async function pocketMetadata(c,lang){
+ const key=lang+':'+pocketKey(c);if(pocketDetailCache.has(key))return pocketDetailCache.get(key);
+ const promise=fetch('https://api.tcgdex.net/v2/'+lang+'/cards/'+encodeURIComponent(c.set+'-'+String(c.number).padStart(3,'0'))).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(d=>{if(String(d.localId).replace(/^0+/,'')!==String(c.number)||d.set?.id!==c.set)throw Error('Card mismatch');return d}).catch(e=>{pocketDetailCache.delete(key);throw e});pocketDetailCache.set(key,promise);return promise;
+}
 function pocketArtwork(img,c){
  const lang=window.livingDexLanguage?.()||'fr',supported=['fr','en','de','es','it','pt','ja','ko','zh'].includes(lang)?lang:'fr';
  const id=encodeURIComponent(c.set)+'/'+String(c.number).padStart(3,'0');
  const urls=[...new Set([supported,'fr','en'])].map(l=>'https://assets.tcgdex.net/'+l+'/tcgp/'+id+'/high.webp');
- let i=0;img.onerror=()=>{if(++i<urls.length)img.src=urls[i];else{img.onerror=null;img.removeAttribute('src');img.alt=c.name+' — illustration indisponible'}};img.src=urls[0];
+ let i=0;img.onerror=()=>{if(++i<urls.length)img.src=urls[i];else{img.onerror=null;pocketMetadata(c,supported).then(d=>{if(typeof d.image!=='string'||!d.image.startsWith('https://assets.tcgdex.net/'))throw Error('Image unavailable');img.onerror=()=>{img.onerror=null;img.removeAttribute('src')};img.src=d.image+'/high.webp'}).catch(()=>{img.removeAttribute('src');img.alt=c.name+' — illustration indisponible'})}};img.src=urls[0];
 }
 function pocketKey(c){return c.set+':'+c.number}
 function pocketQuantity(c){return pocketOwned[pocketKey(c)]||0}
@@ -913,6 +918,8 @@ function showPocketDetail(c){
  const facts=document.createElement('div');facts.className='generalCard';list.append(facts);
  const fact=(label,value)=>{if(value===undefined||value===null||value==='')return;const p=document.createElement('p');p.textContent=label+' : '+value;facts.append(p)};
  fact(ptxt("Extension"),pocketSets.find(s=>s.code===c.set)?.name[window.livingDexLanguage?.()||'fr']||c.set);fact(ptxt("Rareté"),pocketRarityLabel(c.rarity));fact(ptxt("Boosters"),c.packs?.join(' · ')||ptxt("Non renseignés"));fact(ptxt("Quantité possédée"),pocketQuantity(c));
+ const lang=window.livingDexLanguage?.()||'fr';
+ pocketMetadata(c,lang==='pl'?'fr':lang).then(d=>{if(!facts.isConnected)return;for(const ability of Array.isArray(d.abilities)?d.abilities:[])fact(ability.name,ability.effect);for(const attack of Array.isArray(d.attacks)?d.attacks:[])fact(attack.name,[attack.damage,attack.effect].filter(v=>v!==undefined&&v!=='').join(' — '))}).catch(()=>{});
  const status=document.createElement('p');status.textContent='Chargement des caractéristiques…';facts.append(status);
  pocketExtra().then(map=>{if(!facts.isConnected)return;status.remove();const d=map.get(pocketKey(c));if(!d){fact('Caractéristiques','Non renseignées');return}for(const [key,label] of Object.entries({type:ptxt("Catégorie"),element:ptxt("Type"),stage:ptxt("Stade"),health:ptxt("PV"),retreatCost:ptxt("Coût de retraite"),weakness:ptxt("Faiblesse")}))fact(label,d[key])}).catch(()=>{if(facts.isConnected)status.textContent='Caractéristiques indisponibles'});
 }
