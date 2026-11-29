@@ -82,7 +82,12 @@
       "region": "EUR",
       "language": "fr",
       "category": "main",
-      "verification": "pending"
+      "verification": "pending",
+      "compatiblePlatforms": [
+        "gb",
+        "gbc"
+      ],
+      "note": "Cartouche compatible Game Boy et Game Boy Color."
     },
     {
       "id": "gbc-2",
@@ -91,7 +96,12 @@
       "region": "EUR",
       "language": "fr",
       "category": "main",
-      "verification": "pending"
+      "verification": "pending",
+      "compatiblePlatforms": [
+        "gb",
+        "gbc"
+      ],
+      "note": "Cartouche compatible Game Boy et Game Boy Color."
     },
     {
       "id": "gbc-3",
@@ -100,7 +110,8 @@
       "region": "EUR",
       "language": "fr",
       "category": "main",
-      "verification": "pending"
+      "verification": "pending",
+      "note": "Game Boy Color requise."
     },
     {
       "id": "gba-1",
@@ -766,6 +777,16 @@
       "region": "EUR",
       "language": "fr",
       "verification": "pending"
+    },
+    {
+      "id": "nds-spin-11",
+      "platform": "nds",
+      "name": "Apprends avec Pokémon : À la conquête du clavier",
+      "region": "EUR",
+      "language": "fr",
+      "note": "Édition avec clavier Bluetooth.",
+      "category": "spin-off",
+      "verification": "pending"
     }
   ],
   "consoles": [
@@ -773,127 +794,148 @@
       "id": "console-1",
       "platform": "gb",
       "name": "Game Boy",
-      "edition": "standard"
+      "edition": "standard",
+      "verification": "pending"
     },
     {
       "id": "console-2",
       "platform": "gbc",
       "name": "Game Boy Color",
-      "edition": "standard"
+      "edition": "standard",
+      "verification": "pending"
     },
     {
       "id": "console-3",
       "platform": "gba",
       "name": "Game Boy Advance",
-      "edition": "standard"
+      "edition": "standard",
+      "verification": "pending"
     },
     {
       "id": "console-4",
       "platform": "gba",
       "name": "Game Boy Advance SP",
-      "edition": "standard"
+      "edition": "standard",
+      "verification": "pending"
     },
     {
       "id": "console-5",
       "platform": "gba",
       "name": "Game Boy Micro",
-      "edition": "standard"
+      "edition": "standard",
+      "verification": "pending"
     },
     {
       "id": "console-6",
       "platform": "nds",
       "name": "Nintendo DS",
-      "edition": "standard"
+      "edition": "standard",
+      "verification": "pending"
     },
     {
       "id": "console-7",
       "platform": "nds",
       "name": "Nintendo DS Lite",
-      "edition": "standard"
+      "edition": "standard",
+      "verification": "pending"
     },
     {
       "id": "console-8",
       "platform": "nds",
       "name": "Nintendo DSi",
-      "edition": "standard"
+      "edition": "standard",
+      "verification": "pending"
     },
     {
       "id": "console-9",
       "platform": "nds",
       "name": "Nintendo DSi XL",
-      "edition": "standard"
+      "edition": "standard",
+      "verification": "pending"
     },
     {
       "id": "console-10",
       "platform": "3ds",
       "name": "Nintendo 3DS",
-      "edition": "standard"
+      "edition": "standard",
+      "verification": "pending"
     },
     {
       "id": "console-11",
       "platform": "3ds",
       "name": "Nintendo 3DS XL",
-      "edition": "standard"
+      "edition": "standard",
+      "verification": "pending"
     },
     {
       "id": "console-12",
       "platform": "3ds",
       "name": "Nintendo 2DS",
-      "edition": "standard"
+      "edition": "standard",
+      "verification": "pending"
     },
     {
       "id": "console-13",
       "platform": "3ds",
       "name": "New Nintendo 3DS",
-      "edition": "standard"
+      "edition": "standard",
+      "verification": "pending"
     },
     {
       "id": "console-14",
       "platform": "3ds",
       "name": "New Nintendo 3DS XL",
-      "edition": "standard"
+      "edition": "standard",
+      "verification": "pending"
     },
     {
       "id": "console-15",
       "platform": "3ds",
       "name": "New Nintendo 2DS XL",
-      "edition": "standard"
+      "edition": "standard",
+      "verification": "pending"
     },
     {
       "id": "console-16",
       "platform": "n64",
       "name": "Nintendo 64",
-      "edition": "standard"
+      "edition": "standard",
+      "verification": "pending"
     },
     {
       "id": "console-17",
       "platform": "gc",
       "name": "Nintendo GameCube",
-      "edition": "standard"
+      "edition": "standard",
+      "verification": "pending"
     },
     {
       "id": "console-18",
       "platform": "wii",
       "name": "Wii",
-      "edition": "standard"
+      "edition": "standard",
+      "verification": "pending"
     },
     {
       "id": "console-19",
       "platform": "switch",
       "name": "Nintendo Switch",
-      "edition": "standard"
+      "edition": "standard",
+      "verification": "pending"
     },
     {
       "id": "console-20",
       "platform": "switch",
       "name": "Nintendo Switch Lite",
-      "edition": "standard"
+      "edition": "standard",
+      "verification": "pending"
     },
     {
       "id": "console-21",
       "platform": "switch",
       "name": "Nintendo Switch OLED",
-      "edition": "standard"
+      "edition": "standard",
+      "verification": "pending"
     },
     {
       "id": "collector-1",
@@ -1185,6 +1227,14 @@
       "edition": "Pokémon 20e anniversaire",
       "region": "USA",
       "category": "pokemon",
+      "verification": "pending"
+    },
+    {
+      "id": "console-26",
+      "platform": "gb",
+      "name": "Game Boy Light",
+      "edition": "standard",
+      "region": "JPN",
       "verification": "pending"
     }
   ]
