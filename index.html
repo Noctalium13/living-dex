@@ -514,6 +514,16 @@ const navFields=['obt','sex','ball','form','evolution','notes','level','shiny','
 function updateDexNav(n){for(const [id,target] of [['prevDex',n-1],['nextDex',n+1]]){const b=$(id),label=$(id+'Name');b.disabled=target<1||target>1025;label.textContent=b.disabled?'—':'#'+String(target).padStart(3,'0')+(names[target]?' '+names[target]:'');if(!b.disabled)getName(target).then(name=>{if(current===n)label.textContent='#'+String(target).padStart(3,'0')+' '+name})}}
 async function navigateDex(delta){let n=current+delta;if(n<1||n>1025)return;const old=formRecord();const changed=navFields.some(id=>$(id).value!==(old[id]||(id==='obt'?'not':id==='shiny'?'no':id==='sex'?(genderRates[current]===-1?'Asexué':genderRates[current]===0?'Mâle':genderRates[current]===8?'Femelle':''):'')));if(changed){for(const id of ['level','shinyLevel'])if(!$(id).checkValidity()){setSheetTab('personal');$(id).reportValidity();return}if(!await askSave('Enregistrer tes modifications avant de passer à un autre Pokémon ?'))return;let d={...old};for(const id of navFields)d[id]=$(id).value;storeForm(d);saveData()}edit(n)}
 $('prevDex').onclick=()=>navigateDex(-1);$('nextDex').onclick=()=>navigateDex(1);
+function installFormArtworkFallback(img){
+ img.addEventListener('error',()=>{
+ const url=img.getAttribute('src')||'';
+ const m=url.match(/\/official-artwork\/(shiny\/)?(\d+)\.png$/);
+ if(m){img.src='https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/'+(m[1]||'')+m[2]+'.png';return}
+ img.alt='Illustration de cette forme indisponible';
+ });
+ img.addEventListener('load',()=>{img.alt='Illustration du Pokémon ou de sa forme sélectionnée'});
+}
+installFormArtworkFallback($('editArt'));
 let swipeStart=null;const art=$('editArt');art.style.touchAction='pan-y';art.addEventListener('touchstart',e=>{swipeStart=e.touches.length===1?[e.touches[0].clientX,e.touches[0].clientY]:null},{passive:true});art.addEventListener('touchend',e=>{if(!swipeStart)return;let dx=e.changedTouches[0].clientX-swipeStart[0],dy=e.changedTouches[0].clientY-swipeStart[1];swipeStart=null;if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)*1.5)navigateDex(dx<0?1:-1)},{passive:true});art.addEventListener('touchcancel',()=>swipeStart=null);
 
 
