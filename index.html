@@ -513,10 +513,11 @@ const undocumentedShiny=new Set([494,720,789,790,801,802,891,892,893,896,897,898
 function shinyEvidence(n,game,form=0){
  const groups=[{games:['black','white','black-2','white-2'],ids:[494,643,644]},{games:['x','y'],ids:[144,145,146,150,716,717,718]},{games:['omega-ruby','alpha-sapphire'],ids:[382,383,384,386]},{games:['scarlet','violet'],ids:[1001,1002,1003,1004,1007,1008,1014,1015,1016,1017,1024,1025]}];
  const out=[];
- if(!form&&permanentMythical(n,game)?.shiny===false)out.push('Mission permanente : rencontre fixe shiny-lock. Une autre provenance peut être nécessaire.');
+ if(!form&&permanentMythical(n,game)?.shiny===false)out.push('Méthode permanente documentée : cadeau ou rencontre fixe shiny-lock. Une autre provenance peut être nécessaire.');
+ if(!form&&n===251&&game==='crystal')out.push('Celebi peut être chromatique lors de la rencontre GS Ball sur Console virtuelle 3DS ; cette quête est absente de la cartouche française originale.');
  if(!form&&groups.some(g=>g.games.includes(game)&&g.ids.includes(n)))out.push('Rencontre fixe verrouillée dans ce jeu ; les distributions et transferts doivent être évalués séparément.');
  if(!form&&homeReward(n))out.push(homeReward(n).detail);
- if(undocumentedShiny.has(n)&&!homeReward(n))out.push('Aucune sortie chromatique légitime documentée dans le catalogue de référence au 24/09/2026. Une sortie ultérieure reste possible.');
+ if(!form&&undocumentedShiny.has(n)&&!homeReward(n)&&permanentMythical(n,game)?.shiny!==true)out.push('Aucune sortie chromatique légitime documentée dans le catalogue de référence au 24/09/2026. Une sortie ultérieure reste possible.');
  if(!form&&n===151&&['lets-go-pikachu','lets-go-eevee','sword','shield','brilliant-diamond','shining-pearl'].includes(game))out.push('Le Mew offert par accessoire ou sauvegarde est verrouillé.');
  if(!form&&[906,909,912].includes(n)&&['scarlet','violet'].includes(game))out.push('Le Pokémon de départ offert est verrouillé ; la reproduction permet une autre méthode.');
  return out;
@@ -543,6 +544,7 @@ function permanentMythical(n,game){
  {n:151,games:['brilliant-diamond','shining-pearl'],detail:'Cadeau de Floraville avec une sauvegarde Let’s Go sur la même console.',shiny:false},
  {n:151,games:['lets-go-pikachu','lets-go-eevee','sword','shield'],detail:'Poké Ball Plus officielle contenant encore son Mew ; un retrait par accessoire.',shiny:false},
  {n:385,games:['brilliant-diamond','shining-pearl'],detail:'Cadeau de Floraville avec une sauvegarde Épée ou Bouclier sur la même console.',shiny:false},
+ {n:251,games:['crystal'],detail:'Édition Console virtuelle Nintendo 3DS uniquement : après la Ligue, récupérer la GS Ball au Centre Pokémon de Doublonville, puis la remettre à Fargas et rejoindre le sanctuaire du Bois aux Chênes. La cartouche française originale ne propose pas cette quête.',shiny:true},
  {n:648,games:['scarlet','violet'],detail:'Extension Le Disque Indigo : dans la zone côtière, repérer le tourbillon de feuilles, tourner sur soi-même pendant au moins dix secondes, puis utiliser le filtre sépia de l’appareil photo et chercher Meloetta lorsque son chant retentit.',shiny:false},
  {n:386,games:['omega-ruby','alpha-sapphire'],detail:'Épisode Delta après la Ligue : rencontre de Deoxys dans l’espace après Rayquaza. Si la capture échoue, possibilité de nouvelle rencontre après avoir battu de nouveau la Ligue.',shiny:false},
  {n:801,games:['sun','moon','ultra-sun','ultra-moon'],detail:'Scanner le QR Code officiel de Magearna correspondant à la région de la console après être devenu Maître, puis récupérer le cadeau au Centre Commercial d’Ekaeka.',shiny:false},
