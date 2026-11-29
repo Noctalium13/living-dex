@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - '.github/workflows/verify-covers.yml'
+      - 'index.html'
 jobs:
   covers:
     runs-on: ubuntu-latest
