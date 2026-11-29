@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "language": "en",
+  "count": 10,
+  "sets": {
+    "sm10": [
+      {
+        "id": "secondary:sm10-182a",
+        "localId": "182a",
+        "name": "Pokégear 3.0",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm10-182a",
+        "sourceSet": "sm10",
+        "status": "candidate",
+        "image": null
+      },
+      {
+        "id": "secondary:sm10-182b",
+        "localId": "182b",
+        "name": "Pokégear 3.0",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm10-182b",
+        "sourceSet": "sm10",
+        "status": "candidate",
+        "image": null
+      },
+      {
+        "id": "secondary:sm10-189a",
+        "localId": "189a",
+        "name": "Welder",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm10-189a",
+        "sourceSet": "sm10",
+        "status": "candidate",
+        "image": null
+      },
+      {
+        "id": "secondary:sm10-195a",
+        "localId": "195a",
+        "name": "Dedenne-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm10-195a",
+        "sourceSet": "sm10",
+        "status": "candidate",
+        "image": null
+      }
+    ],
+    "cel25cc": [
+      {
+        "id": "secondary:cel25c-93_A",
+        "localId": "93",
+        "name": "Gardevoir ex δ",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "cel25c-93_A",
+        "sourceSet": "cel25c",
+        "status": "candidate",
+        "image": null
+      },
+      {
+        "id": "secondary:cel25c-17_A",
+        "localId": "17",
+        "name": "Umbreon ★",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "cel25c-17_A",
+        "sourceSet": "cel25c",
+        "status": "candidate",
+        "image": null
+      },
+      {
+        "id": "secondary:cel25c-54_A",
+        "localId": "54",
+        "name": "Mewtwo-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "cel25c-54_A",
+        "sourceSet": "cel25c",
+        "status": "candidate",
+        "image": null
+      },
+      {
+        "id": "secondary:cel25c-97_A",
+        "localId": "97",
+        "name": "Xerneas-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "cel25c-97_A",
+        "sourceSet": "cel25c",
+        "status": "candidate",
+        "image": null
+      },
+      {
+        "id": "secondary:cel25c-76_A",
+        "localId": "76",
+        "name": "M Rayquaza-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "cel25c-76_A",
+        "sourceSet": "cel25c",
+        "status": "candidate",
+        "image": null
+      },
+      {
+        "id": "secondary:cel25c-60_A",
+        "localId": "60",
+        "name": "Tapu Lele-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "cel25c-60_A",
+        "sourceSet": "cel25c",
+        "status": "candidate",
+        "image": null
+      }
+    ]
+  }
+}
