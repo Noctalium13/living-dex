@@ -510,12 +510,18 @@ async function resolveCover(v){
  const chosen=candidates.find((c,i)=>results[i]);if(chosen){coverResolved.set(v,chosen);return chosen}
  return null;
 }
-async function resolveLocalizedCover(v,lang,region){if(lang==='fr'&&(!region||region==='EUR'))return resolveCover(v);const markers={en:/anglais|anglaise|english|\(usa\)/i,de:/allemand|allemande|german/i,es:/espagnol|espagnole|spanish/i,it:/italien|italienne|italian/i,ja:/japonais|japonaise|japon/i,ko:/coréen|coréenne|korean/i,zh:/chinois|chinoise|chinese/i};const marker=markers[lang];if(!marker||!localizedGameRows[lang]?.split('|')[localizedGameKeys.indexOf(v)])return null;try{const title=coverGameNames[v];if(!title)return null;const res=await fetch('https://www.pokepedia.fr/api.php?origin=*&action=query&generator=search&gsrnamespace=6&gsrlimit=30&gsrsearch='+encodeURIComponent('Jaquette Pokémon '+title)+'&prop=imageinfo&iiprop=url&iiurlwidth=320&format=json',{signal:AbortSignal.timeout(6000)});if(!res.ok)return null;const data=await res.json();const norm=x=>String(x).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();const candidates=Object.values(data.query?.pages||{}).filter(p=>marker.test(p.title)&&norm(p.title).includes(norm('Pokémon '+title))&&p.imageinfo?.[0]);const page=candidates.find(p=>!region||region!=='USA'||/usa|américaine/i.test(p.title));if(!page)return null;const info=page.imageinfo[0];return {url:info.thumburl||info.url,label:'Poképédia — '+lang,language:lang}}catch{return null}}
+function coverRegionMatches(title,region){if(!region)return true;const patterns={EUR:/europe|européen|france|française|allemand|espagnol|italien/i,JPN:/japon|japanese/i,USA:/\busa\b|amérique du nord|américain|north america/i};return !!patterns[region]?.test(title)}
+async function resolveLocalizedCover(v,lang,region){
+ if(lang==='fr'&&!region){const c=await resolveCover(v);return c?{...c,language:c.label.includes('identifiée française')?'fr':'unknown'}:null}
+ const markers={fr:/français|française|france/i,en:/anglais|anglaise|english/i,de:/allemand|allemande|german/i,es:/espagnol|espagnole|spanish/i,it:/italien|italienne|italian/i,ja:/japonais|japonaise|japon/i,ko:/coréen|coréenne|korean/i,zh:/chinois|chinoise|chinese/i,pt:/portugais|portuguese/i,pl:/polonais|polish/i};
+ const marker=markers[lang],title=coverGameNames[v];if(!marker||!title)return null;
+ try{const res=await fetch('https://www.pokepedia.fr/api.php?origin=*&action=query&generator=search&gsrnamespace=6&gsrlimit=50&gsrsearch='+encodeURIComponent('Jaquette Pokémon '+title)+'&prop=imageinfo&iiprop=url&iiurlwidth=320&format=json',{signal:AbortSignal.timeout(6000)});if(!res.ok)return null;const data=await res.json();const norm=x=>String(x).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();const candidates=Object.values(data.query?.pages||{}).filter(p=>marker.test(p.title)&&coverRegionMatches(p.title,region)&&norm(p.title).includes(norm('Pokémon '+title))&&p.imageinfo?.[0]);const page=candidates[0];if(!page)return null;const info=page.imageinfo[0];return {url:info.thumburl||info.url,label:'Poképédia — '+lang+(region?' / '+region:''),language:lang}}catch{return null}
+}
 async function coverImage(v,img,lang=dexLanguage(),region=''){
  const previousLoad=img.onload;
  const key=[v,lang,region].join(':');let chosen=coverResolved.get(key);
  if(!chosen){if(!coverPending.has(key))coverPending.set(key,resolveLocalizedCover(v,lang,region).then(c=>{if(c)coverResolved.set(key,c);return c}).catch(()=>null).finally(()=>coverPending.delete(key)));chosen=await coverPending.get(key)}
- if(!chosen){img.alt='Jaquette indisponible';img.remove();return}
+ if(!chosen){img.alt='— '+lang.toUpperCase()+(region?' / '+region:'');img.title=img.alt;img.dataset.coverLanguage='unavailable';img.removeAttribute('src');return}
  img.loading='eager';img.title=chosen.label;img.dataset.coverLanguage=chosen.language||(chosen.label.includes('identifiée française')?'fr':'unknown');
  img.onload=previousLoad;
  img.onerror=()=>{coverResolved.delete(key);img.alt='Jaquette indisponible';img.remove()};
