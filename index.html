@@ -541,6 +541,7 @@ function officialSaveBonus(n,game){
 function permanentMythical(n,game){
  const entries=[
  {n:151,games:['brilliant-diamond','shining-pearl'],detail:'Cadeau de Floraville avec une sauvegarde Let’s Go sur la même console.',shiny:false},
+ {n:151,games:['lets-go-pikachu','lets-go-eevee','sword','shield'],detail:'Poké Ball Plus officielle contenant encore son Mew ; un retrait par accessoire.',shiny:false},
  {n:385,games:['brilliant-diamond','shining-pearl'],detail:'Cadeau de Floraville avec une sauvegarde Épée ou Bouclier sur la même console.',shiny:false},
  {n:648,games:['scarlet','violet'],detail:'Extension Le Disque Indigo : dans la zone côtière, repérer le tourbillon de feuilles, tourner sur soi-même pendant au moins dix secondes, puis utiliser le filtre sépia de l’appareil photo et chercher Meloetta lorsque son chant retentit.',shiny:false},
  {n:386,games:['omega-ruby','alpha-sapphire'],detail:'Épisode Delta après la Ligue : rencontre de Deoxys dans l’espace après Rayquaza. Si la capture échoue, possibilité de nouvelle rencontre après avoir battu de nouveau la Ligue.',shiny:false},
@@ -562,7 +563,7 @@ function acquisitionEvidence(n,game,rows,form=0){
  if(giftDonors[n+':'+game]||(starterSets[game]||[]).includes(n))add('Cadeau','Répertorié',giftDonors[n+':'+game]||'Cadeau en jeu ; conditions à vérifier.');
  if(n===151&&['lets-go-pikachu','lets-go-eevee','sword','shield'].includes(game))add('Accessoire officiel','Conditionnel','Poké Ball Plus contenant encore son Mew. Un seul retrait par accessoire, tous jeux compatibles confondus.','https://support.pokemon.com/hc/fr/articles/360001450383');
  const bonus=officialSaveBonus(n,game);if(bonus)add(bonus.type,'Conditionnel',bonus.detail,bonus.url);
- const permanent=permanentMythical(n,game);if(permanent&&!bonus){add('Mission permanente','Conditionnel',permanent.detail);if(!permanent.shiny)add('Chromatique','Impossible par cette méthode','Cette rencontre fixe est verrouillée ; les autres provenances restent distinctes.');}
+ const permanent=permanentMythical(n,game);if(permanent&&!bonus&&!(n===151&&['lets-go-pikachu','lets-go-eevee','sword','shield'].includes(game))){add('Mission permanente','Conditionnel',permanent.detail);if(!permanent.shiny)add('Chromatique','Impossible par cette méthode','Cette rencontre fixe est verrouillée ; les autres provenances restent distinctes.');}
 
  if(bonus&&[151,385,491,492].includes(n))add('Chromatique','Impossible par cette méthode','Ce cadeau ou cette rencontre est shiny-lock ; une récompense HOME éventuelle reste une méthode distincte.');
  if(bonus&&n===493)add('Chromatique','Possible','La rencontre d’Arceus aux Colonnes Lances peut être chromatique.');
@@ -631,7 +632,7 @@ function transferRoute(origin,destination,n,form=0,viaOtherGame=false,now=Date.n
  if(legacy[0].status==='Service fermé')return {status:'Incompatible',detail:'Le parcours depuis le jeu ancien nécessite Banque Pokémon, désormais fermée. Un Pokémon déjà dans HOME constitue un cas distinct.'};
  return {status:'Conditionnel',detail:legacy[0].route+' → jeu de destination. '+legacy[0].detail+' '+check.detail};
  }
- return {status:'Non vérifiée',detail:'Passage via HOME ; '+check.detail};
+ return {status:check.status,detail:'Passage via HOME ; '+check.detail};
 }
 function renderTransferGuide(game,box){
  const rows=transferGuide(game);if(!rows.length)return;
