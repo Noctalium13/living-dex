@@ -15,5 +15,15 @@ assert.equal(await page.locator('#physicalGames').textContent(),label);
 assert.equal(await page.evaluate(()=>window.livingDexLanguage()),lang);
 assert.equal(await page.evaluate(()=>localStorage.getItem('livingDex.physical.v1')),before);
 }
+await page.locator('#physicalClose').click();
+await page.locator('#homeMenu summary').click();
+await page.locator('#languageOpen').click();
+await page.locator('#languageChoices button[lang="en"]').click();
+assert.equal(await page.evaluate(()=>window.livingDexLanguage()),'en');
+assert.equal(await page.evaluate(()=>localStorage.getItem('living-dex-ui-language')),'en');
+await page.locator('#languageChoices button[lang="fr"]').click();
+await page.locator('#languageClose').click();
+assert.equal(await page.evaluate(()=>window.livingDexLanguage()),'fr');
+assert.equal(await page.evaluate(()=>localStorage.getItem('livingDex.physical.v1')),before);
 assert.deepEqual(errors,[]);
 }finally{await browser.close()}})().catch(e=>{console.error(e);process.exitCode=1});
