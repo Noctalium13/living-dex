@@ -1,0 +1,29 @@
+name: TCG verified images
+on:
+  workflow_dispatch:
+  push:
+    branches: [phase-10]
+    paths:
+      - scripts/filter-tcg-image-overlay.cjs
+      - .github/workflows/tcg-verified-images.yml
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/check-tcg-image-overlay.cjs
+      - run: node scripts/filter-tcg-image-overlay.cjs
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/tcg-image-overlay-verified.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish HTTP-verified English TCG image references'
+            git push origin HEAD:phase-10
+          fi
