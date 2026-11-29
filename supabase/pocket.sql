@@ -9,3 +9,12 @@ create policy pocket_owner on public.living_dex_pocket for all to authenticated
  using (auth.uid() = user_id) with check (auth.uid() = user_id);
 revoke all on public.living_dex_pocket from anon;
 grant select, insert, update on public.living_dex_pocket to authenticated;
+
+-- Enable realtime notifications for Pocket collections (safe to rerun).
+do $$
+begin
+  if exists (select 1 from pg_publication where pubname = 'supabase_realtime' and not puballtables)
+     and not exists (select 1 from pg_publication_tables where pubname = 'supabase_realtime' and schemaname = 'public' and tablename = 'living_dex_pocket') then
+    alter publication supabase_realtime add table public.living_dex_pocket;
+  end if;
+end $$;
