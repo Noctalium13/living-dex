@@ -576,6 +576,8 @@ function acquisitionEvidence(n,game,rows,form=0){
  if(n===151&&game==='emerald'){add('Distribution historique','Non disponible sur cartouche française','La Vieillecarte ne constitue pas une distribution officielle française.');add('Échange local','Conditionnel','Échanger avec une cartouche compatible contenant un Mew authentique et échangeable. Le Pokémon conserve sa provenance.');}
  }
  if(!form&&homeReward(n))out.push(homeReward(n));
+ if(!form&&n===801&&['sun','moon','ultra-sun','ultra-moon'].includes(game))add('Précision régionale','Conditionnel','Utiliser uniquement le QR Code officiel compatible avec la région de la console.');
+
  if(!out.some(e=>e.type!=='Récompense Pokémon HOME')&&!form&&confirmedGames.includes(game))add('Obtention indirecte','À vérifier','Version retenue par le calcul de disponibilité : consulter les prérequis d’évolution ou de cadeau ci-dessous. Ce résultat ne prouve pas une capture directe.');
  if(!out.some(e=>e.type!=='Récompense Pokémon HOME'))add('Obtention','Non confirmée','Les données disponibles ne prouvent ni une capture ni une évolution possible dans cette version.');
  add('Transfert ou échange externe','Compatibilité non vérifiée','Vérifier la compatibilité exacte du jeu, de la forme et du service officiel. Un transfert ne change pas le jeu d’origine.');
@@ -609,7 +611,10 @@ function transferCompatibility(n,game,form=0,origin='',viaOtherGame=false){
  if(sinnoh.includes(game)&&n>493)return result('Incompatible','Espèce postérieure au Pokédex national de ces remakes.');
  if(game==='legends-arceus'&&n>905)return result('Incompatible','Espèce introduite après Légendes Arceus.');
  if(['sword','shield'].includes(game)&&n>898)return result('Incompatible','Espèce introduite après Épée et Bouclier.');
- if(form)return result('Non vérifiée','La compatibilité de la forme exacte doit être contrôlée dans HOME.');
+ if(form){
+ // Form IDs alone do not establish transferability; resolve the exact variety before drawing conclusions.
+ return result('Non vérifiée','Forme alternative sélectionnée (identifiant '+form+'). Vérifier sa disponibilité exacte et ses restrictions dans HOME ; une compatibilité de l’espèce de base ne suffit pas.');
+ }
  if(lets.includes(game)&&lets.includes(origin)&&!viaOtherGame)return result('Conditionnel','Espèce de base admissible ; retour possible si le Pokémon est bien issu de Let’s Go et n’a jamais rejoint un autre jeu Switch.');
  const documented={ 'sword':[151,25,647], 'shield':[151,25,647], 'brilliant-diamond':[151,385,493,25], 'shining-pearl':[151,385,493,25], 'legends-arceus':[489,490,491,492,493,25], 'scarlet':[25,906,909,912], 'violet':[25,906,909,912] };
  if(documented[game]?.includes(n))return result('Conditionnel','Espèce de base présente dans ce jeu ; vérifier les restrictions de provenance, notamment les légendaires et fabuleux issus de GO, ainsi que l’état individuel dans HOME.');
