@@ -858,12 +858,26 @@ let pocketOwned={};let pocketStorageError=false;
 try{const saved=JSON.parse(localStorage.getItem(POCKET_KEY)||'{}');if(!validPocketBackup(saved))throw Error('Invalid collection');pocketOwned=saved}catch{pocketStorageError=true}
 function validPocketBackup(value){return !!value&&typeof value==='object'&&!Array.isArray(value)&&Object.entries(value).every(([k,n])=>/^[A-Za-z0-9-]+:[0-9]+$/.test(k)&&Number.isSafeInteger(n)&&n>0&&n<=999)}
 function exportPocket(){if(pocketStorageError){alert('Sauvegarde Pocket illisible.');return}const blob=new Blob([JSON.stringify({version:1,module:'tcg-pocket',collection:pocketOwned,exportedAt:new Date().toISOString()},null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='ma-collection-tcg-pocket.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
-async function importPocket(file){if(!file)return;try{const j=JSON.parse(await file.text());if(j.module!=='tcg-pocket'||j.version!==1||!validPocketBackup(j.collection))throw Error('Invalid backup');if(!confirm('Remplacer uniquement la collection TCG Pocket par cette sauvegarde ?'))return;if(pocketStorageError){alert('Sauvegarde locale illisible : restauration bloquée.');return}localStorage.setItem(POCKET_KEY,JSON.stringify(j.collection));pocketOwned=j.collection;schedulePocketSync();if(pocketSelected)renderPocketCards();else renderPocketSets();alert('Collection Pocket restaurée.')}catch{alert('Import Pocket impossible. Aucune modification appliquée.')}}
+async function importPocket(file){
+ if(!file)return;
+ try{
+  const j=JSON.parse(await file.text());
+  if(j.module!=='tcg-pocket'||j.version!==1||!validPocketBackup(j.collection))throw Error('Invalid backup');
+  if(!confirm('Remplacer uniquement la collection TCG Pocket par cette sauvegarde ?'))return;
+  if(pocketStorageError){alert('Sauvegarde locale illisible : restauration bloquée.');return}
+  localStorage.setItem(POCKET_KEY,JSON.stringify(j.collection));
+  pocketOwned=j.collection;
+ }catch{alert('Import Pocket impossible. Aucune modification appliquée.');return}
+ schedulePocketSync();
+ try{if(pocketSelected)renderPocketCards();else renderPocketSets()}catch(e){console.error('Pocket collection display refresh failed',e)}
+ alert('Collection Pocket restaurée.');
+}
 $('pocketExport').onclick=exportPocket;$('pocketImport').onclick=()=>$('pocketFile').click();$('pocketFile').onchange=async e=>{try{await importPocket(e.target.files[0])}finally{e.target.value=''}};
 async function syncPocket(uid){
  if(pocketStorageError)return;
  const snapshot={...pocketOwned},baseKey='livingDex.pocket.base.'+uid;
  const base=JSON.parse(localStorage.getItem(baseKey)||'null');
+ if(base!==null&&!validPocketBackup(base))throw Error('Invalid Pocket synchronization baseline');
  const {data:row,error}=await cloud.from('living_dex_pocket').select('collection,revision').eq('user_id',uid).maybeSingle();
  if(error)throw error;if(cloudUser?.id!==uid)return;
  if(row&&!validPocketBackup(row.collection))throw Error('Sauvegarde Pocket distante invalide');
