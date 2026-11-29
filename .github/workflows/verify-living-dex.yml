@@ -42,6 +42,36 @@ jobs:
           await browser.close();
           if(errors.length)throw Error(errors.join('\n'));
           JS
+      - name: Tester les objectifs de complétion
+        run: |
+          node --input-type=module <<'JS'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          const s=fs.readFileSync('index.html','utf8');
+          const start=s.indexOf('function goalHistoricalEvent('),end=s.indexOf('function paintGoals(',start);
+          assert.ok(start>=0&&end>start);
+          const data={},rules={shiny:false};
+          const {goalHistoricalEvent:event,goalNeedsWork:needs}=new Function('data','rules',s.slice(start,end)+';return {goalHistoricalEvent,goalNeedsWork}')(data,rules);
+          assert.equal(needs(1),true);
+          data[1]={obt:'captured',shiny:'no'};
+          assert.equal(needs(1),false);
+          rules.shiny=true;
+          assert.equal(needs(1),true);
+          data[1].shiny='yes';
+          assert.equal(needs(1),false);
+          data[1].formIds=[0,10001];
+          assert.equal(needs(1),true);
+          data[1].forms={10001:{obt:'captured',shiny:'yes'}};
+          assert.equal(needs(1),false);
+          data[1].forms={};data[1].optionalFormIds=[10001];
+          assert.equal(needs(1),false);
+          assert.ok(event(491,'brilliant-diamond'));
+          assert.ok(event(492,'shining-pearl'));
+          assert.ok(event(490,'brilliant-diamond'));
+          assert.equal(event(491,'legends-arceus'),'');
+          assert.equal(event(1,'brilliant-diamond'),'');
+          console.log('Objectifs : captures, formes, shiny et événements OK');
+          JS
   acquisition:
     uses: ./.github/workflows/verify-acquisition.yml
   covers:
