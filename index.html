@@ -851,14 +851,25 @@ async function openPocketSet(code,pack=''){
  if(request!==pocketRequest)return;renderPocketCards();
  }catch(e){if(request!==pocketRequest)return;$('pocketCount').textContent='Cartes indisponibles';const b=document.createElement('button');b.textContent='Réessayer';b.onclick=()=>openPocketSet(code,pack);$('pocketList').replaceChildren(b)}
 }
+const POCKET_KEY='livingDex.pocket.v1';
+let pocketOwned={};let pocketStorageError=false;
+try{const saved=JSON.parse(localStorage.getItem(POCKET_KEY)||'{}');if(!saved||Array.isArray(saved)||typeof saved!=='object'||!Object.values(saved).every(n=>Number.isSafeInteger(n)&&n>0))throw Error('Invalid collection');pocketOwned=saved}catch{pocketStorageError=true}
+function pocketKey(c){return c.set+':'+c.number}
+function pocketQuantity(c){return pocketOwned[pocketKey(c)]||0}
+function changePocketQuantity(c,delta){
+ if(pocketStorageError){alert('Sauvegarde Pocket illisible : modification bloquée pour protéger vos données.');return false}
+ const key=pocketKey(c),next=Math.max(0,Math.min(999,pocketQuantity(c)+delta)),updated={...pocketOwned};if(next)updated[key]=next;else delete updated[key];
+ try{localStorage.setItem(POCKET_KEY,JSON.stringify(updated));pocketOwned=updated;return true}catch{alert('Impossible de sauvegarder la collection Pocket.');return false}
+}
+function updatePocketCount(cards,all){const owned=all.filter(c=>pocketQuantity(c)>0).length,total=all.reduce((n,c)=>n+pocketQuantity(c),0);$('pocketCount').textContent=cards.length+' / '+all.length+' cartes — '+pocketSelected+' · '+owned+' obtenues · '+(all.length-owned)+' manquantes · '+(total-owned)+' doublons'}
 function renderPocketCards(){
  const list=$('pocketList');list.replaceChildren();const back=document.createElement('button');back.textContent='‹ Extensions';back.onclick=()=>{pocketSelected='';pocketPack='';++pocketRequest;renderPocketSets()};list.append(back);
  const set=pocketSets.find(s=>s.code===pocketSelected);if(!set)return;
  const filters=document.createElement('div');filters.className='exploreChoices';
  for(const pack of ['',...set.packs]){const b=document.createElement('button');b.className='secondary';b.textContent=pack||'Tous les boosters';b.setAttribute('aria-pressed',String(pack===pocketPack));b.onclick=()=>{pocketPack=pack;renderPocketCards()};filters.append(b)}list.append(filters);
- const all=pocketCards.filter(c=>c.set===pocketSelected),cards=all.filter(c=>!pocketPack||c.packs?.includes(pocketPack));$('pocketCount').textContent=cards.length+' / '+all.length+' cartes — '+pocketSelected;
+ const all=pocketCards.filter(c=>c.set===pocketSelected),cards=all.filter(c=>!pocketPack||c.packs?.includes(pocketPack));updatePocketCount(cards,all);
  const grid=document.createElement('div');grid.style.cssText='display:grid;grid-template-columns:repeat(auto-fill,minmax(125px,1fr));gap:10px;margin-top:12px';
- for(const c of cards){const row=document.createElement('div');row.className='generalCard';row.style.cssText='min-width:0;margin:0;padding:8px;text-align:center';const img=document.createElement('img');img.src='https://raw.githubusercontent.com/flibustier/pokemon-tcg-exchange/main/public/images/cards/'+encodeURIComponent(c.image||'');img.alt=c.name;img.loading='lazy';img.style.cssText='width:100%;aspect-ratio:5/7;object-fit:contain';img.onerror=()=>{img.hidden=true};const name=document.createElement('div');name.textContent=String(c.number).padStart(3,'0')+' — '+c.name;const rarity=document.createElement('small');rarity.textContent=({C:'◇',U:'◇◇',R:'◇◇◇',RR:'◇◇◇◇',AR:'★',SR:'★★',SAR:'★★',IM:'★★★',UR:'♛',S:'✦',SSR:'✦✦'})[c.rarity]||c.rarity||'—';row.append(img,name,rarity);grid.append(row)}list.append(grid)
+ for(const c of cards){const row=document.createElement('div');row.className='generalCard';row.style.cssText='min-width:0;margin:0;padding:8px;text-align:center';const img=document.createElement('img');img.src='https://raw.githubusercontent.com/flibustier/pokemon-tcg-exchange/main/public/images/cards/'+encodeURIComponent(c.image||'');img.alt=c.name;img.loading='lazy';img.style.cssText='width:100%;aspect-ratio:5/7;object-fit:contain';img.onerror=()=>{img.hidden=true};const name=document.createElement('div');name.textContent=String(c.number).padStart(3,'0')+' — '+c.name;const rarity=document.createElement('small');rarity.textContent=({C:'◇',U:'◇◇',R:'◇◇◇',RR:'◇◇◇◇',AR:'★',SR:'★★',SAR:'★★',IM:'★★★',UR:'♛',S:'✦',SSR:'✦✦'})[c.rarity]||c.rarity||'—';const controls=document.createElement('div');controls.style.cssText='display:flex;align-items:center;justify-content:center;gap:6px;margin-top:8px';const minus=document.createElement('button'),plus=document.createElement('button'),qty=document.createElement('span');minus.type=plus.type='button';minus.textContent='−';plus.textContent='+';minus.setAttribute('aria-label','Retirer '+c.name);plus.setAttribute('aria-label','Ajouter '+c.name);minus.className=plus.className='secondary';const refresh=()=>{const n=pocketQuantity(c);qty.textContent=String(n);minus.disabled=n===0||pocketStorageError;plus.disabled=n>=999||pocketStorageError;row.style.borderColor=n?'#15966d':'';img.style.opacity=n?'1':'.55';updatePocketCount(cards,all)};minus.onclick=()=>{if(changePocketQuantity(c,-1))refresh()};plus.onclick=()=>{if(changePocketQuantity(c,1))refresh()};controls.append(minus,qty,plus);row.append(img,name,rarity,controls);refresh();grid.append(row)}list.append(grid)
 }
 function renderPocketSets(){
  const lang=window.livingDexLanguage?.()||'fr',list=$('pocketList');list.replaceChildren();
