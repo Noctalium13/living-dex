@@ -596,6 +596,8 @@ function transferCompatibility(n,game,form=0,origin='',viaOtherGame=false){
  if(!Number.isInteger(n)||n<1||n>1025)return result('Non vérifiée','Espèce non reconnue.');
  if(lets.includes(game)){
  if(n>151&&![808,809].includes(n))return result('Incompatible','Espèce absente de Let’s Go.');
+ if(viaOtherGame)return result('Incompatible','Un passage dans un autre jeu Switch interdit le retour dans Let’s Go.');
+ if(origin==='home'||origin==='go')return result('Non vérifiée','La provenance HOME ou GO seule ne suffit pas : vérifier un passage antérieur par Let’s Go et son historique. GO Park est un parcours distinct.');
  if(origin&&!lets.includes(origin))return result('Incompatible','Un Pokémon provenant d’un autre jeu principal ne peut pas entrer dans Let’s Go via HOME.');
  if(viaOtherGame)return result('Incompatible','Un passage dans un autre jeu Switch interdit le retour dans Let’s Go.');
  }
@@ -628,7 +630,14 @@ function renderTransferGuide(game,box){
  section.append(check);
  const label=document.createElement('p');label.textContent='Jeu de destination (simulation, sans modifier la collection)';section.append(label);
  const choices=document.createElement('div');choices.className='transformChoices';const result=document.createElement('p');result.setAttribute('aria-live','polite');
- for(const dest of modern){const b=document.createElement('button');b.type='button';b.className='secondary';b.textContent=explorerGames[dest]||dest;b.setAttribute('aria-pressed','false');b.onclick=()=>{for(const x of choices.children)x.setAttribute('aria-pressed',String(x===b));const route=transferRoute(game,dest,current,activeForm);result.textContent=route.status+' · '+route.detail};choices.append(b)}
+ let origin=game,destination='',viaOtherGame=false;
+ const origins=document.createElement('div');origins.className='transformChoices';
+ const originTitle=document.createElement('p');originTitle.textContent='Provenance du Pokémon (jeu d’origine ou service)';section.append(originTitle,origins);
+ const refresh=()=>{if(!destination){result.textContent='Choisissez un jeu de destination.';return}const route=transferRoute(origin,destination,current,activeForm,viaOtherGame);result.textContent=route.status+' · '+route.detail};
+ for(const value of [...new Set([game,...modern,'home','go',...versionGroups.flat()])]){const b=document.createElement('button');b.type='button';b.className='secondary';b.textContent=value==='home'?'Pokémon HOME':value==='go'?'Pokémon GO':explorerGames[value]||value;b.setAttribute('aria-pressed',String(value===origin));b.onclick=()=>{origin=value;for(const x of origins.children)x.setAttribute('aria-pressed',String(x===b));refresh()};origins.append(b)}
+ const history=document.createElement('label'),toggle=document.createElement('input');toggle.type='checkbox';toggle.onchange=()=>{viaOtherGame=toggle.checked;refresh()};history.append(toggle,document.createTextNode(' A déjà quitté Let’s Go pour un autre jeu Switch'));section.append(history);
+ 
+ for(const dest of modern){const b=document.createElement('button');b.type='button';b.className='secondary';b.textContent=explorerGames[dest]||dest;b.setAttribute('aria-pressed','false');b.onclick=()=>{for(const x of choices.children)x.setAttribute('aria-pressed',String(x===b));destination=dest;refresh()};choices.append(b)}
  section.append(choices,result);
  for(const row of rows){const p=document.createElement('p'),strong=document.createElement('strong'),source=document.createElement('a');strong.textContent=row.route+' · '+row.status;source.href=row.url;source.target='_blank';source.rel='noopener';source.textContent=' Source officielle';p.append(strong,document.createElement('br'),document.createTextNode(row.detail),source);section.append(p)}box.append(section);
 }
