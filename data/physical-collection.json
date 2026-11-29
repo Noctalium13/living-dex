@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "scope": "Catalogue initial des jeux principaux physiques en français ; éditions et consoles spéciales à compléter.",
+  "scope": "Catalogue provisoire des jeux physiques européens et consoles compatibles ; variantes et éditions à vérifier.",
   "platforms": [
     {
       "id": "gb",
@@ -25,6 +25,18 @@
     {
       "id": "switch",
       "name": "Nintendo Switch"
+    },
+    {
+      "id": "n64",
+      "name": "Nintendo 64"
+    },
+    {
+      "id": "gc",
+      "name": "Nintendo GameCube"
+    },
+    {
+      "id": "wii",
+      "name": "Wii"
     }
   ],
   "games": [
@@ -33,266 +45,704 @@
       "name": "Rouge",
       "platform": "gb",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "gb-2",
       "name": "Bleu",
       "platform": "gb",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "gb-3",
       "name": "Jaune",
       "platform": "gb",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "gbc-1",
       "name": "Or",
       "platform": "gbc",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "gbc-2",
       "name": "Argent",
       "platform": "gbc",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "gbc-3",
       "name": "Cristal",
       "platform": "gbc",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "gba-1",
       "name": "Rubis",
       "platform": "gba",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "gba-2",
       "name": "Saphir",
       "platform": "gba",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "gba-3",
       "name": "Émeraude",
       "platform": "gba",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "gba-4",
       "name": "Rouge Feu",
       "platform": "gba",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "gba-5",
       "name": "Vert Feuille",
       "platform": "gba",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "nds-1",
       "name": "Diamant",
       "platform": "nds",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "nds-2",
       "name": "Perle",
       "platform": "nds",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "nds-3",
       "name": "Platine",
       "platform": "nds",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "nds-4",
       "name": "Or HeartGold",
       "platform": "nds",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "nds-5",
       "name": "Argent SoulSilver",
       "platform": "nds",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "nds-6",
       "name": "Noir",
       "platform": "nds",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "nds-7",
       "name": "Blanc",
       "platform": "nds",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "nds-8",
       "name": "Noir 2",
       "platform": "nds",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "nds-9",
       "name": "Blanc 2",
       "platform": "nds",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "3ds-1",
       "name": "X",
       "platform": "3ds",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "3ds-2",
       "name": "Y",
       "platform": "3ds",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "3ds-3",
       "name": "Rubis Oméga",
       "platform": "3ds",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "3ds-4",
       "name": "Saphir Alpha",
       "platform": "3ds",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "3ds-5",
       "name": "Soleil",
       "platform": "3ds",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "3ds-6",
       "name": "Lune",
       "platform": "3ds",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "3ds-7",
       "name": "Ultra-Soleil",
       "platform": "3ds",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "3ds-8",
       "name": "Ultra-Lune",
       "platform": "3ds",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "switch-1",
       "name": "Let's Go, Pikachu",
       "platform": "switch",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "switch-2",
       "name": "Let's Go, Évoli",
       "platform": "switch",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "switch-3",
       "name": "Épée",
       "platform": "switch",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "switch-4",
       "name": "Bouclier",
       "platform": "switch",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "switch-5",
       "name": "Diamant Étincelant",
       "platform": "switch",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "switch-6",
       "name": "Perle Scintillante",
       "platform": "switch",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "switch-7",
       "name": "Légendes Pokémon : Arceus",
       "platform": "switch",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "switch-8",
       "name": "Écarlate",
       "platform": "switch",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "switch-9",
       "name": "Violet",
       "platform": "switch",
       "region": "EUR",
-      "language": "fr"
+      "language": "fr",
+      "category": "main"
     },
     {
       "id": "switch-10",
       "name": "Légendes Pokémon : Z-A",
       "platform": "switch",
       "region": "EUR",
+      "language": "fr",
+      "category": "main"
+    },
+    {
+      "id": "n64-spin-1",
+      "name": "Pokémon Stadium",
+      "platform": "n64",
+      "category": "spin-off",
+      "region": "EUR",
       "language": "fr"
+    },
+    {
+      "id": "n64-spin-2",
+      "name": "Pokémon Stadium 2",
+      "platform": "n64",
+      "category": "spin-off",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "n64-spin-3",
+      "name": "Pokémon Snap",
+      "platform": "n64",
+      "category": "spin-off",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "n64-spin-4",
+      "name": "Pokémon Puzzle League",
+      "platform": "n64",
+      "category": "spin-off",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "gc-spin-1",
+      "name": "Pokémon Colosseum",
+      "platform": "gc",
+      "category": "spin-off",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "gc-spin-2",
+      "name": "Pokémon XD : Le Souffle des Ténèbres",
+      "platform": "gc",
+      "category": "spin-off",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "gc-spin-3",
+      "name": "Pokémon Channel",
+      "platform": "gc",
+      "category": "spin-off",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "gc-spin-4",
+      "name": "Pokémon Box : Rubis et Saphir",
+      "platform": "gc",
+      "category": "spin-off",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "wii-spin-1",
+      "name": "Pokémon Battle Revolution",
+      "platform": "wii",
+      "category": "spin-off",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "wii-spin-2",
+      "name": "PokéPark Wii : La Grande Aventure de Pikachu",
+      "platform": "wii",
+      "category": "spin-off",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "wii-spin-3",
+      "name": "PokéPark 2 : Le Monde des Vœux",
+      "platform": "wii",
+      "category": "spin-off",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "gbc-spin-1",
+      "name": "Pokémon Trading Card Game",
+      "platform": "gbc",
+      "category": "spin-off",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "gbc-spin-2",
+      "name": "Pokémon Pinball",
+      "platform": "gbc",
+      "category": "spin-off",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "gba-spin-1",
+      "name": "Pokémon Pinball : Rubis & Saphir",
+      "platform": "gba",
+      "category": "spin-off",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "gba-spin-2",
+      "name": "Pokémon Donjon Mystère : Équipe de Secours Rouge",
+      "platform": "gba",
+      "category": "spin-off",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "nds-spin-1",
+      "name": "Pokémon Donjon Mystère : Équipe de Secours Bleue",
+      "platform": "nds",
+      "category": "spin-off",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "nds-spin-2",
+      "name": "Pokémon Donjon Mystère : Explorateurs du Temps",
+      "platform": "nds",
+      "category": "spin-off",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "nds-spin-3",
+      "name": "Pokémon Donjon Mystère : Explorateurs de l'Ombre",
+      "platform": "nds",
+      "category": "spin-off",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "nds-spin-4",
+      "name": "Pokémon Donjon Mystère : Explorateurs du Ciel",
+      "platform": "nds",
+      "category": "spin-off",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "nds-spin-5",
+      "name": "Pokémon Ranger",
+      "platform": "nds",
+      "category": "spin-off",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "nds-spin-6",
+      "name": "Pokémon Ranger : Nuit sur Almia",
+      "platform": "nds",
+      "category": "spin-off",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "nds-spin-7",
+      "name": "Pokémon Ranger : Sillages de Lumière",
+      "platform": "nds",
+      "category": "spin-off",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "nds-spin-8",
+      "name": "Pokémon Dash",
+      "platform": "nds",
+      "category": "spin-off",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "nds-spin-9",
+      "name": "Pokémon Link!",
+      "platform": "nds",
+      "category": "spin-off",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "nds-spin-10",
+      "name": "Pokémon Conquest",
+      "platform": "nds",
+      "category": "spin-off",
+      "region": "EUR",
+      "language": "en"
+    },
+    {
+      "id": "3ds-spin-1",
+      "name": "Super Pokémon Rumble",
+      "platform": "3ds",
+      "category": "spin-off",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "3ds-spin-2",
+      "name": "Pokémon Donjon Mystère : Les Portes de l'Infini",
+      "platform": "3ds",
+      "category": "spin-off",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "3ds-spin-3",
+      "name": "Pokémon Méga Donjon Mystère",
+      "platform": "3ds",
+      "category": "spin-off",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "3ds-spin-4",
+      "name": "Détective Pikachu",
+      "platform": "3ds",
+      "category": "spin-off",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "3ds-spin-5",
+      "name": "Pokémon Art Academy",
+      "platform": "3ds",
+      "category": "spin-off",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "switch-spin-1",
+      "name": "Pokkén Tournament DX",
+      "platform": "switch",
+      "category": "spin-off",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "switch-spin-2",
+      "name": "New Pokémon Snap",
+      "platform": "switch",
+      "category": "spin-off",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "switch-spin-3",
+      "name": "Pokémon Donjon Mystère : Équipe de Secours DX",
+      "platform": "switch",
+      "category": "spin-off",
+      "region": "EUR",
+      "language": "fr"
+    },
+    {
+      "id": "switch-spin-4",
+      "name": "Détective Pikachu : Le Retour",
+      "platform": "switch",
+      "category": "spin-off",
+      "region": "EUR",
+      "language": "fr"
+    }
+  ],
+  "consoles": [
+    {
+      "id": "console-1",
+      "platform": "gb",
+      "name": "Game Boy",
+      "edition": "standard"
+    },
+    {
+      "id": "console-2",
+      "platform": "gbc",
+      "name": "Game Boy Color",
+      "edition": "standard"
+    },
+    {
+      "id": "console-3",
+      "platform": "gba",
+      "name": "Game Boy Advance",
+      "edition": "standard"
+    },
+    {
+      "id": "console-4",
+      "platform": "gba",
+      "name": "Game Boy Advance SP",
+      "edition": "standard"
+    },
+    {
+      "id": "console-5",
+      "platform": "gba",
+      "name": "Game Boy Micro",
+      "edition": "standard"
+    },
+    {
+      "id": "console-6",
+      "platform": "nds",
+      "name": "Nintendo DS",
+      "edition": "standard"
+    },
+    {
+      "id": "console-7",
+      "platform": "nds",
+      "name": "Nintendo DS Lite",
+      "edition": "standard"
+    },
+    {
+      "id": "console-8",
+      "platform": "nds",
+      "name": "Nintendo DSi",
+      "edition": "standard"
+    },
+    {
+      "id": "console-9",
+      "platform": "nds",
+      "name": "Nintendo DSi XL",
+      "edition": "standard"
+    },
+    {
+      "id": "console-10",
+      "platform": "3ds",
+      "name": "Nintendo 3DS",
+      "edition": "standard"
+    },
+    {
+      "id": "console-11",
+      "platform": "3ds",
+      "name": "Nintendo 3DS XL",
+      "edition": "standard"
+    },
+    {
+      "id": "console-12",
+      "platform": "3ds",
+      "name": "Nintendo 2DS",
+      "edition": "standard"
+    },
+    {
+      "id": "console-13",
+      "platform": "3ds",
+      "name": "New Nintendo 3DS",
+      "edition": "standard"
+    },
+    {
+      "id": "console-14",
+      "platform": "3ds",
+      "name": "New Nintendo 3DS XL",
+      "edition": "standard"
+    },
+    {
+      "id": "console-15",
+      "platform": "3ds",
+      "name": "New Nintendo 2DS XL",
+      "edition": "standard"
+    },
+    {
+      "id": "console-16",
+      "platform": "n64",
+      "name": "Nintendo 64",
+      "edition": "standard"
+    },
+    {
+      "id": "console-17",
+      "platform": "gc",
+      "name": "Nintendo GameCube",
+      "edition": "standard"
+    },
+    {
+      "id": "console-18",
+      "platform": "wii",
+      "name": "Wii",
+      "edition": "standard"
+    },
+    {
+      "id": "console-19",
+      "platform": "switch",
+      "name": "Nintendo Switch",
+      "edition": "standard"
+    },
+    {
+      "id": "console-20",
+      "platform": "switch",
+      "name": "Nintendo Switch Lite",
+      "edition": "standard"
+    },
+    {
+      "id": "console-21",
+      "platform": "switch",
+      "name": "Nintendo Switch OLED",
+      "edition": "standard"
     }
   ]
 }
