@@ -682,6 +682,7 @@ for(const id of ['exploreGen','exploreGame','exploreCategory','explorePlace','it
 
 let goalToken=0,goalGame='';
 const goalCache=new Map();
+const goalSpeciesChains=new Map();
 function goalHistoricalEvent(n,v){if(!['brilliant-diamond','shining-pearl'].includes(v))return '';return ({491:'Carte Membre déjà reçue',492:'Lettre Chen déjà reçue',490:'Œuf de Manaphy déjà reçu'})[n]||''}
 function goalNeedsWork(n){const d=data[n]||{};const ids=Array.isArray(d.formIds)?d.formIds:[0,...Object.keys(d.forms||{}).map(Number)];const required=n===327?[0]:ids.filter(id=>!d.optionalFormIds?.includes(id));return (required.length?required:[0]).some(id=>{const record=id?d.forms?.[id]:d;return record?.obt!=='captured'||(rules.shiny&&record.shiny!=='yes')})}
 function paintGoals(v){const cached=goalCache.get(v);if(!cached)return;const {found,failures,indirect=new Set()}=cached,box=$('goalResults');
@@ -704,24 +705,29 @@ async function loadGoals(v){
  const areas=[...new Set((group.regions||[]).map(x=>x.url))];
  const regions=await Promise.all(areas.map(u=>guideFetch(u)));
  const locations=[...new Set(regions.flatMap(x=>x.locations.map(l=>l.url)))];
+ const progress=(label,i,total)=>{if(token===goalToken)box.textContent=label+' '+Math.min(i,total)+' / '+total;};
  const found=new Set();let failures=0;
  for(let i=0;i<locations.length;i+=8){
  if(token!==goalToken)return;
+ progress('Recherche des lieux :',i,locations.length);
  await Promise.all(locations.slice(i,i+8).map(async u=>{try{const l=await guideFetch(u);for(const a of l.areas){try{const d=await guideFetch(a.url);for(const p of d.pokemon_encounters)if(p.version_details.some(x=>x.version.name===v))found.add(Number(p.pokemon.url.split('/').filter(Boolean).pop()))}catch(e){failures++}}}catch(e){failures++}}));
  }
  if(token!==goalToken)return;
  const indirect=new Set();
  const roots=new Set([...found,...(starterSets[v]||[])].filter(n=>n>=1&&n<=1025));
  for(let n=1;n<=1025;n++)if(giftDonors[n+':'+v]||officialSaveBonus(n,v))roots.add(n);
- const chains=new Map();const rootList=[...roots];
+ const chains=new Map();const rootList=[...roots].filter(n=>!goalSpeciesChains.has(n));
+ for(const n of roots){const u=goalSpeciesChains.get(n);if(u)chains.set(u,true)}
  for(let i=0;i<rootList.length;i+=8){
  if(token!==goalToken)return;
- await Promise.all(rootList.slice(i,i+8).map(async n=>{try{const sp=await guideFetch('https://pokeapi.co/api/v2/pokemon-species/'+n);if(sp.evolution_chain?.url)chains.set(sp.evolution_chain.url,true)}catch(e){failures++}}));
+ progress('Recherche des familles :',i,rootList.length);
+ await Promise.all(rootList.slice(i,i+8).map(async n=>{try{const sp=await guideFetch('https://pokeapi.co/api/v2/pokemon-species/'+n);if(sp.evolution_chain?.url){chains.set(sp.evolution_chain.url,true);goalSpeciesChains.set(n,sp.evolution_chain.url)}}catch(e){failures++}}));
  }
  const urls=[...chains.keys()];
  for(let i=0;i<urls.length;i+=8){
  if(token!==goalToken)return;
- await Promise.all(urls.slice(i,i+8).map(async u=>{try{const chain=await guideFetch(u);function visit(node,parentAvailable){const n=Number(node.species.url.split('/').filter(Boolean).pop());const possible=parentAvailable&&genOf(n)<=versionGroups.findIndex(g=>g.includes(v))+1&&node.evolution_details.some(d=>d.version_group?.name===gameGroup[v]);if(possible&&!roots.has(n))indirect.add(n);for(const child of node.evolves_to||[])visit(child,roots.has(n)||possible)}visit(chain.chain,false)}catch(e){failures++}}));
+ progress('Analyse des évolutions :',i,urls.length);
+ await Promise.all(urls.slice(i,i+8).map(async u=>{try{const chain=await guideFetch(u);function index(node){const id=Number(node.species.url.split('/').filter(Boolean).pop());goalSpeciesChains.set(id,u);for(const child of node.evolves_to||[])index(child)}index(chain.chain);function visit(node,parentAvailable){const n=Number(node.species.url.split('/').filter(Boolean).pop());const possible=parentAvailable&&genOf(n)<=versionGroups.findIndex(g=>g.includes(v))+1&&node.evolution_details.some(d=>d.version_group?.name===gameGroup[v]);if(possible&&!roots.has(n))indirect.add(n);for(const child of node.evolves_to||[])visit(child,roots.has(n)||possible)}visit(chain.chain,false)}catch(e){failures++}}));
  }
  if(token!==goalToken)return;
  goalCache.set(v,{found,failures,indirect});paintGoals(v);
