@@ -1114,6 +1114,78 @@
       "name": "Nintendo Switch 2",
       "edition": "standard",
       "verification": "pending"
+    },
+    {
+      "id": "collector-25",
+      "platform": "gba",
+      "name": "Game Boy Advance",
+      "edition": "Suicune",
+      "region": "JPN",
+      "category": "pokemon",
+      "verification": "pending"
+    },
+    {
+      "id": "collector-26",
+      "platform": "gba",
+      "name": "Game Boy Advance",
+      "edition": "Celebi",
+      "region": "JPN",
+      "category": "pokemon",
+      "verification": "pending"
+    },
+    {
+      "id": "collector-27",
+      "platform": "gba",
+      "name": "Game Boy Advance SP",
+      "edition": "Kyogre",
+      "region": "JPN",
+      "category": "pokemon",
+      "verification": "pending"
+    },
+    {
+      "id": "collector-28",
+      "platform": "gba",
+      "name": "Game Boy Advance SP",
+      "edition": "Groudon",
+      "region": "JPN",
+      "category": "pokemon",
+      "verification": "pending"
+    },
+    {
+      "id": "collector-29",
+      "platform": "gba",
+      "name": "Game Boy Advance SP",
+      "edition": "Torchic",
+      "region": "USA",
+      "category": "pokemon",
+      "verification": "pending"
+    },
+    {
+      "id": "collector-30",
+      "platform": "3ds",
+      "name": "Nintendo 3DS XL",
+      "edition": "Évoli",
+      "region": "JPN",
+      "category": "pokemon",
+      "verification": "pending"
+    },
+    {
+      "id": "collector-31",
+      "platform": "3ds",
+      "name": "Nintendo 3DS XL",
+      "edition": "Dracaufeu",
+      "region": "JPN",
+      "category": "pokemon",
+      "verification": "pending"
+    },
+    {
+      "id": "collector-32",
+      "platform": "3ds",
+      "name": "New Nintendo 3DS",
+      "edition": "Pokémon 20e anniversaire",
+      "region": "USA",
+      "category": "pokemon",
+      "verification": "pending"
     }
   ]
 }
