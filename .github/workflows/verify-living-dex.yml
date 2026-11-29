@@ -144,6 +144,11 @@ jobs:
           assert.equal(permanent(647,'shield').shiny,false);
           assert.equal(permanent(647,'red'),null);
           assert.equal(permanent(493,'brilliant-diamond'),null);
+          assert.equal(permanent(251,'crystal').shiny,true);
+          assert.equal(permanent(251,'gold'),null);
+          assert.equal(permanent(648,'scarlet').shiny,false);
+          assert.equal(c(25,'lets-go-pikachu',0,'go').status,'Incompatible');
+          assert.equal(r('sword','scarlet',25).status,'Conditionnel');
           JS
       - name: Tester la collection mobile et sa persistance
         run: |
