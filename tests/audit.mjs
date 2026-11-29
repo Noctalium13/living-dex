@@ -32,8 +32,16 @@ for(id=start;id<=end;id++){
  const s=await page.evaluate(async n=>{try{return await guideFetch('https://pokeapi.co/api/v2/pokemon-species/'+n)}catch{return null}},id);
  if(!s){add('error','source','Espèce inaccessible');continue}
  if(!s.names.some(x=>x.language.name==='fr'))add('warning','nom','Nom français absent');
- const missing=await page.evaluate(s=>versionGroups.flat().filter(v=>versionGroups.findIndex(g=>g.includes(v))+1>=genOf(s.id)&&!s.flavor_text_entries.some(e=>e.language.name==='fr'&&e.version.name===v)),s);
- const historical=await page.evaluate(async ({s,missing})=>{const name=s.names.find(x=>x.language.name==='fr')?.name;if(!name)return [];return Promise.all(missing.map(async v=>{const g=versionGroups.findIndex(x=>x.includes(v))+1;try{return {v,found:!!await historicalDescription(name+'/Génération '+g,v)}}catch{return {v,found:false,unreachable:true}}}))},{s,missing});for(const h of historical)if(!h.found)add('review','description',h.v+(h.unreachable?' : source historique inaccessible':' : texte non confirmé'));
+ const missing=await page.evaluate(s=>{
+ const known=new Set(s.flavor_text_entries.map(e=>e.version?.name).filter(Boolean));
+ return versionGroups.flat().filter(v=>versionGroups.findIndex(g=>g.includes(v))+1>=genOf(s.id)&&!s.flavor_text_entries.some(e=>e.language.name==='fr'&&e.version.name===v&&e.flavor_text.trim())).map(v=>({v,expected:known.has(v)}));
+ },s);
+ const historical=await page.evaluate(async ({s,missing})=>{const name=s.names.find(x=>x.language.name==='fr')?.name;if(!name)return [];return Promise.all(missing.map(async ({v,expected})=>{const g=versionGroups.findIndex(x=>x.includes(v))+1;try{return {v,expected,found:!!await historicalDescription(name+'/Génération '+g,v)}}catch{return {v,expected,found:false,unreachable:true}}}))},{s,missing});
+ for(const h of historical)if(!h.found){
+ if(h.unreachable)add('warning','description-source',h.v+' : source historique inaccessible');
+ else if(h.expected)add('review','description',h.v+' : entrée attestée mais texte français non confirmé');
+ else add('info','description-perimetre',h.v+' : existence de l’entrée non attestée');
+ }
  await page.evaluate(async n=>{edit(n);await loadForms(n)},id);
  await check();
  const forms=await page.evaluate(()=>formList.map(f=>({id:f.id,label:f.label})));
