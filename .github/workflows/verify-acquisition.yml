@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - '.github/workflows/verify-acquisition.yml'
+      - 'index.html'
 jobs:
   acquisition:
     runs-on: ubuntu-latest
