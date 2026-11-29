@@ -897,7 +897,19 @@ installKeyboardButtons();render();applyModuleRoute();
  ko:['메뉴','등록 항목','조건 충족','도감 진행률','컬렉션 상세 진행률','언어','닫기'],
  zh:['菜单','已登记','符合规则','图鉴进度','收藏详细进度','语言','关闭']
  };
- function applyNavigation(){const g=general[language]||general.fr;const menu=document.querySelector('#homeMenu summary');menu.firstChild.textContent='☰ '+g[0]+' ';document.querySelectorAll('.stats .stat span').forEach((el,i)=>{if(i<3)el.textContent=g[i+1]});const progress=document.querySelector('main details.panel summary');if(progress)progress.textContent=g[4];document.getElementById('languageOpen').textContent='🌐 '+g[5];const t=navigation[language]||navigation.fr;document.title=t[0];document.querySelector('#homeHeader h1').textContent=t[0];['trainerOpen','exploreOpen','itemsOpen','showRules','cloudOpen'].forEach((id,i)=>document.getElementById(id).textContent=t[i+1]);}
+ const headings={
+ fr:['Mes dresseurs','Encyclopédie des objets','Explorateur de lieux','Sauvegarde en ligne','Mes règles du Living Dex'],
+ en:['My trainers','Item encyclopedia','Location explorer','Cloud backup','My Living Dex rules'],
+ es:['Mis entrenadores','Enciclopedia de objetos','Explorador de lugares','Copia en la nube','Mis reglas del Living Dex'],
+ de:['Meine Trainer','Item-Lexikon','Orte erkunden','Cloud-Sicherung','Meine Living-Dex-Regeln'],
+ it:['I miei Allenatori','Enciclopedia strumenti','Esplora luoghi','Backup online','Le mie regole del Living Dex'],
+ pt:['Meus treinadores','Enciclopédia de itens','Explorador de locais','Backup na nuvem','Minhas regras do Living Dex'],
+ pl:['Moi trenerzy','Encyklopedia przedmiotów','Eksplorator miejsc','Kopia w chmurze','Moje zasady Living Dex'],
+ ja:['トレーナー','道具図鑑','場所検索','クラウド保存','リビング図鑑のルール'],
+ ko:['트레이너','도구 도감','장소 탐색','클라우드 백업','리빙 도감 규칙'],
+ zh:['我的训练家','道具百科','地点探索','云端备份','全图鉴规则']
+ };
+ function applyNavigation(){const g=general[language]||general.fr;document.documentElement.lang=language==='zh'?'zh-Hans':language;const h=headings[language]||headings.fr;['trainerDialog','itemsDialog','exploreDialog','cloudDialog','rulesDialog'].forEach((id,i)=>{const el=document.querySelector('#'+id+' h2');if(el)el.textContent=h[i]});['trainerClose','cloudClose','closeRules'].forEach(id=>{document.getElementById(id).textContent=g[6]});const menu=document.querySelector('#homeMenu summary');menu.firstChild.textContent='☰ '+g[0]+' ';document.querySelectorAll('.stats .stat span').forEach((el,i)=>{if(i<3)el.textContent=g[i+1]});const progress=document.querySelector('main details.panel summary');if(progress)progress.textContent=g[4];document.getElementById('languageOpen').textContent='🌐 '+g[5];const t=navigation[language]||navigation.fr;document.title=t[0];document.querySelector('#homeHeader h1').textContent=t[0];['trainerOpen','exploreOpen','itemsOpen','showRules','cloudOpen'].forEach((id,i)=>document.getElementById(id).textContent=t[i+1]);}
  function render(){applyNavigation();const t=labels[language]||labels.en;document.getElementById('languageTitle').textContent=general[language][5];document.getElementById('languageClose').textContent=general[language][6];document.getElementById('languageNotice').textContent=t[2];choices.replaceChildren();for(const [id,name] of Object.entries(languages)){const b=document.createElement('button');b.type='button';b.className='secondary';b.textContent=name;b.lang=id;b.setAttribute('aria-pressed',String(id===language));b.onclick=()=>{language=id;try{localStorage.setItem(key,id)}catch{}render();document.dispatchEvent(new CustomEvent('living-dex-language',{detail:id}))};choices.append(b)}}
  document.getElementById('languageOpen').onclick=()=>{render();dialog.showModal()};document.getElementById('languageClose').onclick=()=>dialog.close();
  window.livingDexLanguage=()=>language;render();
