@@ -606,7 +606,8 @@ function transferCompatibility(n,game,form=0,origin='',viaOtherGame=false){
  if(lets.includes(game)){
  if(n>151&&![808,809].includes(n))return result('Incompatible','Espèce absente de Let’s Go.');
  if(viaOtherGame)return result('Incompatible','Un passage dans un autre jeu Switch interdit le retour dans Let’s Go.');
- if(origin==='home'||origin==='go')return result('Non vérifiée','La provenance HOME ou GO seule ne suffit pas : vérifier un passage antérieur par Let’s Go et son historique. GO Park est un parcours distinct.');
+ if(origin==='go')return result('Incompatible','Le transfert GO vers HOME ne permet pas de rejoindre Let’s Go. Utiliser GO Park directement pour les espèces et formes admissibles.');
+ if(origin==='home')return result('Non vérifiée','Vérifier un passage antérieur par Let’s Go et son historique.');
  if(origin&&!lets.includes(origin))return result('Incompatible','Un Pokémon provenant d’un autre jeu principal ne peut pas entrer dans Let’s Go via HOME.');
  }
  if(sinnoh.includes(game)&&n>493)return result('Incompatible','Espèce postérieure au Pokédex national de ces remakes.');
@@ -617,6 +618,9 @@ function transferCompatibility(n,game,form=0,origin='',viaOtherGame=false){
  if(selected?.transform)return result('Incompatible','Transformation temporaire : transférer le Pokémon sous sa forme permanente, pas sous cette transformation.');
  if(sinnoh.includes(game)&&selected&&/-(alola|galar|hisui|paldea)(-|$)/.test(selected.key))return result('Incompatible','Les formes régionales alternatives ne sont pas prises en charge dans ces remakes.');
  if(lets.includes(game)&&selected&&/-(galar|hisui|paldea)(-|$)/.test(selected.key))return result('Incompatible','Cette forme régionale est postérieure à Let’s Go.');
+ if(selected&&typeof encounterRows!=='undefined'&&typeof activeForm!=='undefined'&&activeForm===form&&encounterRows.some(r=>r.version===game))return result('Conditionnel','Rencontre documentée pour cette forme exacte dans le jeu cible ; vérifier la provenance et les restrictions HOME.');
+ if(lets.includes(game)&&selected&&/-alola$/.test(selected.key)&&lets.includes(origin))return result('Conditionnel','Forme d’Alola admissible si elle provient de Let’s Go et n’a jamais rejoint un autre jeu Switch.');
+
  // Form IDs alone do not establish transferability; resolve the exact variety before drawing conclusions.
  return result('Non vérifiée','Forme alternative sélectionnée (identifiant '+form+'). Vérifier sa disponibilité exacte et ses restrictions dans HOME ; une compatibilité de l’espèce de base ne suffit pas.');
  }
