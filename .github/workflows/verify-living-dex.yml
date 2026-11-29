@@ -154,6 +154,7 @@ jobs:
           assert.equal(checkForm(19,'scarlet',10002).status,'Incompatible');
           assert.equal(checkForm(19,'lets-go-pikachu',10001,'lets-go-eevee').status,'Conditionnel');
           assert.equal(checkForm(19,'scarlet',10001).status,'Non vérifiée');
+          assert.equal(checkForm(19,'lets-go-pikachu',10002,'home').status,'Incompatible');
           JS
       - name: Tester la collection mobile et sa persistance
         run: |
