@@ -188,6 +188,8 @@ async function getName(n){
  const task=(async()=>{try{let r=await fetch('https://pokeapi.co/api/v2/pokemon-species/'+n);if(!r.ok)throw Error('HTTP '+r.status);let j=await r.json();let fr=j.names.find(x=>x.language.name==='fr');if(!fr)return 'Pokémon #'+n;names[n]=fr.name;localStorage.setItem(NAMES,JSON.stringify(names));return names[n]}catch(e){return 'Pokémon #'+n}})();pending.set(n,task);try{return await task}finally{pending.delete(n)}
 }
 const localizedNameKey='livingDex.speciesNames.v2';let localizedNames={};try{localizedNames=JSON.parse(localStorage.getItem(localizedNameKey)||'{}')||{}}catch{}const localizedPending=new Map();
+async function loadDexNameIndex(){try{const res=await fetch('./data/species-names.json');if(!res.ok)return;const rows=await res.json();for(const [id,row] of Object.entries(rows)){if(!/^\d+$/.test(id)||!row.fr||!row.en)continue;localizedNames[id]={...localizedNames[id],...row}}render()}catch{}}
+window.addEventListener('DOMContentLoaded',loadDexNameIndex,{once:true});
 function dexLanguage(){return window.livingDexLanguage?.()||'fr'}
 function dexName(n,lang=dexLanguage()){const row=localizedNames[n]||{};return row[lang]||(lang==='fr'?names[n]:null)||null}
 function dexSearchNormalize(value){return String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
