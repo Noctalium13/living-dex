@@ -593,11 +593,31 @@ function transferCompatibility(n,game,form=0,origin='',viaOtherGame=false){
  if(form)return result('Non vérifiée','La compatibilité de la forme exacte doit être contrôlée dans HOME.');
  return result('Non vérifiée','Une espèce admissible par génération ne garantit pas sa présence dans le jeu. Contrôler le Pokédex de destination et la provenance dans HOME.');
 }
+function transferRoute(origin,destination,n,form=0,viaOtherGame=false,now=Date.now()){
+ const modern=['lets-go-pikachu','lets-go-eevee','sword','shield','brilliant-diamond','shining-pearl','legends-arceus','scarlet','violet'];
+ const legacy=transferGuide(origin,now);
+ if(!modern.includes(destination))return {status:'Non vérifiée',detail:'Les échanges et transferts locaux vers les anciens jeux nécessitent un contrôle distinct ; HOME ne permet aucun retour vers ces jeux.'};
+ const check=transferCompatibility(n,destination,form,origin,viaOtherGame);
+ if(check.status==='Incompatible')return check;
+ if(!modern.includes(origin)&&origin!=='home'&&origin!=='go'){
+ if(!legacy.length)return {status:'Non vérifiée',detail:'Provenance non reconnue.'};
+ if(legacy[0].status==='Service fermé')return {status:'Incompatible',detail:'Le parcours depuis le jeu ancien nécessite Banque Pokémon, désormais fermée. Un Pokémon déjà dans HOME constitue un cas distinct.'};
+ return {status:'Conditionnel',detail:legacy[0].route+' → jeu de destination. '+legacy[0].detail+' '+check.detail};
+ }
+ return {status:'Non vérifiée',detail:'Passage via HOME ; '+check.detail};
+}
 function renderTransferGuide(game,box){
  const rows=transferGuide(game);if(!rows.length)return;
  const section=document.createElement('details');section.className='encCard';const title=document.createElement('summary');title.textContent='Transferts officiels et compatibilité';section.append(title);
  const warning=document.createElement('p');warning.textContent='Les transferts ne constituent pas une preuve d’obtention native et ne modifient pas le jeu d’origine. Compatibilité de ce Pokémon à confirmer.';section.append(warning);
- const compatibility=transferCompatibility(current,game,activeForm);const check=document.createElement('p');check.textContent='Entrée dans le jeu sélectionné via HOME : '+compatibility.status+' · '+compatibility.detail;section.append(check);
+ const modern=['lets-go-pikachu','lets-go-eevee','sword','shield','brilliant-diamond','shining-pearl','legends-arceus','scarlet','violet'];
+ const check=document.createElement('p');
+ if(modern.includes(game)){const compatibility=transferCompatibility(current,game,activeForm);check.textContent='Entrée dans le jeu sélectionné via HOME : '+compatibility.status+' · '+compatibility.detail;}else check.textContent='HOME ne permet pas de renvoyer un Pokémon vers ce jeu ancien.';
+ section.append(check);
+ const label=document.createElement('p');label.textContent='Jeu de destination (simulation, sans modifier la collection)';section.append(label);
+ const choices=document.createElement('div');choices.className='transformChoices';const result=document.createElement('p');result.setAttribute('aria-live','polite');
+ for(const dest of modern){const b=document.createElement('button');b.type='button';b.className='secondary';b.textContent=explorerGames[dest]||dest;b.setAttribute('aria-pressed','false');b.onclick=()=>{for(const x of choices.children)x.setAttribute('aria-pressed',String(x===b));const route=transferRoute(game,dest,current,activeForm);result.textContent=route.status+' · '+route.detail};choices.append(b)}
+ section.append(choices,result);
  for(const row of rows){const p=document.createElement('p'),strong=document.createElement('strong'),source=document.createElement('a');strong.textContent=row.route+' · '+row.status;source.href=row.url;source.target='_blank';source.rel='noopener';source.textContent=' Source officielle';p.append(strong,document.createElement('br'),document.createTextNode(row.detail),source);section.append(p)}box.append(section);
 }
 function renderAcquisitionEvidence(n,game,rows,box){
