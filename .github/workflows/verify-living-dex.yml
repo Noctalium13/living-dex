@@ -68,6 +68,20 @@ jobs:
           await page.waitForSelector('#list .entry',{timeout:30000});
           assert(await page.evaluate(()=>window.livingDexLanguage())==='zh','Language persistence');
           assert(JSON.stringify(await snapshot())===JSON.stringify(before),'Collection changed after reload');
+          const legacy={version:1,data:{4:{obt:'captured',sex:'Mâle',trainerId:'00123'}},names:{}};
+          const messages=[];
+          page.on('dialog',async d=>{messages.push(d.type());await d.accept()});
+          await page.locator('#file').setInputFiles({name:'legacy.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(legacy))});
+          await page.waitForFunction(expected=>localStorage.getItem('livingDex.v1')===expected,JSON.stringify(legacy.data));
+          assert(messages.includes('confirm'),'Import confirmation missing');
+          const downloadPromise=page.waitForEvent('download');
+          await page.evaluate(()=>document.querySelector('#export').click());
+          const download=await downloadPromise;
+          const exported=JSON.parse(fs.readFileSync(await download.path(),'utf8'));
+          assert(exported.version===2,'Export version changed');
+          assert(JSON.stringify(exported.data)===JSON.stringify(legacy.data),'Export data mismatch');
+          assert(exported.rules&&exported.names,'Export fields missing');
+          console.log('Import historique et export JSON : OK');
           await browser.close();
           if(errors.length)throw Error(errors.join('\n'));
           JS
