@@ -1,0 +1,43 @@
+name: Vérification des jaquettes
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/verify-covers.yml'
+jobs:
+  covers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium
+      - name: Contrôler les versions
+        run: |
+          python3 -m http.server 8765 &
+          node --input-type=module <<'JS'
+          import {chromium} from 'playwright';
+          import fs from 'node:fs';
+          const browser=await chromium.launch();
+          const page=await browser.newPage();
+          await page.goto('http://127.0.0.1:8765/');
+          const rows=await page.evaluate(async()=>{
+            const games=versionGroups.flat(), rows=[];
+            for(const v of games){
+              const c=await resolveCover(v);
+              rows.push({game:v,url:c?.url||null,label:c?.label||'Indisponible'});
+            }
+            return rows;
+          });
+          fs.writeFileSync('jaquettes.json',JSON.stringify(rows,null,2));
+          console.log(JSON.stringify(rows,null,2));
+          await browser.close();
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rapport-jaquettes
+          path: jaquettes.json
