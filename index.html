@@ -885,8 +885,20 @@ installKeyboardButtons();render();applyModuleRoute();
  ko:['나의 리빙 도감','트레이너','장소 탐색','도구 도감','나의 규칙','클라우드 백업'],
  zh:['我的全图鉴','我的训练家','地点探索','道具百科','我的规则','云端备份']
  };
- function applyNavigation(){const t=navigation[language]||navigation.fr;document.title=t[0];document.querySelector('#homeHeader h1').textContent=t[0];['trainerOpen','exploreOpen','itemsOpen','showRules','cloudOpen'].forEach((id,i)=>document.getElementById(id).textContent=t[i+1]);}
- function render(){applyNavigation();const t=labels[language]||labels.en;document.getElementById('languageTitle').textContent=t[0];document.getElementById('languageClose').textContent=t[1];document.getElementById('languageNotice').textContent=t[2];choices.replaceChildren();for(const [id,name] of Object.entries(languages)){const b=document.createElement('button');b.type='button';b.className='secondary';b.textContent=name;b.lang=id;b.setAttribute('aria-pressed',String(id===language));b.onclick=()=>{language=id;try{localStorage.setItem(key,id)}catch{}render();document.dispatchEvent(new CustomEvent('living-dex-language',{detail:id}))};choices.append(b)}}
+ const general={
+ fr:['Menu','Fiches renseignées','Conformes','Progression du dex','Progression détaillée de ma collection','Langue','Fermer'],
+ en:['Menu','Recorded entries','Compliant','Dex progress','Detailed collection progress','Language','Close'],
+ es:['Menú','Fichas registradas','Conformes','Progreso de la Pokédex','Progreso detallado de la colección','Idioma','Cerrar'],
+ de:['Menü','Erfasste Einträge','Regelkonform','Pokédex-Fortschritt','Detaillierter Sammlungsfortschritt','Sprache','Schließen'],
+ it:['Menu','Schede registrate','Conformi','Progresso del Pokédex','Progresso dettagliato della collezione','Lingua','Chiudi'],
+ pt:['Menu','Registros preenchidos','Conformes','Progresso da Pokédex','Progresso detalhado da coleção','Idioma','Fechar'],
+ pl:['Menu','Zapisane wpisy','Zgodne','Postęp Pokédexu','Szczegółowy postęp kolekcji','Język','Zamknij'],
+ ja:['メニュー','登録済み','条件達成','図鑑の進捗','コレクションの詳細進捗','言語','閉じる'],
+ ko:['메뉴','등록 항목','조건 충족','도감 진행률','컬렉션 상세 진행률','언어','닫기'],
+ zh:['菜单','已登记','符合规则','图鉴进度','收藏详细进度','语言','关闭']
+ };
+ function applyNavigation(){const g=general[language]||general.fr;const menu=document.querySelector('#homeMenu summary');menu.firstChild.textContent='☰ '+g[0]+' ';document.querySelectorAll('.stats .stat span').forEach((el,i)=>{if(i<3)el.textContent=g[i+1]});const progress=document.querySelector('main details.panel summary');if(progress)progress.textContent=g[4];document.getElementById('languageOpen').textContent='🌐 '+g[5];const t=navigation[language]||navigation.fr;document.title=t[0];document.querySelector('#homeHeader h1').textContent=t[0];['trainerOpen','exploreOpen','itemsOpen','showRules','cloudOpen'].forEach((id,i)=>document.getElementById(id).textContent=t[i+1]);}
+ function render(){applyNavigation();const t=labels[language]||labels.en;document.getElementById('languageTitle').textContent=general[language][5];document.getElementById('languageClose').textContent=general[language][6];document.getElementById('languageNotice').textContent=t[2];choices.replaceChildren();for(const [id,name] of Object.entries(languages)){const b=document.createElement('button');b.type='button';b.className='secondary';b.textContent=name;b.lang=id;b.setAttribute('aria-pressed',String(id===language));b.onclick=()=>{language=id;try{localStorage.setItem(key,id)}catch{}render();document.dispatchEvent(new CustomEvent('living-dex-language',{detail:id}))};choices.append(b)}}
  document.getElementById('languageOpen').onclick=()=>{render();dialog.showModal()};document.getElementById('languageClose').onclick=()=>dialog.close();
  window.livingDexLanguage=()=>language;render();
 })();
