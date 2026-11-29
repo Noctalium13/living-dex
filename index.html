@@ -577,7 +577,7 @@ function acquisitionEvidence(n,game,rows,form=0){
 }
 function transferGuide(game,now=Date.now()){
  const bankEnd=Date.parse('2027-02-26T03:00:00Z');
- const home='https://home.pokemon.com/fr-be/move/',bank='https://www.pokemon.com/uk/pokemon-video-games/pokemon-bank?lang=en_GB';
+ const home='https://home.pokemon.com/fr-be/move/',bank='https://www.pokemon.com/fr/jeux-video-pokemon/banque-pokemon';
  const bankStatus=now<bankEnd?'Conditionnel — fermeture le 26 février 2027 à 04 h (France métropolitaine)':'Service fermé';
  const out=[];
  const add=(route,status,detail,url=home)=>out.push({route,status,detail,url});
@@ -599,12 +599,14 @@ function transferCompatibility(n,game,form=0,origin='',viaOtherGame=false){
  if(viaOtherGame)return result('Incompatible','Un passage dans un autre jeu Switch interdit le retour dans Let’s Go.');
  if(origin==='home'||origin==='go')return result('Non vérifiée','La provenance HOME ou GO seule ne suffit pas : vérifier un passage antérieur par Let’s Go et son historique. GO Park est un parcours distinct.');
  if(origin&&!lets.includes(origin))return result('Incompatible','Un Pokémon provenant d’un autre jeu principal ne peut pas entrer dans Let’s Go via HOME.');
- if(viaOtherGame)return result('Incompatible','Un passage dans un autre jeu Switch interdit le retour dans Let’s Go.');
  }
  if(sinnoh.includes(game)&&n>493)return result('Incompatible','Espèce postérieure au Pokédex national de ces remakes.');
  if(game==='legends-arceus'&&n>905)return result('Incompatible','Espèce introduite après Légendes Arceus.');
  if(['sword','shield'].includes(game)&&n>898)return result('Incompatible','Espèce introduite après Épée et Bouclier.');
  if(form)return result('Non vérifiée','La compatibilité de la forme exacte doit être contrôlée dans HOME.');
+ if(lets.includes(game)&&lets.includes(origin)&&!viaOtherGame)return result('Conditionnel','Espèce de base admissible ; retour possible si le Pokémon est bien issu de Let’s Go et n’a jamais rejoint un autre jeu Switch.');
+ const documented={ 'sword':[151,25,647], 'shield':[151,25,647], 'brilliant-diamond':[151,385,493,25], 'shining-pearl':[151,385,493,25], 'legends-arceus':[489,490,491,492,493,25], 'scarlet':[25,906,909,912], 'violet':[25,906,909,912] };
+ if(documented[game]?.includes(n))return result('Conditionnel','Espèce de base présente dans ce jeu ; vérifier les restrictions de provenance, notamment les légendaires et fabuleux issus de GO, ainsi que l’état individuel dans HOME.');
  return result('Non vérifiée','Une espèce admissible par génération ne garantit pas sa présence dans le jeu. Contrôler le Pokédex de destination et la provenance dans HOME.');
 }
 function transferRoute(origin,destination,n,form=0,viaOtherGame=false,now=Date.now()){
