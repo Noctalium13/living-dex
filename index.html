@@ -121,7 +121,7 @@ button:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid
 <div class="stat"><b id="percent">0%</b><span>Progression du dex</span></div>
 </section>
 <div class="progress"><div id="bar"></div></div>
-<details class="panel" style="margin-bottom:12px"><summary style="cursor:pointer;font-weight:600">Progression détaillée de ma collection</summary><div id="collectionSummary" style="margin:12px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px"></div><div id="formProgress" style="margin:12px 0"></div><details style="margin:12px 0"><summary>Assistant de complétion</summary><div id="completionCounts" style="margin:8px 0"></div><div style="display:flex;flex-wrap:wrap;gap:6px"><button type="button" class="secondary" onclick="setCompletion('missing')">Captures manquantes</button><button type="button" class="secondary" onclick="setCompletion('review')">Conformité à revoir</button><button type="button" class="secondary" onclick="setCompletion('all')">Tous les Pokémon</button></div><small>Utilisez le filtre de génération et ouvrez une fiche pour consulter les méthodes par jeu. Les formes non chargées restent à vérifier.</small></details><div id="generationProgress"></div></details>
+<details class="panel" style="margin-bottom:12px"><summary style="cursor:pointer;font-weight:600">Progression détaillée de ma collection</summary><div id="collectionSummary" style="margin:12px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px"></div><div id="formProgress" style="margin:12px 0"></div><details style="margin:12px 0"><summary>Assistant de complétion</summary><div id="completionCounts" style="margin:8px 0"></div><details><summary>Objectifs par jeu</summary><div id="goalGenerations" class="transformChoices"></div><div id="goalGames" style="display:flex;flex-wrap:wrap;gap:8px"></div><div id="goalResults" aria-live="polite"></div></details><div style="display:flex;flex-wrap:wrap;gap:6px"><button type="button" class="secondary" onclick="setCompletion('missing')">Captures manquantes</button><button type="button" class="secondary" onclick="setCompletion('review')">Conformité à revoir</button><button type="button" class="secondary" onclick="setCompletion('all')">Tous les Pokémon</button></div><small>Utilisez le filtre de génération et ouvrez une fiche pour consulter les méthodes par jeu. Les formes non chargées restent à vérifier.</small></details><div id="generationProgress"></div></details>
 <section class="controls">
 <div class="searchWrap"><input id="search" type="search" enterkeyhint="search" autocomplete="off" placeholder="Rechercher un nom ou un numéro…"><button id="searchDone" type="button" aria-label="Valider la recherche et fermer le clavier">✓</button></div>
 <select id="gen"><option value="all">Toutes les générations</option><option value="1">Génération 1</option><option value="2">Génération 2</option><option value="3">Génération 3</option><option value="4">Génération 4</option><option value="5">Génération 5</option><option value="6">Génération 6</option><option value="7">Génération 7</option><option value="8">Génération 8</option><option value="9">Génération 9</option></select>
@@ -677,5 +677,35 @@ function navigateModule(route){if(location.hash.slice(1)===route){applyModuleRou
 window.addEventListener('hashchange',applyModuleRoute);window.addEventListener('popstate',applyModuleRoute);
 function paintExploreChoices(id){const s=$(id),box=$(id+'Choices');box.replaceChildren();if(s.disabled)return;function add(o){if(!o.value)return;const b=document.createElement('button');b.type='button';b.className='secondary';b.textContent=o.textContent;b.setAttribute('aria-pressed',String(s.value===o.value));b.onclick=()=>{s.value=o.value;s.dispatchEvent(new Event('change'));paintExploreChoices(id)};box.append(b)}for(const child of s.children){if(child.tagName==='OPTGROUP'){if(id==='explorePlace'){const h=document.createElement('h4');h.textContent=child.label;box.append(h)}for(const o of child.children)add(o)}else add(child)}}
 for(const id of ['exploreGen','exploreGame','exploreCategory','explorePlace','itemsGen','itemsGame']){const s=$(id);new MutationObserver(()=>paintExploreChoices(id)).observe(s,{childList:true,subtree:true,attributes:true,attributeFilter:['disabled']});s.addEventListener('change',()=>paintExploreChoices(id));paintExploreChoices(id)}
+
+let goalToken=0,goalGame='';
+function goalChoices(g){
+ const box=$('goalGames');box.replaceChildren();
+ for(const v of versionGroups[g-1]){
+ const b=document.createElement('button');b.type='button';b.className='gameCover';b.style.width='90px';b.setAttribute('aria-pressed',String(goalGame===v));
+ const art=document.createElement('div');art.className='coverArt';const img=document.createElement('img');img.alt='';img.loading='lazy';art.append(img);b.append(art,document.createTextNode(explorerGames[v]||v));coverImage(v,img);
+ b.onclick=()=>{goalGame=v;goalChoices(g);loadGoals(v)};box.append(b);
+ }}
+async function loadGoals(v){
+ const token=++goalToken,box=$('goalResults');box.textContent='Recherche des rencontres documentées…';
+ try{
+ const version=await guideFetch('https://pokeapi.co/api/v2/version/'+v);
+ const group=await guideFetch(version.version_group.url);
+ const areas=[...new Set((group.regions||[]).map(x=>x.url))];
+ const regions=await Promise.all(areas.map(u=>guideFetch(u)));
+ const locations=[...new Set(regions.flatMap(x=>x.locations.map(l=>l.url)))];
+ const found=new Set();let failures=0;
+ for(let i=0;i<locations.length;i+=8){
+ if(token!==goalToken)return;
+ await Promise.all(locations.slice(i,i+8).map(async u=>{try{const l=await guideFetch(u);for(const a of l.areas){try{const d=await guideFetch(a.url);for(const p of d.pokemon_encounters)if(p.version_details.some(x=>x.version.name===v))found.add(Number(p.pokemon.url.split('/').filter(Boolean).pop()))}catch(e){failures++}}}catch(e){failures++}}));
+ }
+ if(token!==goalToken)return;
+ const ids=Array.from({length:1025},(_,i)=>i+1).filter(n=>!collectionState(n).complete&&(!rules.generation||allowedGenerationGame(n,v))&&(found.has(n)||(starterSets[v]||[]).includes(n)||giftDonors[n+':'+v]||officialSaveBonus(n,v)));
+ box.replaceChildren();const p=document.createElement('p');p.textContent=ids.length+' espèces à compléter avec une méthode référencée ou conditionnelle. '+(failures?'Recherche partielle : '+failures+' erreurs. ':'')+'Évolutions, formes spécifiques et distributions non exhaustives ; conformité et Shiny Lock à vérifier dans la fiche.';box.append(p);
+ for(const n of ids){const b=document.createElement('button');b.type='button';b.className='secondary';b.textContent='#'+n+' '+(names[n]||'Pokémon');b.onclick=()=>edit(n);box.append(b);getName(n).then(name=>{b.textContent='#'+n+' '+name})}
+ }catch(e){if(token===goalToken)box.textContent='Données indisponibles. Réessayez en sélectionnant le jeu.'}
+}
+for(let g=1;g<=9;g++){const b=document.createElement('button');b.type='button';b.className='secondary';b.textContent='Gén. '+g;b.onclick=()=>{goalToken++;goalGame='';$('goalResults').replaceChildren();goalChoices(g)};$('goalGenerations').append(b)}
+
 installKeyboardButtons();render();applyModuleRoute();
 </script></body></html>
