@@ -762,6 +762,8 @@ let goalToken=0,goalGame='';
 const goalCache=new Map();
 const goalLimits=new Map();
 const goalSpeciesChains=new Map();
+const goalEncounterIndex=new Map();
+const goalFormSpecies=new Map();
 function goalHistoricalEvent(n,v){if(!['brilliant-diamond','shining-pearl'].includes(v))return '';return ({491:'Carte Membre déjà reçue',492:'Lettre Chen déjà reçue',490:'Œuf de Manaphy déjà reçu'})[n]||''}
 function goalNeedsWork(n){const d=data[n]||{};const ids=Array.isArray(d.formIds)?d.formIds:[0,...Object.keys(d.forms||{}).map(Number)];const required=n===327?[0]:ids.filter(id=>!d.optionalFormIds?.includes(id));return (required.length?required:[0]).some(id=>{const record=id?d.forms?.[id]:d;return record?.obt!=='captured'||(rules.shiny&&record.shiny!=='yes')})}
 function goalHomeRewards(v){
@@ -790,21 +792,26 @@ async function loadGoals(v){
  try{
  const version=await guideFetch('https://pokeapi.co/api/v2/version/'+v);
  const group=await guideFetch(version.version_group.url);
- const areas=[...new Set((group.regions||[]).map(x=>x.url))];
- let failures=0;
+ const areas=[...new Set((group.regions||[]).map(x=>x.url))].sort();
+ const key=areas.join('|');let failures=0;
+ const progress=(label,i,total)=>{if(token===goalToken)box.textContent=label+' '+Math.min(i,total)+' / '+total;};
+ let index=goalEncounterIndex.get(key);
+ if(!index){
+ index=new Map();
  const regions=(await Promise.all(areas.map(async u=>{try{return await guideFetch(u)}catch(e){failures++;return null}}))).filter(Boolean);
  const locations=[...new Set(regions.flatMap(x=>x.locations.map(l=>l.url)))];
- const progress=(label,i,total)=>{if(token===goalToken)box.textContent=label+' '+Math.min(i,total)+' / '+total;};
- const found=new Set(),uncertain=new Set();
  for(let i=0;i<locations.length;i+=8){
  if(token!==goalToken)return;
  progress('Recherche des lieux :',i,locations.length);
- await Promise.all(locations.slice(i,i+8).map(async u=>{try{const l=await guideFetch(u);for(const a of l.areas){if(token!==goalToken)return;try{const d=await guideFetch(a.url);for(const p of d.pokemon_encounters)if(p.version_details.some(x=>x.version.name===v)){const id=Number(p.pokemon.url.split('/').filter(Boolean).pop());if(id>=1&&id<=1025)found.add(id);else if(id>1025){try{const form=await guideFetch(p.pokemon.url);const species=Number(form.species.url.split('/').filter(Boolean).pop());if(species>=1&&species<=1025)found.add(species)}catch(e){failures++}}}}catch(e){failures++}}}catch(e){failures++}}));
+ await Promise.all(locations.slice(i,i+8).map(async u=>{try{const l=await guideFetch(u);for(const a of l.areas){if(token!==goalToken)return;try{const d=await guideFetch(a.url);for(const p of d.pokemon_encounters){let id=Number(p.pokemon.url.split('/').filter(Boolean).pop());if(id>1025){try{if(!goalFormSpecies.has(id)){const form=await guideFetch(p.pokemon.url);goalFormSpecies.set(id,Number(form.species.url.split('/').filter(Boolean).pop()))}id=goalFormSpecies.get(id)}catch(e){failures++;continue}}if(id>=1&&id<=1025)for(const x of p.version_details){const name=x.version.name;if(!index.has(name))index.set(name,new Set());index.get(name).add(id)}}}catch(e){failures++}}}catch(e){failures++}}));
  }
  if(token!==goalToken)return;
+ if(!failures&&key)goalEncounterIndex.set(key,index);
+ }
+ const found=new Set(index.get(v)||[]),uncertain=new Set();
  const indirect=new Set();
  const roots=new Set([...found,...(starterSets[v]||[])].filter(n=>n>=1&&n<=1025));
- for(let n=1;n<=1025;n++)if(giftDonors[n+':'+v]||officialSaveBonus(n,v))roots.add(n);
+ for(let n=1;n<=1025;n++)if(giftDonors[n+':'+v]||officialSaveBonus(n,v)||permanentMythical(n,v))roots.add(n);
  const chains=new Map();const rootList=[...roots].filter(n=>!goalSpeciesChains.has(n));
  for(const n of roots){const u=goalSpeciesChains.get(n);if(u)chains.set(u,true)}
  for(let i=0;i<rootList.length;i+=8){
