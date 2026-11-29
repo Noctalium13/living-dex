@@ -82,7 +82,7 @@ jobs:
           assert.ok(start>=0&&end>start);
           const box={textContent:''},cache=new Map(),index=new Map(),calls=[];
           const node=(n,children=[],details=[])=>({species:{url:'/species/'+n+'/'},evolves_to:children,evolution_details:details});
-          const fixtures={'https://pokeapi.co/api/v2/version/red':{version_group:{url:'group'}},group:{regions:[{url:'region'}]},region:{locations:[{url:'location'}]},location:{areas:[{url:'area'}]},area:{pokemon_encounters:[{pokemon:{url:'/pokemon/1/'},version_details:[{version:{name:'red'}}]},{pokemon:{url:'/pokemon/4/'},version_details:[{version:{name:'blue'}}]}]},'https://pokeapi.co/api/v2/pokemon-species/1':{evolution_chain:{url:'chain'}},chain:{chain:node(1,[node(2,[],[{version_group:{name:'red-blue'}}]),node(3,[],[{version_group:{name:'other'}}])])}};
+          const fixtures={'https://pokeapi.co/api/v2/version/red':{version_group:{url:'group'}},group:{regions:[{url:'region'}]},region:{locations:[{url:'location'}]},location:{areas:[{url:'area'}]},area:{pokemon_encounters:[{pokemon:{url:'/pokemon/1/'},version_details:[{version:{name:'red'}}]},{pokemon:{url:'/pokemon/4/'},version_details:[{version:{name:'blue'}}]}]},'https://pokeapi.co/api/v2/pokemon-species/1':{evolution_chain:{url:'chain'}},chain:{chain:node(1,[node(2,[],[{version_group:{name:'red-blue'}}]),node(3,[],[{version_group:{name:'other'}}]),node(5,[node(6,[],[{version_group:{name:'red-blue'}}])],[{trigger:{name:'level-up'}}])])}};
           const fetch=async u=>{calls.push(u);assert.ok(u in fixtures,u);return fixtures[u]};
           let painted=0;
           const load=new Function('$','guideFetch','goalCache','goalSpeciesChains','paintGoals','starterSets','giftDonors','officialSaveBonus','genOf','versionGroups','gameGroup','let goalToken=0;'+s.slice(start,end)+';return loadGoals')(()=>box,fetch,cache,index,()=>painted++,{}, {},()=>false,()=>1,[['red','blue']],{red:'red-blue'});
@@ -92,6 +92,7 @@ jobs:
           assert.equal(result.failures,0);
           assert.deepEqual([...result.found],[1]);
           assert.deepEqual([...result.indirect],[2]);
+          assert.deepEqual([...result.uncertain],[5,6]);
           assert.equal(index.get(2),'chain');
           const count=calls.length;
           await load('red');
