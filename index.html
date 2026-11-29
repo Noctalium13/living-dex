@@ -578,10 +578,26 @@ function transferGuide(game,now=Date.now()){
  if(['diamond','pearl','platinum','heartgold','soulsilver'].includes(game))add('Génération 4 → génération 5 → Banque Pokémon → HOME',bankStatus,'Poké Fret avec deux consoles compatibles, puis Poké Transfert et Banque Pokémon. Restrictions individuelles à vérifier.',bank);
  return out;
 }
+function transferCompatibility(n,game,form=0,origin='',viaOtherGame=false){
+ const lets=['lets-go-pikachu','lets-go-eevee'],sinnoh=['brilliant-diamond','shining-pearl'];
+ const result=(status,detail)=>({status,detail});
+ if(!Number.isInteger(n)||n<1||n>1025)return result('Non vérifiée','Espèce non reconnue.');
+ if(lets.includes(game)){
+ if(n>151&&![808,809].includes(n))return result('Incompatible','Espèce absente de Let’s Go.');
+ if(origin&&!lets.includes(origin))return result('Incompatible','Un Pokémon provenant d’un autre jeu principal ne peut pas entrer dans Let’s Go via HOME.');
+ if(viaOtherGame)return result('Incompatible','Un passage dans un autre jeu Switch interdit le retour dans Let’s Go.');
+ }
+ if(sinnoh.includes(game)&&n>493)return result('Incompatible','Espèce postérieure au Pokédex national de ces remakes.');
+ if(game==='legends-arceus'&&n>905)return result('Incompatible','Espèce introduite après Légendes Arceus.');
+ if(['sword','shield'].includes(game)&&n>898)return result('Incompatible','Espèce introduite après Épée et Bouclier.');
+ if(form)return result('Non vérifiée','La compatibilité de la forme exacte doit être contrôlée dans HOME.');
+ return result('Non vérifiée','Une espèce admissible par génération ne garantit pas sa présence dans le jeu. Contrôler le Pokédex de destination et la provenance dans HOME.');
+}
 function renderTransferGuide(game,box){
  const rows=transferGuide(game);if(!rows.length)return;
  const section=document.createElement('details');section.className='encCard';const title=document.createElement('summary');title.textContent='Transferts officiels et compatibilité';section.append(title);
  const warning=document.createElement('p');warning.textContent='Les transferts ne constituent pas une preuve d’obtention native et ne modifient pas le jeu d’origine. Compatibilité de ce Pokémon à confirmer.';section.append(warning);
+ const compatibility=transferCompatibility(current,game,activeForm);const check=document.createElement('p');check.textContent='Entrée dans le jeu sélectionné via HOME : '+compatibility.status+' · '+compatibility.detail;section.append(check);
  for(const row of rows){const p=document.createElement('p'),strong=document.createElement('strong'),source=document.createElement('a');strong.textContent=row.route+' · '+row.status;source.href=row.url;source.target='_blank';source.rel='noopener';source.textContent=' Source officielle';p.append(strong,document.createElement('br'),document.createTextNode(row.detail),source);section.append(p)}box.append(section);
 }
 function renderAcquisitionEvidence(n,game,rows,box){
