@@ -108,7 +108,7 @@ jobs:
           const s=fs.readFileSync('index.html','utf8');
           const start=s.indexOf('function transferGuide('),end=s.indexOf('function renderTransferGuide(',start);
           assert.ok(start>=0&&end>start);
-          const {transferGuide:g,transferCompatibility:c}=new Function(s.slice(start,end)+';return {transferGuide,transferCompatibility}')();
+          const {transferGuide:g,transferCompatibility:c,transferRoute:r}=new Function(s.slice(start,end)+';return {transferGuide,transferCompatibility,transferRoute}')();
           assert.ok(g('red',0)[0].detail.includes('cartouches Game Boy originales'));
           assert.equal(g('red',Date.parse('2027-02-26T03:00:00Z'))[0].status,'Service fermé');
           assert.equal(c(152,'lets-go-pikachu').status,'Incompatible');
@@ -118,6 +118,15 @@ jobs:
           assert.equal(c(25,'scarlet',10001).status,'Non vérifiée');
           assert.equal(c(25,'scarlet').status,'Non vérifiée');
           assert.deepEqual(g('unknown'),[]);
+          assert.equal(r('red','scarlet',25,0,false,0).status,'Conditionnel');
+          assert.equal(r('red','scarlet',25,0,false,Date.parse('2027-02-26T03:00:00Z')).status,'Incompatible');
+          assert.equal(r('scarlet','red',25).status,'Non vérifiée');
+          assert.equal(r('scarlet','lets-go-pikachu',25).status,'Incompatible');
+          const startGoal=s.indexOf('function goalHomeRewards('),endGoal=s.indexOf('function paintGoals(',startGoal);
+          const rewards=new Function('goalNeedsWork','homeReward',s.slice(startGoal,endGoal)+';return goalHomeRewards')(n=>n!==905,n=>({status:'Chromatique garanti'}));
+          assert.deepEqual(rewards('scarlet'),[648]);
+          assert.deepEqual(rewards('legends-arceus'),[]);
+          assert.deepEqual(rewards('red'),[]);
           JS
       - name: Tester la collection mobile et sa persistance
         run: |
