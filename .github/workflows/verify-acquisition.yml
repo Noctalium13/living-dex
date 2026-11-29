@@ -17,7 +17,7 @@ jobs:
           import fs from 'node:fs';
           import assert from 'node:assert/strict';
           const s=fs.readFileSync('index.html','utf8');
-          const start=s.indexOf('function officialSaveBonus(');
+          const start=s.indexOf('function homeReward(');
           const end=s.indexOf('function renderAcquisitionEvidence(',start);
           const f=new Function('const giftDonors={},starterSets={},confirmedGames=[];'+s.slice(start,end)+';return acquisitionEvidence')();
           const cases=[[151,'brilliant-diamond','Cadeau permanent'],[385,'shining-pearl','Cadeau permanent'],[491,'legends-arceus','Mission permanente'],[492,'legends-arceus','Mission permanente'],[493,'brilliant-diamond','Mission permanente'],[491,'brilliant-diamond','Distribution historique'],[492,'shining-pearl','Distribution historique'],[490,'brilliant-diamond','Distribution historique'],[151,'lets-go-pikachu','Accessoire officiel'],[151,'emerald','Distribution historique']];
@@ -28,5 +28,10 @@ jobs:
             console.log(id,game,JSON.stringify(result));
           }
           assert(f(491,'brilliant-diamond',[]).some(x=>x.status==='Expirée'));
+          for(const id of [648,905,490,647,808]){
+            assert(f(id,'scarlet',[]).some(x=>x.type==='Récompense Pokémon HOME'&&x.status==='Chromatique garanti'));
+            assert(!f(id,'scarlet',[],12345).some(x=>x.type==='Récompense Pokémon HOME'));
+            console.log('HOME',id,'OK');
+          }
           assert(!f(491,'red',[]).some(x=>x.type==='Mission permanente'));
           JS
