@@ -1,0 +1,64 @@
+name: Audit exhaustif Living Dex
+on:
+  workflow_dispatch:
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        start: [1,126,251,376,501,626,751,876,1001]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium
+      - name: Audit
+        env:
+          START: ${{ matrix.start }}
+        run: |
+          python3 -m http.server 8765 > /tmp/dex-server.log 2>&1 &
+          node tests/audit.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: audit-${{ matrix.start }}
+          path: audit-*.json
+  report:
+    if: always()
+    needs: audit
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: audit-*
+          merge-multiple: true
+      - name: Rapport consolidé
+        run: |
+          python3 - <<'PY'
+          import json,glob,csv,os,collections
+          reports=[json.load(open(p)) for p in glob.glob('audit-*.json')]
+          rows=[r for p in reports for r in p['rows']]
+          processed=sum(p['processed'] for p in reports)
+          checked=sum(p['checked'] for p in reports)
+          counts=collections.Counter(r['severity'] for r in rows)
+          with open('anomalies.csv','w',encoding='utf-8-sig',newline='') as f:
+              w=csv.DictWriter(f,fieldnames=['id','form','severity','category','detail'],delimiter=';')
+              w.writeheader()
+              w.writerows(rows)
+          summary=f'Espèces parcourues : {processed}/1025\nFiches et formes ouvertes : {checked}\nErreurs : {counts["error"]}\nAvertissements : {counts["warning"]}\nÀ vérifier : {counts["review"]}\nLots reçus : {len(reports)}/9\n'
+          open('rapport.txt','w').write(summary)
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f: f.write(summary.replace('\n','\n\n'))
+          print(summary)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rapport-exhaustif
+          path: |
+            anomalies.csv
+            rapport.txt
+            audit-*.json
