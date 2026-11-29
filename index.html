@@ -429,8 +429,8 @@ async function resolveCover(v){
 }
 async function coverImage(v,img){
  const previousLoad=img.onload;
- if(!coverPending.has(v))coverPending.set(v,resolveCover(v).catch(()=>null).finally(()=>coverPending.delete(v)));
- const chosen=coverResolved.get(v)||await coverPending.get(v);
+ let chosen=coverResolved.get(v);
+ if(!chosen){if(!coverPending.has(v))coverPending.set(v,resolveCover(v).catch(()=>null).finally(()=>coverPending.delete(v)));chosen=await coverPending.get(v)}
  if(!chosen){img.alt='Jaquette indisponible';img.remove();return}
  img.title=chosen.label;img.dataset.coverLanguage=chosen.label.includes('identifiée française')?'fr':'unknown';
  img.onload=previousLoad;
