@@ -500,12 +500,14 @@ function acquisitionEvidence(n,game,rows,form=0){
  const out=[];const add=(type,status,detail,url)=>out.push({type,status,detail,url});
  if(rows.some(r=>r.details.some(d=>!['gift','gift-egg','trade'].includes(d.method.name))))add('Rencontre','Répertoriée','Conditions et lieux selon PokéAPI ; vérifier les éventuels prérequis.');
  if(rows.some(r=>r.details.some(d=>d.method.name==='trade')))add('Échange interne','Répertorié','Échange avec un personnage du jeu.');
+ if(rows.some(r=>r.details.some(d=>['gift','gift-egg'].includes(d.method.name))))add('Cadeau ou œuf','Répertorié','Cadeau associé aux données de rencontre de la forme sélectionnée ; conditions à vérifier.');
  if(!form){
- if(giftDonors[n+':'+game]||(starterSets[game]||[]).includes(n)||rows.some(r=>r.details.some(d=>['gift','gift-egg'].includes(d.method.name))))add('Cadeau','Répertorié',giftDonors[n+':'+game]||'Cadeau en jeu ; conditions à vérifier.');
+ if(giftDonors[n+':'+game]||(starterSets[game]||[]).includes(n))add('Cadeau','Répertorié',giftDonors[n+':'+game]||'Cadeau en jeu ; conditions à vérifier.');
  if(n===151&&['lets-go-pikachu','lets-go-eevee','sword','shield'].includes(game))add('Accessoire officiel','Conditionnel','Poké Ball Plus contenant encore son Mew. Un seul retrait par accessoire, tous jeux compatibles confondus.','https://support.pokemon.com/hc/fr/articles/360001450383');
  if([151,385].includes(n)&&['brilliant-diamond','shining-pearl'].includes(game))add('Cadeau permanent','Conditionnel',n===151?'Sauvegarde Let’s Go sur la même Switch ; parler à la Mondaine à Floraville.':'Sauvegarde Épée ou Bouclier sur la même Switch ; parler au Gentleman à Floraville.','https://diamondpearl.pokemon.com/fr-fr/shop/other-games-bonus/');
  if(n===151&&game==='emerald'){add('Distribution historique','Non disponible sur cartouche française','La Vieillecarte ne constitue pas une distribution officielle française.');add('Échange local','Conditionnel','Échanger avec une cartouche compatible contenant un Mew authentique et échangeable. Le Pokémon conserve sa provenance.');}
  }
+ if(!out.length&&!form&&confirmedGames.includes(game))add('Obtention indirecte','À vérifier','Version retenue par le calcul de disponibilité : consulter les prérequis d’évolution ou de cadeau ci-dessous. Ce résultat ne prouve pas une capture directe.');
  if(!out.length)add('Obtention','Non confirmée','Les données disponibles ne prouvent ni une capture ni une évolution possible dans cette version.');
  add('Transfert ou échange externe','Compatibilité non vérifiée','Vérifier la compatibilité exacte du jeu, de la forme et du service officiel. Un transfert ne change pas le jeu d’origine.');
  return out;
