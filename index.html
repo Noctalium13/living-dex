@@ -533,6 +533,10 @@ function acquisitionEvidence(n,game,rows,form=0){
  if(giftDonors[n+':'+game]||(starterSets[game]||[]).includes(n))add('Cadeau','Répertorié',giftDonors[n+':'+game]||'Cadeau en jeu ; conditions à vérifier.');
  if(n===151&&['lets-go-pikachu','lets-go-eevee','sword','shield'].includes(game))add('Accessoire officiel','Conditionnel','Poké Ball Plus contenant encore son Mew. Un seul retrait par accessoire, tous jeux compatibles confondus.','https://support.pokemon.com/hc/fr/articles/360001450383');
  const bonus=officialSaveBonus(n,game);if(bonus)add(bonus.type,'Conditionnel',bonus.detail,bonus.url);
+ if(bonus&&[151,385,491,492].includes(n))add('Chromatique','Impossible par cette méthode','Ce cadeau ou cette rencontre est shiny-lock ; une récompense HOME éventuelle reste une méthode distincte.');
+ if(bonus&&n===493)add('Chromatique','Possible','La rencontre d’Arceus aux Colonnes Lances peut être chromatique.');
+ if(n===151&&['lets-go-pikachu','lets-go-eevee','sword','shield'].includes(game))add('Chromatique','Impossible par cette méthode','Le Mew de la Poké Ball Plus est shiny-lock.');
+ if(n===490&&['brilliant-diamond','shining-pearl'].includes(game))add('Chromatique','Impossible par cette méthode','L’œuf de Manaphy distribué dans ces versions est shiny-lock ; la récompense HOME est distincte.');
  if(['brilliant-diamond','shining-pearl'].includes(game)){
  const event={491:['Carte Membre','1er au 30 avril 2022'],492:['Lettre Chen','27 février au 27 mars 2022'],490:['Œuf de Manaphy','19 novembre 2021 au 21 février 2022']}[n];
  if(event)add('Distribution historique','Expirée',event[0]+' : '+event[1]+'. Plus de retrait officiel de cette distribution. '+(n===490?'Un œuf déjà reçu peut encore éclore.':'Si l’objet a été reçu légitimement, la rencontre reste possible sous les conditions du jeu.'),'https://www.serebii.net/brilliantdiamondshiningpearl/internetevents.shtml');
