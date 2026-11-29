@@ -37,6 +37,14 @@
     {
       "id": "wii",
       "name": "Wii"
+    },
+    {
+      "id": "wiiu",
+      "name": "Wii U"
+    },
+    {
+      "id": "switch2",
+      "name": "Nintendo Switch 2"
     }
   ],
   "games": [
@@ -605,7 +613,8 @@
       "category": "spin-off",
       "region": "EUR",
       "language": "en",
-      "verification": "pending"
+      "verification": "pending",
+      "note": "Pas de traduction française connue ; édition européenne anglophone à vérifier."
     },
     {
       "id": "3ds-spin-1",
@@ -684,6 +693,76 @@
       "name": "Détective Pikachu : Le Retour",
       "platform": "switch",
       "category": "spin-off",
+      "region": "EUR",
+      "language": "fr",
+      "verification": "pending"
+    },
+    {
+      "id": "wiiu-spin-1",
+      "name": "Pokkén Tournament",
+      "platform": "wiiu",
+      "category": "spin-off",
+      "edition": "standard",
+      "region": "EUR",
+      "language": "fr",
+      "verification": "pending"
+    },
+    {
+      "id": "3ds-spin-6",
+      "name": "Pokémon Rumble World",
+      "platform": "3ds",
+      "category": "spin-off",
+      "edition": "standard",
+      "region": "EUR",
+      "language": "fr",
+      "verification": "pending"
+    },
+    {
+      "id": "switch2-1",
+      "name": "Légendes Pokémon : Z-A",
+      "platform": "switch2",
+      "category": "main",
+      "edition": "Nintendo Switch 2 Edition",
+      "region": "EUR",
+      "language": "fr",
+      "verification": "pending"
+    },
+    {
+      "id": "switch-edition-1",
+      "name": "Épée + Pass d'extension",
+      "platform": "switch",
+      "category": "main",
+      "edition": "Pass d'extension inclus",
+      "region": "EUR",
+      "language": "fr",
+      "verification": "pending"
+    },
+    {
+      "id": "switch-edition-2",
+      "name": "Bouclier + Pass d'extension",
+      "platform": "switch",
+      "category": "main",
+      "edition": "Pass d'extension inclus",
+      "region": "EUR",
+      "language": "fr",
+      "verification": "pending"
+    },
+    {
+      "id": "switch-edition-3",
+      "name": "Écarlate + Le trésor enfoui de la Zone Zéro",
+      "platform": "switch",
+      "category": "main",
+      "edition": "Contenu additionnel inclus",
+      "region": "EUR",
+      "language": "fr",
+      "verification": "pending"
+    },
+    {
+      "id": "switch-edition-4",
+      "name": "Violet + Le trésor enfoui de la Zone Zéro",
+      "platform": "switch",
+      "category": "main",
+      "edition": "Contenu additionnel inclus",
       "region": "EUR",
       "language": "fr",
       "verification": "pending"
@@ -1006,6 +1085,34 @@
       "name": "Nintendo Switch OLED",
       "edition": "Écarlate et Violet",
       "category": "pokemon",
+      "verification": "pending"
+    },
+    {
+      "id": "console-22",
+      "platform": "gb",
+      "name": "Game Boy Pocket",
+      "edition": "standard",
+      "verification": "pending"
+    },
+    {
+      "id": "console-23",
+      "platform": "wii",
+      "name": "Wii Mini",
+      "edition": "standard",
+      "verification": "pending"
+    },
+    {
+      "id": "console-24",
+      "platform": "wiiu",
+      "name": "Wii U",
+      "edition": "standard",
+      "verification": "pending"
+    },
+    {
+      "id": "console-25",
+      "platform": "switch2",
+      "name": "Nintendo Switch 2",
+      "edition": "standard",
       "verification": "pending"
     }
   ]
