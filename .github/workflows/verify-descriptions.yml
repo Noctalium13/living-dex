@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - '.github/workflows/verify-descriptions.yml'
+      - 'index.html'
 jobs:
   descriptions:
     runs-on: ubuntu-latest
