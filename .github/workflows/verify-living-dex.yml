@@ -87,7 +87,7 @@ jobs:
           const fixtures={'https://pokeapi.co/api/v2/version/red':{version_group:{url:'group'}},group:{regions:[{url:'region'}]},region:{locations:[{url:'location'}]},location:{areas:[{url:'area'}]},area:{pokemon_encounters:[{pokemon:{url:'/pokemon/1/'},version_details:[{version:{name:'red'}}]},{pokemon:{url:'/pokemon/4/'},version_details:[{version:{name:'blue'}}]}]},'https://pokeapi.co/api/v2/pokemon-species/1':{evolution_chain:{url:'chain'}},chain:{chain:node(1,[node(2,[],[{version_group:{name:'red-blue'}}]),node(3,[],[{version_group:{name:'other'}}]),node(5,[node(6,[],[{version_group:{name:'red-blue'}}])],[{trigger:{name:'level-up'}}])])}};
           const fetch=async u=>{calls.push(u);assert.ok(u in fixtures,u);return fixtures[u]};
           let painted=0;
-          const load=new Function('$','guideFetch','goalCache','goalSpeciesChains','paintGoals','starterSets','giftDonors','officialSaveBonus','genOf','versionGroups','gameGroup','let goalToken=0;'+s.slice(start,end)+';return loadGoals')(()=>box,fetch,cache,index,()=>painted++,{}, {},()=>false,()=>1,[['red','blue']],{red:'red-blue'});
+          const load=new Function('$','guideFetch','goalCache','goalSpeciesChains','paintGoals','starterSets','giftDonors','officialSaveBonus','genOf','versionGroups','gameGroup','let goalToken=0;const goalEncounterIndex=new Map(),goalFormSpecies=new Map();const permanentMythical=()=>null;'+s.slice(start,end)+';return loadGoals')(()=>box,fetch,cache,index,()=>painted++,{}, {},()=>false,()=>1,[['red','blue']],{red:'red-blue'});
           await load('red');
           const result=cache.get('red');
           assert.ok(result,box.textContent);
@@ -100,6 +100,12 @@ jobs:
           await load('red');
           assert.equal(calls.length,count);
           assert.equal(painted,2);
+          fixtures['https://pokeapi.co/api/v2/version/blue']={version_group:{url:'group'}};
+          fixtures['https://pokeapi.co/api/v2/pokemon-species/4']={evolution_chain:{url:'chain4'}};
+          fixtures.chain4={chain:node(4)};
+          await load('blue');
+          assert.deepEqual([...cache.get('blue').found],[4]);
+          assert.equal(calls.filter(u=>u==='area').length,1);
           console.log('Objectifs : version, évolution et cache OK');
           JS
       - name: Tester les transferts officiels
@@ -118,7 +124,9 @@ jobs:
           assert.equal(c(25,'lets-go-pikachu',0,'lets-go-eevee',true).status,'Incompatible');
           assert.equal(c(494,'brilliant-diamond').status,'Incompatible');
           assert.equal(c(25,'scarlet',10001).status,'Non vérifiée');
-          assert.equal(c(25,'scarlet').status,'Non vérifiée');
+          assert.equal(c(25,'scarlet').status,'Conditionnel');
+          assert.equal(c(25,'lets-go-pikachu',0,'lets-go-eevee').status,'Conditionnel');
+          assert.equal(c(25,'lets-go-pikachu',0,'home').status,'Non vérifiée');
           assert.deepEqual(g('unknown'),[]);
           assert.equal(r('red','scarlet',25,0,false,0).status,'Conditionnel');
           assert.equal(r('red','scarlet',25,0,false,Date.parse('2027-02-26T03:00:00Z')).status,'Incompatible');
