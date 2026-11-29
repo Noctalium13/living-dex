@@ -1,0 +1,24 @@
+name: TCG set reconciliation
+on:
+  workflow_dispatch:
+  push:
+    branches: [phase-10]
+    paths:
+      - scripts/reconcile-tcg-sets.cjs
+      - .github/workflows/tcg-set-reconciliation.yml
+permissions:
+  contents: read
+jobs:
+  reconcile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/reconcile-tcg-sets.cjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tcg-set-reconciliation
+          path: data/tcg-set-reconciliation.json
+          if-no-files-found: error
