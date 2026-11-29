@@ -681,10 +681,10 @@ for(const id of ['exploreGen','exploreGame','exploreCategory','explorePlace','it
 
 let goalToken=0,goalGame='';
 const goalCache=new Map();
-function paintGoals(v){const cached=goalCache.get(v);if(!cached)return;const {found,failures}=cached,box=$('goalResults');
- const ids=Array.from({length:1025},(_,i)=>i+1).filter(n=>!collectionState(n).complete&&(!rules.generation||allowedGenerationGame(n,v))&&(found.has(n)||(starterSets[v]||[]).includes(n)||giftDonors[n+':'+v]||officialSaveBonus(n,v)));
+function paintGoals(v){const cached=goalCache.get(v);if(!cached)return;const {found,failures,indirect=new Set()}=cached,box=$('goalResults');
+ const ids=Array.from({length:1025},(_,i)=>i+1).filter(n=>!collectionState(n).complete&&(!rules.generation||allowedGenerationGame(n,v))&&(found.has(n)||indirect.has(n)||(starterSets[v]||[]).includes(n)||giftDonors[n+':'+v]||officialSaveBonus(n,v)));
  box.replaceChildren();const p=document.createElement('p');p.textContent=ids.length+' espèces à compléter avec une méthode référencée ou conditionnelle. '+(failures?'Recherche partielle : '+failures+' erreurs. ':'')+'Évolutions, formes spécifiques et distributions non exhaustives ; conformité et Shiny Lock à vérifier dans la fiche.';box.append(p);
- for(const n of ids){const b=document.createElement('button');b.type='button';b.className='secondary';const method=found.has(n)?'Rencontre documentée':officialSaveBonus(n,v)?'Bonus conditionnel':'Cadeau ou starter';b.textContent='#'+n+' '+(names[n]||'Pokémon')+' · '+method;b.onclick=()=>edit(n);box.append(b);getName(n).then(name=>{b.textContent='#'+n+' '+name+' · '+method})}
+ for(const n of ids){const b=document.createElement('button');b.type='button';b.className='secondary';const method=found.has(n)?'Rencontre documentée':officialSaveBonus(n,v)?'Bonus conditionnel':(starterSets[v]||[]).includes(n)||giftDonors[n+':'+v]?'Cadeau ou starter':'Évolution documentée · prérequis à vérifier';b.textContent='#'+n+' '+(names[n]||'Pokémon')+' · '+method;b.onclick=()=>edit(n);box.append(b);getName(n).then(name=>{b.textContent='#'+n+' '+name+' · '+method})}
 }
 function goalChoices(g){
  const box=$('goalGames');box.replaceChildren();
@@ -707,7 +707,21 @@ async function loadGoals(v){
  await Promise.all(locations.slice(i,i+8).map(async u=>{try{const l=await guideFetch(u);for(const a of l.areas){try{const d=await guideFetch(a.url);for(const p of d.pokemon_encounters)if(p.version_details.some(x=>x.version.name===v))found.add(Number(p.pokemon.url.split('/').filter(Boolean).pop()))}catch(e){failures++}}}catch(e){failures++}}));
  }
  if(token!==goalToken)return;
- goalCache.set(v,{found,failures});paintGoals(v);
+ const indirect=new Set();
+ const roots=new Set([...found,...(starterSets[v]||[])].filter(n=>n>=1&&n<=1025));
+ for(let n=1;n<=1025;n++)if(giftDonors[n+':'+v]||officialSaveBonus(n,v))roots.add(n);
+ const chains=new Map();const rootList=[...roots];
+ for(let i=0;i<rootList.length;i+=8){
+ if(token!==goalToken)return;
+ await Promise.all(rootList.slice(i,i+8).map(async n=>{try{const sp=await guideFetch('https://pokeapi.co/api/v2/pokemon-species/'+n);if(sp.evolution_chain?.url)chains.set(sp.evolution_chain.url,true)}catch(e){failures++}}));
+ }
+ const urls=[...chains.keys()];
+ for(let i=0;i<urls.length;i+=8){
+ if(token!==goalToken)return;
+ await Promise.all(urls.slice(i,i+8).map(async u=>{try{const chain=await guideFetch(u);function visit(node,parentAvailable){const n=Number(node.species.url.split('/').filter(Boolean).pop());const possible=parentAvailable&&genOf(n)<=versionGroups.findIndex(g=>g.includes(v))+1&&node.evolution_details.some(d=>d.version_group?.name===gameGroup[v]);if(possible&&!roots.has(n))indirect.add(n);for(const child of node.evolves_to||[])visit(child,roots.has(n)||possible)}visit(chain.chain,false)}catch(e){failures++}}));
+ }
+ if(token!==goalToken)return;
+ goalCache.set(v,{found,failures,indirect});paintGoals(v);
  }catch(e){if(token===goalToken)box.textContent='Données indisponibles. Réessayez en sélectionnant le jeu.'}
 }
 for(let g=1;g<=9;g++){const b=document.createElement('button');b.type='button';b.className='secondary';b.textContent='Gén. '+g;b.onclick=()=>{goalToken++;goalGame='';$('goalResults').replaceChildren();goalChoices(g)};$('goalGenerations').append(b)}
