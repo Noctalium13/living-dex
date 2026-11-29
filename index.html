@@ -450,7 +450,9 @@ async function resolveCover(v){
  if(system){const base='https://raw.githubusercontent.com/libretro-thumbnails/'+encodeURIComponent(system.replaceAll(' ','_'))+'/master/Named_Boxarts/';for(const suffix of [' (France)',' (Europe) (Fr)',' (Europe) (En,Fr,De,Es,It)',' (Europe)',' (USA)'])for(const prefix of ['Pokemon - ','Pokémon - '])add(base+encodeURIComponent(prefix+title+suffix)+'.png','Jaquette de substitution — langue non certifiée')}
  add('https://img.pokemondb.net/boxes/'+v+'.jpg','Jaquette de substitution — langue non certifiée');
 
- for(const c of candidates){const ok=await new Promise(resolve=>{const probe=new Image();let timer=setTimeout(()=>resolve(false),2500);probe.onload=()=>{clearTimeout(timer);resolve(true)};probe.onerror=()=>{clearTimeout(timer);resolve(false)};probe.src=c.url});if(ok){coverResolved.set(v,c);return c}}
+ // Probe in parallel, retaining source priority among successful images.
+ const results=await Promise.all(candidates.map(c=>new Promise(resolve=>{const probe=new Image();const timer=setTimeout(()=>resolve(false),3500);probe.onload=()=>{clearTimeout(timer);resolve(true)};probe.onerror=()=>{clearTimeout(timer);resolve(false)};probe.src=c.url})));
+ const chosen=candidates.find((c,i)=>results[i]);if(chosen){coverResolved.set(v,chosen);return chosen}
  return null;
 }
 async function coverImage(v,img){
@@ -458,7 +460,7 @@ async function coverImage(v,img){
  let chosen=coverResolved.get(v);
  if(!chosen){if(!coverPending.has(v))coverPending.set(v,resolveCover(v).catch(()=>null).finally(()=>coverPending.delete(v)));chosen=await coverPending.get(v)}
  if(!chosen){img.alt='Jaquette indisponible';img.remove();return}
- img.title=chosen.label;img.dataset.coverLanguage=chosen.label.includes('identifiée française')?'fr':'unknown';
+ img.loading='eager';img.title=chosen.label;img.dataset.coverLanguage=chosen.label.includes('identifiée française')?'fr':'unknown';
  img.onload=previousLoad;
  img.onerror=()=>{coverResolved.delete(v);img.alt='Jaquette indisponible';img.remove()};
  img.src=chosen.url;
