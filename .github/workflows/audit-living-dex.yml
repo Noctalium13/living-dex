@@ -1,6 +1,10 @@
 name: Audit exhaustif Living Dex
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/audit-living-dex.yml'
 jobs:
   audit:
     runs-on: ubuntu-latest
