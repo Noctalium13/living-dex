@@ -1,0 +1,41 @@
+name: Vérification Living Dex
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium
+      - name: Vérifier syntaxe et interface
+        run: |
+          node --input-type=module <<'JS'
+          import fs from 'node:fs';
+          import vm from 'node:vm';
+          import {chromium} from 'playwright';
+          const html=fs.readFileSync('index.html','utf8');
+          for(const m of html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g))new vm.Script(m[1]);
+          const browser=await chromium.launch();
+          const page=await browser.newPage({viewport:{width:390,height:844},isMobile:true,hasTouch:true});
+          const errors=[];
+          page.on('pageerror',e=>errors.push(e.message));
+          await page.goto('file://'+process.cwd()+'/index.html');
+          await page.waitForSelector('#list .entry',{timeout:30000});
+          const count=await page.locator('#list .entry').count();
+          console.log('Cartes visibles :',count);
+          for(const id of [1,151,251,386,493,649,721,809,905,1025]){
+            await page.evaluate(id=>edit(id),id);
+            await page.locator('#shinyTab').click();
+            await page.waitForSelector('#shinyGuide h3');
+            console.log('Fiche testée :',id);
+          }
+          await browser.close();
+          if(errors.length)throw Error(errors.join('\n'));
+          JS
