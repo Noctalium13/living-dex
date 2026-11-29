@@ -1,0 +1,54 @@
+name: Vérification des descriptions historiques
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/verify-descriptions.yml'
+jobs:
+  descriptions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium
+      - name: Tester les descriptions
+        run: |
+          python3 -m http.server 8765 &
+          node --input-type=module <<'JS'
+          import {chromium} from 'playwright';
+          import fs from 'node:fs';
+          const browser=await chromium.launch();
+          const page=await browser.newPage();
+          await page.goto('http://127.0.0.1:8765/');
+          const rows=await page.evaluate(async()=>{
+            const rows=[];
+            for(const [id,g] of [[1,1],[25,1],[151,1],[152,2],[251,2],[252,3],[386,3],[387,4],[493,4],[495,5],[650,6],[722,7],[810,8],[906,9]]){
+              try{
+                const s=await guideFetch('https://pokeapi.co/api/v2/pokemon-species/'+id);
+                const name=s.names.find(x=>x.language.name==='fr')?.name;
+                if(!name)throw Error('Nom français absent');
+                for(const v of versionGroups[g-1]){
+                  const native=s.flavor_text_entries.some(e=>e.language.name==='fr'&&e.version.name===v&&e.flavor_text.trim());
+                  try{
+                    const t=native?null:await historicalDescription(name+'/Génération '+g,v);
+                    rows.push({id,name,version:v,status:native?'pokeapi':t?'historical':'unconfirmed',length:t?.length||0});
+                  }catch(e){rows.push({id,name,version:v,status:'source-error',error:String(e)})}
+                }
+              }catch(e){rows.push({id,status:'source-error',error:String(e)})}
+            }
+            return rows;
+          });
+          fs.writeFileSync('descriptions.json',JSON.stringify(rows,null,2));
+          console.log(JSON.stringify(rows,null,2));
+          console.log('Totaux',Object.fromEntries([...new Set(rows.map(r=>r.status))].map(s=>[s,rows.filter(r=>r.status===s).length])));
+          await browser.close();
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rapport-descriptions
+          path: descriptions.json
