@@ -544,7 +544,7 @@ function permanentMythical(n,game){
  {n:151,games:['brilliant-diamond','shining-pearl'],detail:'Cadeau de Floraville avec une sauvegarde Let’s Go sur la même console.',shiny:false},
  {n:151,games:['lets-go-pikachu','lets-go-eevee','sword','shield'],detail:'Poké Ball Plus officielle contenant encore son Mew ; un retrait par accessoire.',shiny:false},
  {n:385,games:['brilliant-diamond','shining-pearl'],detail:'Cadeau de Floraville avec une sauvegarde Épée ou Bouclier sur la même console.',shiny:false},
- {n:251,games:['crystal'],detail:'Édition Console virtuelle Nintendo 3DS uniquement : après la Ligue, récupérer la GS Ball au Centre Pokémon de Doublonville, puis la remettre à Fargas et rejoindre le sanctuaire du Bois aux Chênes. La cartouche française originale ne propose pas cette quête.',shiny:true},
+ {n:251,games:['crystal'],detail:'Édition Console virtuelle Nintendo 3DS uniquement : après la Ligue, récupérer la GS Ball au Centre Pokémon de Doublonville, la confier à Fargas à Écorcia, attendre le lendemain pour la récupérer, puis rejoindre le sanctuaire du Bois aux Chênes. La cartouche française originale ne propose pas cette quête.',shiny:true},
  {n:648,games:['scarlet','violet'],detail:'Extension Le Disque Indigo : dans la zone côtière, repérer le tourbillon de feuilles, tourner sur soi-même pendant au moins dix secondes, puis utiliser le filtre sépia de l’appareil photo et chercher Meloetta lorsque son chant retentit.',shiny:false},
  {n:386,games:['omega-ruby','alpha-sapphire'],detail:'Épisode Delta après la Ligue : rencontre de Deoxys dans l’espace après Rayquaza. Si la capture échoue, possibilité de nouvelle rencontre après avoir battu de nouveau la Ligue.',shiny:false},
  {n:801,games:['sun','moon','ultra-sun','ultra-moon'],detail:'Scanner le QR Code officiel de Magearna correspondant à la région de la console après être devenu Maître, puis récupérer le cadeau au Centre Commercial d’Ekaeka.',shiny:false},
@@ -552,11 +552,11 @@ function permanentMythical(n,game){
  {n:490,games:['legends-arceus'],detail:'La légende de la mer : mission secondaire 66, avec Mustébouée, Babimanta et Qwilpik dans l’équipe. Rencontre de Manaphy dans le Creux du Cap.',shiny:false},
  {n:489,games:['legends-arceus'],detail:'La légende de la mer : rencontre de Phione dans le Creux du Cap après les prérequis de la mission 66.',shiny:false},
  {n:493,games:['legends-arceus'],detail:'Terminer les missions principales et rencontrer les espèces requises du Pokédex de Hisui, puis jouer de la Flûte Azur au Temple de Sinnoh.',shiny:false},
- {n:647,games:['sword','shield'],detail:'Extension Les terres enneigées de la Couronne : après les trois Lames de la Justice, préparer un curry sur l’îlot du lac de Ballimere avec ces trois Pokémon dans l’équipe.',shiny:false}
+ {n:647,games:['sword','shield'],detail:'Extension Les terres enneigées de la Couronne : après les trois Lames de la Justice, préparer un curry sur l’îlot du Lac Poké Ball avec ces trois Pokémon dans l’équipe.',shiny:false}
  ];
  const entry=entries.find(e=>e.n===n&&e.games.includes(game));
  const articles={151:'Mew',251:'Celebi',385:'Jirachi',386:'Deoxys',489:'Phione',490:'Manaphy',493:'Arceus',647:'Keldeo',648:'Meloetta',801:'Magearna',891:'Wushours'};
- return entry?{...entry,url:'https://www.pokepedia.fr/'+articles[n]}:null;
+ return entry?{...entry,url:n===251?'https://www.pokebip.com/page/jeux-video/pokemon-cristal/celebi':'https://www.pokepedia.fr/'+articles[n]}:null;
 }
 function acquisitionEvidence(n,game,rows,form=0){
  const out=[];const add=(type,status,detail,url)=>out.push({type,status,detail,url});
