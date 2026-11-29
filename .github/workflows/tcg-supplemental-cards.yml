@@ -1,0 +1,31 @@
+name: TCG supplemental cards
+on:
+  workflow_dispatch:
+  push:
+    branches: [phase-10]
+    paths:
+      - scripts/build-tcg-supplemental-cards.cjs
+      - .github/workflows/tcg-supplemental-cards.yml
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/reconcile-tcg-sets.cjs
+      - run: node scripts/reconcile-tcg-cards.cjs
+      - run: node scripts/build-tcg-missing-review.cjs
+      - run: node scripts/build-tcg-supplemental-cards.cjs
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/tcg-supplemental-cards.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish supplemental English TCG card candidates'
+            git push origin HEAD:phase-10
+          fi
