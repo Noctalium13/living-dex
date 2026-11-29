@@ -3,6 +3,7 @@ on:
   push:
     branches:
       - main
+      - phase-8
   workflow_dispatch:
 permissions:
   contents: read
@@ -82,6 +83,35 @@ jobs:
           assert(JSON.stringify(exported.data)===JSON.stringify(legacy.data),'Export data mismatch');
           assert(exported.rules&&exported.names,'Export fields missing');
           console.log('Import historique et export JSON : OK');
+          await page.route('https://raw.githubusercontent.com/flibustier/pokemon-tcg-pocket-database/main/dist/**',async route=>{
+            const url=route.request().url();
+            const sets={A:[{code:'A1',name:{fr:'Test',zh:'測試'},packs:['Mewtwo'],count:2}]};
+            const cards=[{set:'A1',number:1,name:'Bulbizarre',rarity:'C',packs:['Mewtwo']},{set:'A1',number:2,name:'Herbizarre',rarity:'U',packs:['Mewtwo']}];
+            await route.fulfill({json:url.endsWith('sets.json')?sets:cards});
+          });
+          const pokemonBefore=await snapshot();
+          await page.evaluate(()=>{location.hash='pocket'});
+          await page.waitForSelector('#pocketList .generalCard button');
+          await page.locator('#pocketList .generalCard button').first().click();
+          await page.waitForSelector('#pocketList button[aria-label="Ajouter Bulbizarre"]');
+          await page.locator('#pocketList button[aria-label="Ajouter Bulbizarre"]').click();
+          await page.locator('#pocketList button[aria-label="Ajouter Bulbizarre"]').click();
+          assert(await page.evaluate(()=>JSON.parse(localStorage.getItem('livingDex.pocket.v1'))['A1:1'])===2,'Pocket quantity');
+          await page.locator('#pocketList input[type=search]').fill('Herbizarre');
+          assert(await page.locator('#pocketList button[aria-label="Ajouter Bulbizarre"]').count()===0,'Pocket search');
+          await page.reload();
+          await page.waitForSelector('#pocketList .generalCard button');
+          await page.locator('#pocketList .generalCard button').first().click();
+          await page.waitForSelector('#pocketList button[aria-label="Ajouter Bulbizarre"]');
+          assert(await page.evaluate(()=>JSON.parse(localStorage.getItem('livingDex.pocket.v1'))['A1:1'])===2,'Pocket persistence');
+          const pocketDownload=page.waitForEvent('download');
+          await page.locator('#pocketExport').click();
+          const pocketBackup=JSON.parse(fs.readFileSync(await (await pocketDownload).path(),'utf8'));
+          assert(pocketBackup.module==='tcg-pocket'&&pocketBackup.collection['A1:1']===2,'Pocket export');
+          await page.locator('#pocketFile').setInputFiles({name:'pocket.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify({version:1,module:'tcg-pocket',collection:{'A1:2':3}}))});
+          await page.waitForFunction(()=>JSON.parse(localStorage.getItem('livingDex.pocket.v1'))['A1:2']===3);
+          assert(JSON.stringify(await snapshot())===JSON.stringify(pokemonBefore),'Pocket modified Pokémon data');
+          console.log('Pocket: collection, recherche, persistance, export et import OK');
           await browser.close();
           if(errors.length)throw Error(errors.join('\n'));
           JS
