@@ -513,6 +513,7 @@ const undocumentedShiny=new Set([494,720,789,790,801,802,891,892,893,896,897,898
 function shinyEvidence(n,game,form=0){
  const groups=[{games:['black','white','black-2','white-2'],ids:[494,643,644]},{games:['x','y'],ids:[144,145,146,150,716,717,718]},{games:['omega-ruby','alpha-sapphire'],ids:[382,383,384,386]},{games:['scarlet','violet'],ids:[1001,1002,1003,1004,1007,1008,1014,1015,1016,1017,1024,1025]}];
  const out=[];
+ if(!form&&permanentMythical(n,game)?.shiny===false)out.push('Mission permanente : rencontre fixe shiny-lock. Une autre provenance peut être nécessaire.');
  if(!form&&groups.some(g=>g.games.includes(game)&&g.ids.includes(n)))out.push('Rencontre fixe verrouillée dans ce jeu ; les distributions et transferts doivent être évalués séparément.');
  if(!form&&homeReward(n))out.push(homeReward(n).detail);
  if(undocumentedShiny.has(n)&&!homeReward(n))out.push('Aucune sortie chromatique légitime documentée dans le catalogue de référence au 24/09/2026. Une sortie ultérieure reste possible.');
@@ -537,6 +538,22 @@ function officialSaveBonus(n,game){
  if(n===491&&game==='legends-arceus')return {type:'Mission permanente',detail:'Sauvegarde Diamant Étincelant ou Perle Scintillante sur la Switch ; mission de recherche à Rusti-Cité après la fin du jeu.',url:'https://legends.arceus.pokemon.com/fr-be/shop/bonus-3/'};
  return null;
 }
+function permanentMythical(n,game){
+ const entries=[
+ {n:151,games:['brilliant-diamond','shining-pearl'],detail:'Cadeau de Floraville avec une sauvegarde Let’s Go sur la même console.',shiny:false},
+ {n:151,games:['lets-go-pikachu','lets-go-eevee','sword','shield'],detail:'Poké Ball Plus officielle contenant encore son Mew ; un retrait par accessoire.',shiny:false},
+ {n:385,games:['brilliant-diamond','shining-pearl'],detail:'Cadeau de Floraville avec une sauvegarde Épée ou Bouclier sur la même console.',shiny:false},
+ {n:648,games:['scarlet','violet'],detail:'Extension Le Disque Indigo : dans la zone côtière, repérer le tourbillon de feuilles, tourner sur soi-même pendant au moins dix secondes, puis utiliser le filtre sépia de l’appareil photo et chercher Meloetta lorsque son chant retentit.',shiny:false},
+ {n:386,games:['omega-ruby','alpha-sapphire'],detail:'Épisode Delta après la Ligue : rencontre de Deoxys dans l’espace après Rayquaza. Si la capture échoue, possibilité de nouvelle rencontre après avoir battu de nouveau la Ligue.',shiny:false},
+ {n:801,games:['sun','moon','ultra-sun','ultra-moon'],detail:'Scanner le QR Code officiel de Magearna correspondant à la région de la console après être devenu Maître, puis récupérer le cadeau au Centre Commercial d’Ekaeka.',shiny:false},
+ {n:891,games:['sword','shield'],detail:'Extension L’île solitaire de l’Armure : obtenir Wushours en terminant les épreuves du dojo.',shiny:false},
+ {n:490,games:['legends-arceus'],detail:'La légende de la mer : mission secondaire 66, avec Mustébouée, Babimanta et Qwilpik dans l’équipe. Rencontre de Manaphy dans le Creux du Cap.',shiny:false},
+ {n:489,games:['legends-arceus'],detail:'La légende de la mer : rencontre de Phione dans le Creux du Cap après les prérequis de la mission 66.',shiny:false},
+ {n:493,games:['legends-arceus'],detail:'Terminer les missions principales et rencontrer les espèces requises du Pokédex de Hisui, puis jouer de la Flûte Azur au Temple de Sinnoh.',shiny:false},
+ {n:647,games:['sword','shield'],detail:'Extension Les terres enneigées de la Couronne : après les trois Lames de la Justice, préparer un curry sur l’îlot du lac de Ballimere avec ces trois Pokémon dans l’équipe.',shiny:false}
+ ];
+ return entries.find(e=>e.n===n&&e.games.includes(game))||null;
+}
 function acquisitionEvidence(n,game,rows,form=0){
  const out=[];const add=(type,status,detail,url)=>out.push({type,status,detail,url});
  if(rows.some(r=>r.details.some(d=>!['gift','gift-egg','trade'].includes(d.method.name))))add('Rencontre','Répertoriée','Conditions et lieux selon PokéAPI ; vérifier les éventuels prérequis.');
@@ -546,6 +563,8 @@ function acquisitionEvidence(n,game,rows,form=0){
  if(giftDonors[n+':'+game]||(starterSets[game]||[]).includes(n))add('Cadeau','Répertorié',giftDonors[n+':'+game]||'Cadeau en jeu ; conditions à vérifier.');
  if(n===151&&['lets-go-pikachu','lets-go-eevee','sword','shield'].includes(game))add('Accessoire officiel','Conditionnel','Poké Ball Plus contenant encore son Mew. Un seul retrait par accessoire, tous jeux compatibles confondus.','https://support.pokemon.com/hc/fr/articles/360001450383');
  const bonus=officialSaveBonus(n,game);if(bonus)add(bonus.type,'Conditionnel',bonus.detail,bonus.url);
+ const permanent=permanentMythical(n,game);if(permanent&&!bonus&&!(n===151&&['lets-go-pikachu','lets-go-eevee','sword','shield'].includes(game))){add('Mission permanente','Conditionnel',permanent.detail);if(!permanent.shiny)add('Chromatique','Impossible par cette méthode','Cette rencontre fixe est verrouillée ; les autres provenances restent distinctes.');}
+
  if(bonus&&[151,385,491,492].includes(n))add('Chromatique','Impossible par cette méthode','Ce cadeau ou cette rencontre est shiny-lock ; une récompense HOME éventuelle reste une méthode distincte.');
  if(bonus&&n===493)add('Chromatique','Possible','La rencontre d’Arceus aux Colonnes Lances peut être chromatique.');
  if(n===151&&['lets-go-pikachu','lets-go-eevee','sword','shield'].includes(game))add('Chromatique','Impossible par cette méthode','Le Mew de la Poké Ball Plus est shiny-lock.');
@@ -558,6 +577,8 @@ function acquisitionEvidence(n,game,rows,form=0){
  if(n===151&&game==='emerald'){add('Distribution historique','Non disponible sur cartouche française','La Vieillecarte ne constitue pas une distribution officielle française.');add('Échange local','Conditionnel','Échanger avec une cartouche compatible contenant un Mew authentique et échangeable. Le Pokémon conserve sa provenance.');}
  }
  if(!form&&homeReward(n))out.push(homeReward(n));
+ if(!form&&n===801&&['sun','moon','ultra-sun','ultra-moon'].includes(game))add('Précision régionale','Conditionnel','Utiliser uniquement le QR Code officiel compatible avec la région de la console.');
+
  if(!out.some(e=>e.type!=='Récompense Pokémon HOME')&&!form&&confirmedGames.includes(game))add('Obtention indirecte','À vérifier','Version retenue par le calcul de disponibilité : consulter les prérequis d’évolution ou de cadeau ci-dessous. Ce résultat ne prouve pas une capture directe.');
  if(!out.some(e=>e.type!=='Récompense Pokémon HOME'))add('Obtention','Non confirmée','Les données disponibles ne prouvent ni une capture ni une évolution possible dans cette version.');
  add('Transfert ou échange externe','Compatibilité non vérifiée','Vérifier la compatibilité exacte du jeu, de la forme et du service officiel. Un transfert ne change pas le jeu d’origine.');
@@ -565,7 +586,7 @@ function acquisitionEvidence(n,game,rows,form=0){
 }
 function transferGuide(game,now=Date.now()){
  const bankEnd=Date.parse('2027-02-26T03:00:00Z');
- const home='https://home.pokemon.com/fr-be/move/',bank='https://www.pokemon.com/uk/pokemon-video-games/pokemon-bank?lang=en_GB';
+ const home='https://home.pokemon.com/fr-be/move/',bank='https://www.pokemon.com/fr/jeux-video-pokemon/banque-pokemon';
  const bankStatus=now<bankEnd?'Conditionnel — fermeture le 26 février 2027 à 04 h (France métropolitaine)':'Service fermé';
  const out=[];
  const add=(route,status,detail,url=home)=>out.push({route,status,detail,url});
@@ -578,10 +599,60 @@ function transferGuide(game,now=Date.now()){
  if(['diamond','pearl','platinum','heartgold','soulsilver'].includes(game))add('Génération 4 → génération 5 → Banque Pokémon → HOME',bankStatus,'Poké Fret avec deux consoles compatibles, puis Poké Transfert et Banque Pokémon. Restrictions individuelles à vérifier.',bank);
  return out;
 }
+function transferCompatibility(n,game,form=0,origin='',viaOtherGame=false){
+ const lets=['lets-go-pikachu','lets-go-eevee'],sinnoh=['brilliant-diamond','shining-pearl'];
+ const result=(status,detail)=>({status,detail});
+ if(!Number.isInteger(n)||n<1||n>1025)return result('Non vérifiée','Espèce non reconnue.');
+ if(lets.includes(game)){
+ if(n>151&&![808,809].includes(n))return result('Incompatible','Espèce absente de Let’s Go.');
+ if(viaOtherGame)return result('Incompatible','Un passage dans un autre jeu Switch interdit le retour dans Let’s Go.');
+ if(origin==='home'||origin==='go')return result('Non vérifiée','La provenance HOME ou GO seule ne suffit pas : vérifier un passage antérieur par Let’s Go et son historique. GO Park est un parcours distinct.');
+ if(origin&&!lets.includes(origin))return result('Incompatible','Un Pokémon provenant d’un autre jeu principal ne peut pas entrer dans Let’s Go via HOME.');
+ }
+ if(sinnoh.includes(game)&&n>493)return result('Incompatible','Espèce postérieure au Pokédex national de ces remakes.');
+ if(game==='legends-arceus'&&n>905)return result('Incompatible','Espèce introduite après Légendes Arceus.');
+ if(['sword','shield'].includes(game)&&n>898)return result('Incompatible','Espèce introduite après Épée et Bouclier.');
+ if(form){
+ // Form IDs alone do not establish transferability; resolve the exact variety before drawing conclusions.
+ return result('Non vérifiée','Forme alternative sélectionnée (identifiant '+form+'). Vérifier sa disponibilité exacte et ses restrictions dans HOME ; une compatibilité de l’espèce de base ne suffit pas.');
+ }
+ if(lets.includes(game)&&lets.includes(origin)&&!viaOtherGame)return result('Conditionnel','Espèce de base admissible ; retour possible si le Pokémon est bien issu de Let’s Go et n’a jamais rejoint un autre jeu Switch.');
+ const documented={ 'sword':[151,25,647], 'shield':[151,25,647], 'brilliant-diamond':[151,385,493,25], 'shining-pearl':[151,385,493,25], 'legends-arceus':[489,490,491,492,493,25], 'scarlet':[25,906,909,912], 'violet':[25,906,909,912] };
+ if(documented[game]?.includes(n))return result('Conditionnel','Espèce de base présente dans ce jeu ; vérifier les restrictions de provenance, notamment les légendaires et fabuleux issus de GO, ainsi que l’état individuel dans HOME.');
+ return result('Non vérifiée','Une espèce admissible par génération ne garantit pas sa présence dans le jeu. Contrôler le Pokédex de destination et la provenance dans HOME.');
+}
+function transferRoute(origin,destination,n,form=0,viaOtherGame=false,now=Date.now()){
+ const modern=['lets-go-pikachu','lets-go-eevee','sword','shield','brilliant-diamond','shining-pearl','legends-arceus','scarlet','violet'];
+ const legacy=transferGuide(origin,now);
+ if(!modern.includes(destination))return {status:modern.includes(origin)||['home','go'].includes(origin)?'Incompatible':'Non vérifiée',detail:'Les échanges et transferts locaux vers les anciens jeux nécessitent un contrôle distinct ; HOME ne permet aucun retour vers ces jeux.'};
+ const check=transferCompatibility(n,destination,form,origin,viaOtherGame);
+ if(check.status==='Incompatible')return check;
+ if(!modern.includes(origin)&&origin!=='home'&&origin!=='go'){
+ if(!legacy.length)return {status:'Non vérifiée',detail:'Provenance non reconnue.'};
+ if(legacy[0].status==='Service fermé')return {status:'Incompatible',detail:'Le parcours depuis le jeu ancien nécessite Banque Pokémon, désormais fermée. Un Pokémon déjà dans HOME constitue un cas distinct.'};
+ return {status:'Conditionnel',detail:legacy[0].route+' → jeu de destination. '+legacy[0].detail+' '+check.detail};
+ }
+ return {status:check.status,detail:'Passage via HOME ; '+check.detail};
+}
 function renderTransferGuide(game,box){
  const rows=transferGuide(game);if(!rows.length)return;
  const section=document.createElement('details');section.className='encCard';const title=document.createElement('summary');title.textContent='Transferts officiels et compatibilité';section.append(title);
  const warning=document.createElement('p');warning.textContent='Les transferts ne constituent pas une preuve d’obtention native et ne modifient pas le jeu d’origine. Compatibilité de ce Pokémon à confirmer.';section.append(warning);
+ const modern=['lets-go-pikachu','lets-go-eevee','sword','shield','brilliant-diamond','shining-pearl','legends-arceus','scarlet','violet'];
+ const check=document.createElement('p');
+ if(modern.includes(game)){const compatibility=transferCompatibility(current,game,activeForm);check.textContent='Entrée dans le jeu sélectionné via HOME : '+compatibility.status+' · '+compatibility.detail;}else check.textContent='HOME ne permet pas de renvoyer un Pokémon vers ce jeu ancien.';
+ section.append(check);
+ const label=document.createElement('p');label.textContent='Jeu de destination (simulation, sans modifier la collection)';
+ const choices=document.createElement('div');choices.className='transformChoices';const result=document.createElement('p');result.setAttribute('aria-live','polite');
+ let origin=game,destination='',viaOtherGame=false;
+ const origins=document.createElement('div');origins.className='transformChoices';
+ const originTitle=document.createElement('p');originTitle.textContent='Provenance du Pokémon (jeu d’origine ou service)';section.append(originTitle,origins);
+ const refresh=()=>{if(!destination){result.textContent='Choisissez un jeu de destination.';return}const route=transferRoute(origin,destination,current,activeForm,viaOtherGame);result.textContent=route.status+' · '+route.detail};
+ for(const value of [...new Set([game,...modern,'home','go',...versionGroups.flat()])]){const b=document.createElement('button');b.type='button';b.className='secondary';b.textContent=value==='home'?'Pokémon HOME':value==='go'?'Pokémon GO':explorerGames[value]||value;b.setAttribute('aria-pressed',String(value===origin));b.onclick=()=>{origin=value;for(const x of origins.children)x.setAttribute('aria-pressed',String(x===b));refresh()};origins.append(b)}
+ const history=document.createElement('label'),toggle=document.createElement('input');toggle.type='checkbox';toggle.onchange=()=>{viaOtherGame=toggle.checked;refresh()};history.append(toggle,document.createTextNode(' A déjà quitté Let’s Go pour un autre jeu Switch'));section.append(history);
+ 
+ for(const dest of modern){const b=document.createElement('button');b.type='button';b.className='secondary';b.textContent=explorerGames[dest]||dest;b.setAttribute('aria-pressed','false');b.onclick=()=>{for(const x of choices.children)x.setAttribute('aria-pressed',String(x===b));destination=dest;refresh()};choices.append(b)}
+ section.append(label,choices,result);
  for(const row of rows){const p=document.createElement('p'),strong=document.createElement('strong'),source=document.createElement('a');strong.textContent=row.route+' · '+row.status;source.href=row.url;source.target='_blank';source.rel='noopener';source.textContent=' Source officielle';p.append(strong,document.createElement('br'),document.createTextNode(row.detail),source);section.append(p)}box.append(section);
 }
 function renderAcquisitionEvidence(n,game,rows,box){
@@ -705,13 +776,22 @@ let goalToken=0,goalGame='';
 const goalCache=new Map();
 const goalLimits=new Map();
 const goalSpeciesChains=new Map();
+const goalEncounterIndex=new Map();
+const goalFormSpecies=new Map();
 function goalHistoricalEvent(n,v){if(!['brilliant-diamond','shining-pearl'].includes(v))return '';return ({491:'Carte Membre déjà reçue',492:'Lettre Chen déjà reçue',490:'Œuf de Manaphy déjà reçu'})[n]||''}
 function goalNeedsWork(n){const d=data[n]||{};const ids=Array.isArray(d.formIds)?d.formIds:[0,...Object.keys(d.forms||{}).map(Number)];const required=n===327?[0]:ids.filter(id=>!d.optionalFormIds?.includes(id));return (required.length?required:[0]).some(id=>{const record=id?d.forms?.[id]:d;return record?.obt!=='captured'||(rules.shiny&&record.shiny!=='yes')})}
+function goalHomeRewards(v){
+ const games={648:['scarlet','violet'],905:['legends-arceus'],490:['brilliant-diamond','shining-pearl'],647:['sword','shield'],808:['lets-go-pikachu','lets-go-eevee']};
+ return Object.keys(games).map(Number).filter(n=>games[n].includes(v)&&goalNeedsWork(n)&&homeReward(n));
+}
 function paintGoals(v){const cached=goalCache.get(v);if(!cached)return;const {found,failures,indirect=new Set(),uncertain=new Set()}=cached,box=$('goalResults');
- const ids=Array.from({length:1025},(_,i)=>i+1).filter(n=>goalNeedsWork(n)&&(!rules.generation||allowedGenerationGame(n,v))&&(found.has(n)||indirect.has(n)||uncertain.has(n)||goalHistoricalEvent(n,v)||(starterSets[v]||[]).includes(n)||giftDonors[n+':'+v]||officialSaveBonus(n,v)));
+ const ids=Array.from({length:1025},(_,i)=>i+1).filter(n=>goalNeedsWork(n)&&(!rules.generation||allowedGenerationGame(n,v))&&(found.has(n)||indirect.has(n)||uncertain.has(n)||goalHistoricalEvent(n,v)||(starterSets[v]||[]).includes(n)||giftDonors[n+':'+v]||officialSaveBonus(n,v)||permanentMythical(n,v)));
  box.replaceChildren();const p=document.createElement('p');p.textContent=ids.length+' espèces à compléter avec une méthode référencée ou conditionnelle. '+(failures?'Recherche partielle : '+failures+' erreurs. ':'')+(rules.shiny?'Règle chromatique active : disponibilité à confirmer pour chaque méthode. ':'')+'Évolutions, formes spécifiques et distributions non exhaustives.';box.append(p);
+ const rewards=goalHomeRewards(v);
+ if(rewards.length){const h=document.createElement('h4');h.textContent='Récompenses HOME liées à ces jeux (hors obtention native)';box.append(h);
+ for(const n of rewards){const reward=homeReward(n),b=document.createElement('button');b.type='button';b.className='secondary';b.textContent='#'+n+' '+(names[n]||'Pokémon')+' · '+reward.status;b.onclick=()=>edit(n);box.append(b);const detail=document.createElement('p');detail.textContent=reward.detail+(rules.generation?' Attention : provenance HOME, conformité à la règle de génération non garantie.':'');box.append(detail)}}
  const limit=goalLimits.get(v)||40;
- for(const n of ids.slice(0,limit)){const b=document.createElement('button');b.type='button';b.className='secondary';const method=goalHistoricalEvent(n,v)?'Distribution expirée · '+goalHistoricalEvent(n,v)+' uniquement ; alternative dans la fiche':found.has(n)?'Rencontre documentée':officialSaveBonus(n,v)?'Bonus conditionnel':(starterSets[v]||[]).includes(n)||giftDonors[n+':'+v]?'Cadeau ou starter':indirect.has(n)?'Évolution documentée · prérequis à vérifier':'Évolution possible · compatibilité de version non confirmée';const notes=rules.shiny?shinyEvidence(n,v):[];const suffix=' · '+method+(rules.shiny?(notes.length?' · Shiny : '+notes.join(' '):' · Shiny : disponibilité non confirmée'):'');b.textContent='#'+n+' '+(names[n]||'Pokémon')+suffix;b.onclick=()=>edit(n);box.append(b);if(!names[n])getName(n).then(name=>{if(b.isConnected)b.textContent='#'+n+' '+name+suffix})}
+ for(const n of ids.slice(0,limit)){const b=document.createElement('button');b.type='button';b.className='secondary';const method=goalHistoricalEvent(n,v)?'Distribution expirée · '+goalHistoricalEvent(n,v)+' uniquement ; alternative dans la fiche':found.has(n)?'Rencontre documentée':officialSaveBonus(n,v)||permanentMythical(n,v)?'Mission ou bonus conditionnel':(starterSets[v]||[]).includes(n)||giftDonors[n+':'+v]?'Cadeau ou starter':indirect.has(n)?'Évolution documentée · prérequis à vérifier':'Évolution possible · compatibilité de version non confirmée';const notes=rules.shiny?shinyEvidence(n,v):[];const suffix=' · '+method+(rules.shiny?(notes.length?' · Shiny : '+notes.join(' '):' · Shiny : disponibilité non confirmée'):'');b.textContent='#'+n+' '+(names[n]||'Pokémon')+suffix;b.onclick=()=>edit(n);box.append(b);if(!names[n])getName(n).then(name=>{if(b.isConnected)b.textContent='#'+n+' '+name+suffix})}
  if(ids.length>limit){const more=document.createElement('button');more.type='button';more.className='secondary';more.textContent='Afficher 40 objectifs supplémentaires ('+Math.min(limit,ids.length)+' / '+ids.length+')';more.onclick=()=>{goalLimits.set(v,limit+40);paintGoals(v)};box.append(more)}
 }
 function goalChoices(g){
@@ -726,21 +806,26 @@ async function loadGoals(v){
  try{
  const version=await guideFetch('https://pokeapi.co/api/v2/version/'+v);
  const group=await guideFetch(version.version_group.url);
- const areas=[...new Set((group.regions||[]).map(x=>x.url))];
- let failures=0;
+ const areas=[...new Set((group.regions||[]).map(x=>x.url))].sort();
+ const key=areas.join('|');let failures=0;
+ const progress=(label,i,total)=>{if(token===goalToken)box.textContent=label+' '+Math.min(i,total)+' / '+total;};
+ let index=goalEncounterIndex.get(key);
+ if(!index){
+ index=new Map();
  const regions=(await Promise.all(areas.map(async u=>{try{return await guideFetch(u)}catch(e){failures++;return null}}))).filter(Boolean);
  const locations=[...new Set(regions.flatMap(x=>x.locations.map(l=>l.url)))];
- const progress=(label,i,total)=>{if(token===goalToken)box.textContent=label+' '+Math.min(i,total)+' / '+total;};
- const found=new Set(),uncertain=new Set();
  for(let i=0;i<locations.length;i+=8){
  if(token!==goalToken)return;
  progress('Recherche des lieux :',i,locations.length);
- await Promise.all(locations.slice(i,i+8).map(async u=>{try{const l=await guideFetch(u);for(const a of l.areas){if(token!==goalToken)return;try{const d=await guideFetch(a.url);for(const p of d.pokemon_encounters)if(p.version_details.some(x=>x.version.name===v)){const id=Number(p.pokemon.url.split('/').filter(Boolean).pop());if(id>=1&&id<=1025)found.add(id);else if(id>1025){try{const form=await guideFetch(p.pokemon.url);const species=Number(form.species.url.split('/').filter(Boolean).pop());if(species>=1&&species<=1025)found.add(species)}catch(e){failures++}}}}catch(e){failures++}}}catch(e){failures++}}));
+ await Promise.all(locations.slice(i,i+8).map(async u=>{try{const l=await guideFetch(u);for(const a of l.areas){if(token!==goalToken)return;try{const d=await guideFetch(a.url);for(const p of d.pokemon_encounters){let id=Number(p.pokemon.url.split('/').filter(Boolean).pop());if(id>1025){try{if(!goalFormSpecies.has(id)){const form=await guideFetch(p.pokemon.url);goalFormSpecies.set(id,Number(form.species.url.split('/').filter(Boolean).pop()))}id=goalFormSpecies.get(id)}catch(e){failures++;continue}}if(id>=1&&id<=1025)for(const x of p.version_details){const name=x.version.name;if(!index.has(name))index.set(name,new Set());index.get(name).add(id)}}}catch(e){failures++}}}catch(e){failures++}}));
  }
  if(token!==goalToken)return;
+ if(!failures&&key)goalEncounterIndex.set(key,index);
+ }
+ const found=new Set(index.get(v)||[]),uncertain=new Set();
  const indirect=new Set();
  const roots=new Set([...found,...(starterSets[v]||[])].filter(n=>n>=1&&n<=1025));
- for(let n=1;n<=1025;n++)if(giftDonors[n+':'+v]||officialSaveBonus(n,v))roots.add(n);
+ for(let n=1;n<=1025;n++)if(giftDonors[n+':'+v]||officialSaveBonus(n,v)||permanentMythical(n,v))roots.add(n);
  const chains=new Map();const rootList=[...roots].filter(n=>!goalSpeciesChains.has(n));
  for(const n of roots){const u=goalSpeciesChains.get(n);if(u)chains.set(u,true)}
  for(let i=0;i<rootList.length;i+=8){
