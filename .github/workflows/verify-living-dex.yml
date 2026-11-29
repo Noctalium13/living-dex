@@ -120,13 +120,20 @@ jobs:
           assert.deepEqual(g('unknown'),[]);
           assert.equal(r('red','scarlet',25,0,false,0).status,'Conditionnel');
           assert.equal(r('red','scarlet',25,0,false,Date.parse('2027-02-26T03:00:00Z')).status,'Incompatible');
-          assert.equal(r('scarlet','red',25).status,'Non vérifiée');
+          assert.equal(r('scarlet','red',25).status,'Incompatible');
           assert.equal(r('scarlet','lets-go-pikachu',25).status,'Incompatible');
           const startGoal=s.indexOf('function goalHomeRewards('),endGoal=s.indexOf('function paintGoals(',startGoal);
           const rewards=new Function('goalNeedsWork','homeReward',s.slice(startGoal,endGoal)+';return goalHomeRewards')(n=>n!==905,n=>({status:'Chromatique garanti'}));
           assert.deepEqual(rewards('scarlet'),[648]);
           assert.deepEqual(rewards('legends-arceus'),[]);
           assert.deepEqual(rewards('red'),[]);
+          const pStart=s.indexOf('function permanentMythical('),pEnd=s.indexOf('function acquisitionEvidence(',pStart);
+          assert.ok(pStart>=0&&pEnd>pStart);
+          const permanent=new Function(s.slice(pStart,pEnd)+';return permanentMythical')();
+          for(const n of [489,490,493])assert.equal(permanent(n,'legends-arceus').shiny,false);
+          assert.equal(permanent(647,'shield').shiny,false);
+          assert.equal(permanent(647,'red'),null);
+          assert.equal(permanent(493,'brilliant-diamond'),null);
           JS
       - name: Tester la collection mobile et sa persistance
         run: |
