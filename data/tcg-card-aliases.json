@@ -1,0 +1,3289 @@
+{
+  "version": 1,
+  "language": "en",
+  "count": 401,
+  "sets": {
+    "base2": {
+      "base2-57": {
+        "secondaryId": "base2-57",
+        "secondarySet": "base2",
+        "secondaryName": "Nidoran ♀",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    },
+    "basep": {
+      "basep-24": {
+        "secondaryId": "basep-24",
+        "secondarySet": "basep",
+        "secondaryName": "_____'s Pikachu",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    },
+    "base4": {
+      "base4-82": {
+        "secondaryId": "base4-82",
+        "secondarySet": "base4",
+        "secondaryName": "Nidoran ♀",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "base4-83": {
+        "secondaryId": "base4-83",
+        "secondarySet": "base4",
+        "secondaryName": "Nidoran ♂",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    },
+    "ex6": {
+      "ex6-70": {
+        "secondaryId": "ex6-70",
+        "secondarySet": "ex6",
+        "secondaryName": "Nidoran ♀",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "ex6-71": {
+        "secondaryId": "ex6-71",
+        "secondarySet": "ex6",
+        "secondaryName": "Nidoran ♂",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "ex6-91": {
+        "secondaryId": "ex6-91",
+        "secondarySet": "ex6",
+        "secondaryName": "EXP.ALL",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "ex6-96": {
+        "secondaryId": "ex6-96",
+        "secondarySet": "ex6",
+        "secondaryName": "PokéDex HANDY909",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    },
+    "ex7": {
+      "ex7-107": {
+        "secondaryId": "ex7-107",
+        "secondarySet": "ex7",
+        "secondaryName": "Mudkip ★",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "ex7-108": {
+        "secondaryId": "ex7-108",
+        "secondarySet": "ex7",
+        "secondaryName": "Torchic ★",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "ex7-109": {
+        "secondaryId": "ex7-109",
+        "secondarySet": "ex7",
+        "secondaryName": "Treecko ★",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    },
+    "ex8": {
+      "ex8-105": {
+        "secondaryId": "ex8-105",
+        "secondarySet": "ex8",
+        "secondaryName": "Latias ★",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "ex8-106": {
+        "secondaryId": "ex8-106",
+        "secondarySet": "ex8",
+        "secondaryName": "Latios ★",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "ex8-107": {
+        "secondaryId": "ex8-107",
+        "secondarySet": "ex8",
+        "secondaryName": "Rayquaza ★",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    },
+    "ex12": {
+      "ex12-90": {
+        "secondaryId": "ex12-90",
+        "secondarySet": "ex12",
+        "secondaryName": "Regice ★",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "ex12-91": {
+        "secondaryId": "ex12-91",
+        "secondarySet": "ex12",
+        "secondaryName": "Regirock ★",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "ex12-92": {
+        "secondaryId": "ex12-92",
+        "secondarySet": "ex12",
+        "secondaryName": "Registeel ★",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    },
+    "ex13": {
+      "ex13-102": {
+        "secondaryId": "ex13-102",
+        "secondarySet": "ex13",
+        "secondaryName": "Gyarados ★ δ",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    },
+    "ex14": {
+      "ex14-99": {
+        "secondaryId": "ex14-99",
+        "secondarySet": "ex14",
+        "secondaryName": "Alakazam ★",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "ex14-100": {
+        "secondaryId": "ex14-100",
+        "secondarySet": "ex14",
+        "secondaryName": "Celebi ★",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    },
+    "ex15": {
+      "ex15-56": {
+        "secondaryId": "ex15-56",
+        "secondarySet": "ex15",
+        "secondaryName": "Nidoran ♀ δ",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "ex15-57": {
+        "secondaryId": "ex15-57",
+        "secondarySet": "ex15",
+        "secondaryName": "Nidoran ♂ δ",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "ex15-100": {
+        "secondaryId": "ex15-100",
+        "secondarySet": "ex15",
+        "secondaryName": "Charizard ★ δ",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "ex15-101": {
+        "secondaryId": "ex15-101",
+        "secondarySet": "ex15",
+        "secondaryName": "Mew ★ δ",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    },
+    "ex16": {
+      "ex16-100": {
+        "secondaryId": "ex16-100",
+        "secondarySet": "ex16",
+        "secondaryName": "Flareon ★",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "ex16-101": {
+        "secondaryId": "ex16-101",
+        "secondarySet": "ex16",
+        "secondaryName": "Jolteon ★",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "ex16-102": {
+        "secondaryId": "ex16-102",
+        "secondarySet": "ex16",
+        "secondaryName": "Vaporeon ★",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    },
+    "dp1": {
+      "dp1-65": {
+        "secondaryId": "dp1-65",
+        "secondarySet": "dp1",
+        "secondaryName": "Unown [A]",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "dp1-66": {
+        "secondaryId": "dp1-66",
+        "secondarySet": "dp1",
+        "secondaryName": "Unown [B]",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "dp1-67": {
+        "secondaryId": "dp1-67",
+        "secondarySet": "dp1",
+        "secondaryName": "Unown [C]",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "dp1-68": {
+        "secondaryId": "dp1-68",
+        "secondarySet": "dp1",
+        "secondaryName": "Unown [D]",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    },
+    "dp2": {
+      "dp2-37": {
+        "secondaryId": "dp2-37",
+        "secondarySet": "dp2",
+        "secondaryName": "Unown [I]",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "dp2-65": {
+        "secondaryId": "dp2-65",
+        "secondarySet": "dp2",
+        "secondaryName": "Unown [E]",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "dp2-66": {
+        "secondaryId": "dp2-66",
+        "secondarySet": "dp2",
+        "secondaryName": "Unown [M]",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "dp2-67": {
+        "secondaryId": "dp2-67",
+        "secondarySet": "dp2",
+        "secondaryName": "Unown [T]",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "dp2-91": {
+        "secondaryId": "dp2-91",
+        "secondarySet": "dp2",
+        "secondaryName": "Nidoran ♀",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    },
+    "dp3": {
+      "dp3-39": {
+        "secondaryId": "dp3-39",
+        "secondarySet": "dp3",
+        "secondaryName": "Unown [S]",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "dp3-68": {
+        "secondaryId": "dp3-68",
+        "secondarySet": "dp3",
+        "secondaryName": "Unown [K]",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "dp3-69": {
+        "secondaryId": "dp3-69",
+        "secondarySet": "dp3",
+        "secondaryName": "Unown [N]",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "dp3-70": {
+        "secondaryId": "dp3-70",
+        "secondarySet": "dp3",
+        "secondaryName": "Unown [O]",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "dp3-71": {
+        "secondaryId": "dp3-71",
+        "secondarySet": "dp3",
+        "secondaryName": "Unown [X]",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "dp3-72": {
+        "secondaryId": "dp3-72",
+        "secondarySet": "dp3",
+        "secondaryName": "Unown [Z]",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "dp3-97": {
+        "secondaryId": "dp3-97",
+        "secondarySet": "dp3",
+        "secondaryName": "Nidoran ♂",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    },
+    "dp4": {
+      "dp4-29": {
+        "secondaryId": "dp4-29",
+        "secondarySet": "dp4",
+        "secondaryName": "Unown [H]",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "dp4-56": {
+        "secondaryId": "dp4-56",
+        "secondarySet": "dp4",
+        "secondaryName": "Unown [F]",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "dp4-57": {
+        "secondaryId": "dp4-57",
+        "secondarySet": "dp4",
+        "secondaryName": "Unown [G]",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "dp4-91": {
+        "secondaryId": "dp4-91",
+        "secondarySet": "dp4",
+        "secondaryName": "Unown [L]",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    },
+    "dp5": {
+      "dp5-33": {
+        "secondaryId": "dp5-33",
+        "secondarySet": "dp5",
+        "secondaryName": "Unown [P]",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "dp5-49": {
+        "secondaryId": "dp5-49",
+        "secondarySet": "dp5",
+        "secondaryName": "Unown [Q]",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    },
+    "dp6": {
+      "dp6-42": {
+        "secondaryId": "dp6-42",
+        "secondarySet": "dp6",
+        "secondaryName": "Unown [!]",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "dp6-76": {
+        "secondaryId": "dp6-76",
+        "secondarySet": "dp6",
+        "secondaryName": "Unown [J]",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "dp6-77": {
+        "secondaryId": "dp6-77",
+        "secondarySet": "dp6",
+        "secondaryName": "Unown [R]",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "dp6-78": {
+        "secondaryId": "dp6-78",
+        "secondarySet": "dp6",
+        "secondaryName": "Unown [U]",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "dp6-79": {
+        "secondaryId": "dp6-79",
+        "secondarySet": "dp6",
+        "secondaryName": "Unown [V]",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "dp6-80": {
+        "secondaryId": "dp6-80",
+        "secondarySet": "dp6",
+        "secondaryName": "Unown [W]",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "dp6-81": {
+        "secondaryId": "dp6-81",
+        "secondarySet": "dp6",
+        "secondaryName": "Unown [Y]",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "dp6-82": {
+        "secondaryId": "dp6-82",
+        "secondarySet": "dp6",
+        "secondaryName": "Unown [?]",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    },
+    "bw6": {
+      "bw6-117": {
+        "secondaryId": "bw6-117",
+        "secondarySet": "bw6",
+        "secondaryName": "Blend Energy GrassFirePsychicDarkness",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "bw6-118": {
+        "secondaryId": "bw6-118",
+        "secondarySet": "bw6",
+        "secondaryName": "Blend Energy WaterLightningFightingMetal",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    },
+    "bw9": {
+      "bw9-40": {
+        "secondaryId": "bw9-40",
+        "secondarySet": "bw9",
+        "secondaryName": "Nidoran ♀",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "bw9-43": {
+        "secondaryId": "bw9-43",
+        "secondarySet": "bw9",
+        "secondaryName": "Nidoran ♂",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    },
+    "xyp": {
+      "xyp-XY07": {
+        "secondaryId": "xyp-XY07",
+        "secondarySet": "xyp",
+        "secondaryName": "Xerneas-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY08": {
+        "secondaryId": "xyp-XY08",
+        "secondarySet": "xyp",
+        "secondaryName": "Yveltal-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY09": {
+        "secondaryId": "xyp-XY09",
+        "secondarySet": "xyp",
+        "secondaryName": "Garchomp-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY17": {
+        "secondaryId": "xyp-XY17",
+        "secondarySet": "xyp",
+        "secondaryName": "Charizard-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY18": {
+        "secondaryId": "xyp-XY18",
+        "secondarySet": "xyp",
+        "secondaryName": "Chesnaught-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY19": {
+        "secondaryId": "xyp-XY19",
+        "secondarySet": "xyp",
+        "secondaryName": "Delphox-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY20": {
+        "secondaryId": "xyp-XY20",
+        "secondarySet": "xyp",
+        "secondaryName": "Greninja-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY25": {
+        "secondaryId": "xyp-XY25",
+        "secondarySet": "xyp",
+        "secondaryName": "Krookodile-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY28": {
+        "secondaryId": "xyp-XY28",
+        "secondarySet": "xyp",
+        "secondaryName": "Venusaur-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY29": {
+        "secondaryId": "xyp-XY29",
+        "secondarySet": "xyp",
+        "secondaryName": "Charizard-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY30": {
+        "secondaryId": "xyp-XY30",
+        "secondarySet": "xyp",
+        "secondaryName": "Blastoise-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY34": {
+        "secondaryId": "xyp-XY34",
+        "secondarySet": "xyp",
+        "secondaryName": "Metagross-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY35": {
+        "secondaryId": "xyp-XY35",
+        "secondarySet": "xyp",
+        "secondaryName": "M Metagross-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY41": {
+        "secondaryId": "xyp-XY41",
+        "secondarySet": "xyp",
+        "secondaryName": "Kyogre-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY42": {
+        "secondaryId": "xyp-XY42",
+        "secondarySet": "xyp",
+        "secondaryName": "Groudon-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY43": {
+        "secondaryId": "xyp-XY43",
+        "secondarySet": "xyp",
+        "secondaryName": "Diancie-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY44": {
+        "secondaryId": "xyp-XY44",
+        "secondarySet": "xyp",
+        "secondaryName": "M Diancie-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY45": {
+        "secondaryId": "xyp-XY45",
+        "secondarySet": "xyp",
+        "secondaryName": "Gallade-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY53": {
+        "secondaryId": "xyp-XY53",
+        "secondarySet": "xyp",
+        "secondaryName": "Sceptile-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY54": {
+        "secondaryId": "xyp-XY54",
+        "secondarySet": "xyp",
+        "secondaryName": "Blaziken-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY55": {
+        "secondaryId": "xyp-XY55",
+        "secondarySet": "xyp",
+        "secondaryName": "Swampert-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY61": {
+        "secondaryId": "xyp-XY61",
+        "secondarySet": "xyp",
+        "secondaryName": "Flygon-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY62": {
+        "secondaryId": "xyp-XY62",
+        "secondarySet": "xyp",
+        "secondaryName": "Absol-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY63": {
+        "secondaryId": "xyp-XY63",
+        "secondarySet": "xyp",
+        "secondaryName": "M Absol-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY66": {
+        "secondaryId": "xyp-XY66",
+        "secondarySet": "xyp",
+        "secondaryName": "Rayquaza-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY69": {
+        "secondaryId": "xyp-XY69",
+        "secondarySet": "xyp",
+        "secondaryName": "Rayquaza-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY70": {
+        "secondaryId": "xyp-XY70",
+        "secondarySet": "xyp",
+        "secondaryName": "Tyrantrum-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY71": {
+        "secondaryId": "xyp-XY71",
+        "secondarySet": "xyp",
+        "secondaryName": "Hoopa-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY72": {
+        "secondaryId": "xyp-XY72",
+        "secondarySet": "xyp",
+        "secondaryName": "Latios-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY73": {
+        "secondaryId": "xyp-XY73",
+        "secondarySet": "xyp",
+        "secondaryName": "Rayquaza-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY84": {
+        "secondaryId": "xyp-XY84",
+        "secondarySet": "xyp",
+        "secondaryName": "Pikachu-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY85": {
+        "secondaryId": "xyp-XY85",
+        "secondarySet": "xyp",
+        "secondaryName": "Hoopa-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY86": {
+        "secondaryId": "xyp-XY86",
+        "secondarySet": "xyp",
+        "secondaryName": "M Blaziken-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY87": {
+        "secondaryId": "xyp-XY87",
+        "secondarySet": "xyp",
+        "secondaryName": "M Swampert-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY97": {
+        "secondaryId": "xyp-XY97",
+        "secondarySet": "xyp",
+        "secondaryName": "Aerodactyl-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY98": {
+        "secondaryId": "xyp-XY98",
+        "secondarySet": "xyp",
+        "secondaryName": "M Aerodactyl-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY102": {
+        "secondaryId": "xyp-XY102",
+        "secondarySet": "xyp",
+        "secondaryName": "Aurorus-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY103": {
+        "secondaryId": "xyp-XY103",
+        "secondarySet": "xyp",
+        "secondaryName": "Mawile-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY104": {
+        "secondaryId": "xyp-XY104",
+        "secondarySet": "xyp",
+        "secondaryName": "M Mawile-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY106": {
+        "secondaryId": "xyp-XY106",
+        "secondarySet": "xyp",
+        "secondaryName": "Gyarados-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY107": {
+        "secondaryId": "xyp-XY107",
+        "secondarySet": "xyp",
+        "secondaryName": "Mewtwo-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY108": {
+        "secondaryId": "xyp-XY108",
+        "secondarySet": "xyp",
+        "secondaryName": "Machamp-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY121": {
+        "secondaryId": "xyp-XY121",
+        "secondarySet": "xyp",
+        "secondaryName": "Charizard-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY122": {
+        "secondaryId": "xyp-XY122",
+        "secondarySet": "xyp",
+        "secondaryName": "Blastoise-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY123": {
+        "secondaryId": "xyp-XY123",
+        "secondarySet": "xyp",
+        "secondaryName": "Venusaur-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY124": {
+        "secondaryId": "xyp-XY124",
+        "secondarySet": "xyp",
+        "secondaryName": "Pikachu-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY125": {
+        "secondaryId": "xyp-XY125",
+        "secondarySet": "xyp",
+        "secondaryName": "Mewtwo-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY126": {
+        "secondaryId": "xyp-XY126",
+        "secondarySet": "xyp",
+        "secondaryName": "Mew-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY133": {
+        "secondaryId": "xyp-XY133",
+        "secondarySet": "xyp",
+        "secondaryName": "Ash-Greninja-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY148": {
+        "secondaryId": "xyp-XY148",
+        "secondarySet": "xyp",
+        "secondaryName": "Shaymin-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY149": {
+        "secondaryId": "xyp-XY149",
+        "secondarySet": "xyp",
+        "secondaryName": "Xerneas-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY150": {
+        "secondaryId": "xyp-XY150",
+        "secondarySet": "xyp",
+        "secondaryName": "Yveltal-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY151": {
+        "secondaryId": "xyp-XY151",
+        "secondarySet": "xyp",
+        "secondaryName": "Zygarde-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY153": {
+        "secondaryId": "xyp-XY153",
+        "secondarySet": "xyp",
+        "secondaryName": "Ho-Oh",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY157": {
+        "secondaryId": "xyp-XY157",
+        "secondarySet": "xyp",
+        "secondaryName": "Beedrill-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY170": {
+        "secondaryId": "xyp-XY170",
+        "secondarySet": "xyp",
+        "secondaryName": "Salamence-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xyp-XY173": {
+        "secondaryId": "xyp-XY173",
+        "secondarySet": "xyp",
+        "secondaryName": "Volcanion-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    },
+    "xy1": {
+      "xy1-1": {
+        "secondaryId": "xy1-1",
+        "secondarySet": "xy1",
+        "secondaryName": "Venusaur-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy1-2": {
+        "secondaryId": "xy1-2",
+        "secondarySet": "xy1",
+        "secondaryName": "M Venusaur-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy1-29": {
+        "secondaryId": "xy1-29",
+        "secondarySet": "xy1",
+        "secondaryName": "Blastoise-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy1-30": {
+        "secondaryId": "xy1-30",
+        "secondarySet": "xy1",
+        "secondaryName": "M Blastoise-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy1-46": {
+        "secondaryId": "xy1-46",
+        "secondarySet": "xy1",
+        "secondaryName": "Emolga-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy1-79": {
+        "secondaryId": "xy1-79",
+        "secondarySet": "xy1",
+        "secondaryName": "Yveltal-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy1-80": {
+        "secondaryId": "xy1-80",
+        "secondarySet": "xy1",
+        "secondaryName": "Skarmory-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy1-97": {
+        "secondaryId": "xy1-97",
+        "secondarySet": "xy1",
+        "secondaryName": "Xerneas-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy1-141": {
+        "secondaryId": "xy1-141",
+        "secondarySet": "xy1",
+        "secondaryName": "Venusaur-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy1-142": {
+        "secondaryId": "xy1-142",
+        "secondarySet": "xy1",
+        "secondaryName": "Blastoise-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy1-143": {
+        "secondaryId": "xy1-143",
+        "secondarySet": "xy1",
+        "secondaryName": "Emolga-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy1-144": {
+        "secondaryId": "xy1-144",
+        "secondarySet": "xy1",
+        "secondaryName": "Yveltal-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy1-145": {
+        "secondaryId": "xy1-145",
+        "secondarySet": "xy1",
+        "secondaryName": "Skarmory-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy1-146": {
+        "secondaryId": "xy1-146",
+        "secondarySet": "xy1",
+        "secondaryName": "Xerneas-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    },
+    "xy2": {
+      "xy2-11": {
+        "secondaryId": "xy2-11",
+        "secondarySet": "xy2",
+        "secondaryName": "Charizard-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy2-12": {
+        "secondaryId": "xy2-12",
+        "secondarySet": "xy2",
+        "secondaryName": "Charizard-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy2-13": {
+        "secondaryId": "xy2-13",
+        "secondarySet": "xy2",
+        "secondaryName": "M Charizard-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy2-35": {
+        "secondaryId": "xy2-35",
+        "secondarySet": "xy2",
+        "secondaryName": "Magnezone-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy2-41": {
+        "secondaryId": "xy2-41",
+        "secondarySet": "xy2",
+        "secondaryName": "Toxicroak-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy2-69": {
+        "secondaryId": "xy2-69",
+        "secondarySet": "xy2",
+        "secondaryName": "M Charizard-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy2-78": {
+        "secondaryId": "xy2-78",
+        "secondarySet": "xy2",
+        "secondaryName": "Kangaskhan-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy2-79": {
+        "secondaryId": "xy2-79",
+        "secondarySet": "xy2",
+        "secondaryName": "M Kangaskhan-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy2-100": {
+        "secondaryId": "xy2-100",
+        "secondarySet": "xy2",
+        "secondaryName": "Charizard-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy2-101": {
+        "secondaryId": "xy2-101",
+        "secondarySet": "xy2",
+        "secondaryName": "Magnezone-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy2-102": {
+        "secondaryId": "xy2-102",
+        "secondarySet": "xy2",
+        "secondaryName": "Toxicroak-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy2-103": {
+        "secondaryId": "xy2-103",
+        "secondarySet": "xy2",
+        "secondaryName": "Kangaskhan-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy2-107": {
+        "secondaryId": "xy2-107",
+        "secondarySet": "xy2",
+        "secondaryName": "M Charizard-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy2-108": {
+        "secondaryId": "xy2-108",
+        "secondarySet": "xy2",
+        "secondaryName": "M Charizard-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy2-109": {
+        "secondaryId": "xy2-109",
+        "secondarySet": "xy2",
+        "secondaryName": "M Kangaskhan-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    },
+    "xy3": {
+      "xy3-4": {
+        "secondaryId": "xy3-4",
+        "secondarySet": "xy3",
+        "secondaryName": "Heracross-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy3-5": {
+        "secondaryId": "xy3-5",
+        "secondarySet": "xy3",
+        "secondaryName": "M Heracross-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy3-20": {
+        "secondaryId": "xy3-20",
+        "secondarySet": "xy3",
+        "secondaryName": "Seismitoad-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy3-54": {
+        "secondaryId": "xy3-54",
+        "secondarySet": "xy3",
+        "secondaryName": "Lucario-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy3-55": {
+        "secondaryId": "xy3-55",
+        "secondarySet": "xy3",
+        "secondaryName": "M Lucario-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy3-55a": {
+        "secondaryId": "xy3-55a",
+        "secondarySet": "xy3",
+        "secondaryName": "M Lucario-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy3-64": {
+        "secondaryId": "xy3-64",
+        "secondarySet": "xy3",
+        "secondaryName": "Hawlucha-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy3-74": {
+        "secondaryId": "xy3-74",
+        "secondarySet": "xy3",
+        "secondaryName": "Dragonite-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy3-105": {
+        "secondaryId": "xy3-105",
+        "secondarySet": "xy3",
+        "secondaryName": "Heracross-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy3-106": {
+        "secondaryId": "xy3-106",
+        "secondarySet": "xy3",
+        "secondaryName": "Seismitoad-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy3-107": {
+        "secondaryId": "xy3-107",
+        "secondarySet": "xy3",
+        "secondaryName": "Lucario-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy3-108": {
+        "secondaryId": "xy3-108",
+        "secondarySet": "xy3",
+        "secondaryName": "Dragonite-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy3-112": {
+        "secondaryId": "xy3-112",
+        "secondarySet": "xy3",
+        "secondaryName": "M Heracross-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy3-113": {
+        "secondaryId": "xy3-113",
+        "secondarySet": "xy3",
+        "secondaryName": "M Lucario-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    },
+    "xy4": {
+      "xy4-23": {
+        "secondaryId": "xy4-23",
+        "secondarySet": "xy4",
+        "secondaryName": "Manectric-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy4-24": {
+        "secondaryId": "xy4-24",
+        "secondarySet": "xy4",
+        "secondaryName": "M Manectric-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy4-24a": {
+        "secondaryId": "xy4-24a",
+        "secondarySet": "xy4",
+        "secondaryName": "M Manectric-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy4-34": {
+        "secondaryId": "xy4-34",
+        "secondarySet": "xy4",
+        "secondaryName": "Gengar-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy4-35": {
+        "secondaryId": "xy4-35",
+        "secondarySet": "xy4",
+        "secondaryName": "M Gengar-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy4-58": {
+        "secondaryId": "xy4-58",
+        "secondarySet": "xy4",
+        "secondaryName": "Malamar-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy4-62": {
+        "secondaryId": "xy4-62",
+        "secondarySet": "xy4",
+        "secondaryName": "Dialga-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy4-65": {
+        "secondaryId": "xy4-65",
+        "secondarySet": "xy4",
+        "secondaryName": "Aegislash-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy4-65a": {
+        "secondaryId": "xy4-65a",
+        "secondarySet": "xy4",
+        "secondaryName": "Aegislash-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy4-67": {
+        "secondaryId": "xy4-67",
+        "secondarySet": "xy4",
+        "secondaryName": "Florges-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy4-113": {
+        "secondaryId": "xy4-113",
+        "secondarySet": "xy4",
+        "secondaryName": "Manectric-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy4-114": {
+        "secondaryId": "xy4-114",
+        "secondarySet": "xy4",
+        "secondaryName": "Gengar-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy4-115": {
+        "secondaryId": "xy4-115",
+        "secondarySet": "xy4",
+        "secondaryName": "Malamar-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy4-116": {
+        "secondaryId": "xy4-116",
+        "secondarySet": "xy4",
+        "secondaryName": "Florges-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy4-120": {
+        "secondaryId": "xy4-120",
+        "secondarySet": "xy4",
+        "secondaryName": "M Manectric-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy4-121": {
+        "secondaryId": "xy4-121",
+        "secondarySet": "xy4",
+        "secondaryName": "M Gengar-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy4-122": {
+        "secondaryId": "xy4-122",
+        "secondarySet": "xy4",
+        "secondaryName": "Dialga-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    },
+    "xy5": {
+      "xy5-19": {
+        "secondaryId": "xy5-19",
+        "secondarySet": "xy5",
+        "secondaryName": "Trevenant-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy5-29": {
+        "secondaryId": "xy5-29",
+        "secondarySet": "xy5",
+        "secondaryName": "Camerupt-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy5-38": {
+        "secondaryId": "xy5-38",
+        "secondarySet": "xy5",
+        "secondaryName": "Wailord-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy5-54": {
+        "secondaryId": "xy5-54",
+        "secondarySet": "xy5",
+        "secondaryName": "Kyogre-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy5-55": {
+        "secondaryId": "xy5-55",
+        "secondarySet": "xy5",
+        "secondaryName": "Primal Kyogre-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy5-66": {
+        "secondaryId": "xy5-66",
+        "secondarySet": "xy5",
+        "secondaryName": "Nidoran ♀",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy5-85": {
+        "secondaryId": "xy5-85",
+        "secondarySet": "xy5",
+        "secondaryName": "Groudon-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy5-86": {
+        "secondaryId": "xy5-86",
+        "secondarySet": "xy5",
+        "secondaryName": "Primal Groudon-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy5-91": {
+        "secondaryId": "xy5-91",
+        "secondarySet": "xy5",
+        "secondaryName": "Sharpedo-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy5-93": {
+        "secondaryId": "xy5-93",
+        "secondarySet": "xy5",
+        "secondaryName": "Aggron-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy5-94": {
+        "secondaryId": "xy5-94",
+        "secondarySet": "xy5",
+        "secondaryName": "M Aggron-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy5-105": {
+        "secondaryId": "xy5-105",
+        "secondarySet": "xy5",
+        "secondaryName": "Gardevoir-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy5-106": {
+        "secondaryId": "xy5-106",
+        "secondarySet": "xy5",
+        "secondaryName": "M Gardevoir-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy5-145": {
+        "secondaryId": "xy5-145",
+        "secondarySet": "xy5",
+        "secondaryName": "Trevenant-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy5-146": {
+        "secondaryId": "xy5-146",
+        "secondarySet": "xy5",
+        "secondaryName": "Camerupt-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy5-147": {
+        "secondaryId": "xy5-147",
+        "secondarySet": "xy5",
+        "secondaryName": "Wailord-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy5-148": {
+        "secondaryId": "xy5-148",
+        "secondarySet": "xy5",
+        "secondaryName": "Kyogre-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy5-149": {
+        "secondaryId": "xy5-149",
+        "secondarySet": "xy5",
+        "secondaryName": "Primal Kyogre-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy5-150": {
+        "secondaryId": "xy5-150",
+        "secondarySet": "xy5",
+        "secondaryName": "Groudon-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy5-151": {
+        "secondaryId": "xy5-151",
+        "secondarySet": "xy5",
+        "secondaryName": "Primal Groudon-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy5-152": {
+        "secondaryId": "xy5-152",
+        "secondarySet": "xy5",
+        "secondaryName": "Sharpedo-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy5-153": {
+        "secondaryId": "xy5-153",
+        "secondarySet": "xy5",
+        "secondaryName": "Aggron-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy5-154": {
+        "secondaryId": "xy5-154",
+        "secondarySet": "xy5",
+        "secondaryName": "M Aggron-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy5-155": {
+        "secondaryId": "xy5-155",
+        "secondarySet": "xy5",
+        "secondaryName": "Gardevoir-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy5-156": {
+        "secondaryId": "xy5-156",
+        "secondarySet": "xy5",
+        "secondaryName": "M Gardevoir-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    },
+    "dc1": {
+      "dc1-6": {
+        "secondaryId": "dc1-6",
+        "secondarySet": "dc1",
+        "secondaryName": "Team Aqua's Kyogre-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "dc1-15": {
+        "secondaryId": "dc1-15",
+        "secondarySet": "dc1",
+        "secondaryName": "Team Magma's Groudon-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    },
+    "xy6": {
+      "xy6-26": {
+        "secondaryId": "xy6-26",
+        "secondarySet": "xy6",
+        "secondaryName": "Thundurus-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy6-34": {
+        "secondaryId": "xy6-34",
+        "secondarySet": "xy6",
+        "secondaryName": "Gallade-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy6-35": {
+        "secondaryId": "xy6-35",
+        "secondarySet": "xy6",
+        "secondaryName": "M Gallade-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy6-58": {
+        "secondaryId": "xy6-58",
+        "secondarySet": "xy6",
+        "secondaryName": "Latios-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy6-59": {
+        "secondaryId": "xy6-59",
+        "secondarySet": "xy6",
+        "secondaryName": "M Latios-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy6-60": {
+        "secondaryId": "xy6-60",
+        "secondarySet": "xy6",
+        "secondaryName": "Rayquaza-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy6-61": {
+        "secondaryId": "xy6-61",
+        "secondarySet": "xy6",
+        "secondaryName": "M Rayquaza-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy6-62": {
+        "secondaryId": "xy6-62",
+        "secondarySet": "xy6",
+        "secondaryName": "Hydreigon-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy6-75": {
+        "secondaryId": "xy6-75",
+        "secondarySet": "xy6",
+        "secondaryName": "Rayquaza-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy6-76": {
+        "secondaryId": "xy6-76",
+        "secondarySet": "xy6",
+        "secondaryName": "M Rayquaza-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy6-77": {
+        "secondaryId": "xy6-77",
+        "secondarySet": "xy6",
+        "secondaryName": "Shaymin-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy6-77a": {
+        "secondaryId": "xy6-77a",
+        "secondarySet": "xy6",
+        "secondaryName": "Shaymin-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy6-98": {
+        "secondaryId": "xy6-98",
+        "secondarySet": "xy6",
+        "secondaryName": "Thundurus-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy6-99": {
+        "secondaryId": "xy6-99",
+        "secondarySet": "xy6",
+        "secondaryName": "Gallade-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy6-100": {
+        "secondaryId": "xy6-100",
+        "secondarySet": "xy6",
+        "secondaryName": "M Gallade-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy6-101": {
+        "secondaryId": "xy6-101",
+        "secondarySet": "xy6",
+        "secondaryName": "Latios-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy6-102": {
+        "secondaryId": "xy6-102",
+        "secondarySet": "xy6",
+        "secondaryName": "M Latios-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy6-103": {
+        "secondaryId": "xy6-103",
+        "secondarySet": "xy6",
+        "secondaryName": "Hydreigon-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy6-104": {
+        "secondaryId": "xy6-104",
+        "secondarySet": "xy6",
+        "secondaryName": "Rayquaza-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy6-105": {
+        "secondaryId": "xy6-105",
+        "secondarySet": "xy6",
+        "secondaryName": "M Rayquaza-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy6-106": {
+        "secondaryId": "xy6-106",
+        "secondarySet": "xy6",
+        "secondaryName": "Shaymin-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    },
+    "xy8": {
+      "xy8-21": {
+        "secondaryId": "xy8-21",
+        "secondarySet": "xy8",
+        "secondaryName": "Houndoom-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy8-22": {
+        "secondaryId": "xy8-22",
+        "secondarySet": "xy8",
+        "secondaryName": "M Houndoom-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy8-34": {
+        "secondaryId": "xy8-34",
+        "secondarySet": "xy8",
+        "secondaryName": "Glalie-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy8-35": {
+        "secondaryId": "xy8-35",
+        "secondarySet": "xy8",
+        "secondaryName": "M Glalie-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy8-61": {
+        "secondaryId": "xy8-61",
+        "secondarySet": "xy8",
+        "secondaryName": "Mewtwo-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy8-62": {
+        "secondaryId": "xy8-62",
+        "secondarySet": "xy8",
+        "secondaryName": "Mewtwo-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy8-63": {
+        "secondaryId": "xy8-63",
+        "secondarySet": "xy8",
+        "secondaryName": "M Mewtwo-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy8-64": {
+        "secondaryId": "xy8-64",
+        "secondarySet": "xy8",
+        "secondaryName": "M Mewtwo-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy8-153": {
+        "secondaryId": "xy8-153",
+        "secondarySet": "xy8",
+        "secondaryName": "Houndoom-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy8-154": {
+        "secondaryId": "xy8-154",
+        "secondarySet": "xy8",
+        "secondaryName": "M Houndoom-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy8-155": {
+        "secondaryId": "xy8-155",
+        "secondarySet": "xy8",
+        "secondaryName": "Glalie-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy8-156": {
+        "secondaryId": "xy8-156",
+        "secondarySet": "xy8",
+        "secondaryName": "M Glalie-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy8-157": {
+        "secondaryId": "xy8-157",
+        "secondarySet": "xy8",
+        "secondaryName": "Mewtwo-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy8-158": {
+        "secondaryId": "xy8-158",
+        "secondarySet": "xy8",
+        "secondaryName": "Mewtwo-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy8-159": {
+        "secondaryId": "xy8-159",
+        "secondarySet": "xy8",
+        "secondaryName": "M Mewtwo-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy8-160": {
+        "secondaryId": "xy8-160",
+        "secondarySet": "xy8",
+        "secondaryName": "M Mewtwo-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy8-163": {
+        "secondaryId": "xy8-163",
+        "secondarySet": "xy8",
+        "secondaryName": "Mewtwo-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy8-164": {
+        "secondaryId": "xy8-164",
+        "secondarySet": "xy8",
+        "secondaryName": "Mewtwo-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    },
+    "xy9": {
+      "xy9-14": {
+        "secondaryId": "xy9-14",
+        "secondarySet": "xy9",
+        "secondaryName": "Emboar-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy9-26": {
+        "secondaryId": "xy9-26",
+        "secondarySet": "xy9",
+        "secondaryName": "Gyarados-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy9-27": {
+        "secondaryId": "xy9-27",
+        "secondarySet": "xy9",
+        "secondaryName": "M Gyarados-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy9-31": {
+        "secondaryId": "xy9-31",
+        "secondarySet": "xy9",
+        "secondaryName": "Palkia-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy9-32": {
+        "secondaryId": "xy9-32",
+        "secondarySet": "xy9",
+        "secondaryName": "Manaphy-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy9-52": {
+        "secondaryId": "xy9-52",
+        "secondarySet": "xy9",
+        "secondaryName": "Espeon-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy9-74": {
+        "secondaryId": "xy9-74",
+        "secondarySet": "xy9",
+        "secondaryName": "Darkrai-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy9-76": {
+        "secondaryId": "xy9-76",
+        "secondarySet": "xy9",
+        "secondaryName": "Scizor-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy9-77": {
+        "secondaryId": "xy9-77",
+        "secondarySet": "xy9",
+        "secondaryName": "M Scizor-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy9-83": {
+        "secondaryId": "xy9-83",
+        "secondarySet": "xy9",
+        "secondaryName": "Togekiss-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy9-92": {
+        "secondaryId": "xy9-92",
+        "secondarySet": "xy9",
+        "secondaryName": "Ho-Oh-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy9-114": {
+        "secondaryId": "xy9-114",
+        "secondarySet": "xy9",
+        "secondaryName": "Gyarados-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy9-115": {
+        "secondaryId": "xy9-115",
+        "secondarySet": "xy9",
+        "secondaryName": "M Gyarados-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy9-116": {
+        "secondaryId": "xy9-116",
+        "secondarySet": "xy9",
+        "secondaryName": "Manaphy-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy9-117": {
+        "secondaryId": "xy9-117",
+        "secondarySet": "xy9",
+        "secondaryName": "Espeon-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy9-118": {
+        "secondaryId": "xy9-118",
+        "secondarySet": "xy9",
+        "secondaryName": "Darkrai-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy9-119": {
+        "secondaryId": "xy9-119",
+        "secondarySet": "xy9",
+        "secondaryName": "Scizor-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy9-120": {
+        "secondaryId": "xy9-120",
+        "secondarySet": "xy9",
+        "secondaryName": "M Scizor-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy9-121": {
+        "secondaryId": "xy9-121",
+        "secondarySet": "xy9",
+        "secondaryName": "Ho-Oh-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy9-123": {
+        "secondaryId": "xy9-123",
+        "secondarySet": "xy9",
+        "secondaryName": "Gyarados-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    },
+    "g1": {
+      "g1-1": {
+        "secondaryId": "g1-1",
+        "secondarySet": "g1",
+        "secondaryName": "Venusaur-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "g1-2": {
+        "secondaryId": "g1-2",
+        "secondarySet": "g1",
+        "secondaryName": "M Venusaur-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "g1-10": {
+        "secondaryId": "g1-10",
+        "secondarySet": "g1",
+        "secondaryName": "Leafeon-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "g1-11": {
+        "secondaryId": "g1-11",
+        "secondarySet": "g1",
+        "secondaryName": "Charizard-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "g1-12": {
+        "secondaryId": "g1-12",
+        "secondarySet": "g1",
+        "secondaryName": "M Charizard-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "g1-13": {
+        "secondaryId": "g1-13",
+        "secondarySet": "g1",
+        "secondaryName": "Ninetales-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "g1-17": {
+        "secondaryId": "g1-17",
+        "secondarySet": "g1",
+        "secondaryName": "Blastoise-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "g1-18": {
+        "secondaryId": "g1-18",
+        "secondarySet": "g1",
+        "secondaryName": "M Blastoise-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "g1-24": {
+        "secondaryId": "g1-24",
+        "secondarySet": "g1",
+        "secondaryName": "Vaporeon-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "g1-28": {
+        "secondaryId": "g1-28",
+        "secondarySet": "g1",
+        "secondaryName": "Jolteon-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "g1-37": {
+        "secondaryId": "g1-37",
+        "secondarySet": "g1",
+        "secondaryName": "Meowstic-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "g1-46": {
+        "secondaryId": "g1-46",
+        "secondarySet": "g1",
+        "secondaryName": "Golem-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "g1-RC6": {
+        "secondaryId": "g1-RC6",
+        "secondarySet": "g1",
+        "secondaryName": "Flareon-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "g1-RC21": {
+        "secondaryId": "g1-RC21",
+        "secondarySet": "g1",
+        "secondaryName": "Sylveon-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "g1-RC28": {
+        "secondaryId": "g1-RC28",
+        "secondarySet": "g1",
+        "secondaryName": "Flareon-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "g1-RC30": {
+        "secondaryId": "g1-RC30",
+        "secondarySet": "g1",
+        "secondaryName": "Gardevoir-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "g1-RC31": {
+        "secondaryId": "g1-RC31",
+        "secondarySet": "g1",
+        "secondaryName": "M Gardevoir-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "g1-RC32": {
+        "secondaryId": "g1-RC32",
+        "secondarySet": "g1",
+        "secondaryName": "Sylveon-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    },
+    "xy10": {
+      "xy10-20": {
+        "secondaryId": "xy10-20",
+        "secondarySet": "xy10",
+        "secondaryName": "Glaceon-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy10-25": {
+        "secondaryId": "xy10-25",
+        "secondarySet": "xy10",
+        "secondaryName": "Alakazam-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy10-26": {
+        "secondaryId": "xy10-26",
+        "secondarySet": "xy10",
+        "secondaryName": "M Alakazam-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy10-43": {
+        "secondaryId": "xy10-43",
+        "secondarySet": "xy10",
+        "secondaryName": "Regirock-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy10-43a": {
+        "secondaryId": "xy10-43a",
+        "secondarySet": "xy10",
+        "secondaryName": "Regirock-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy10-54": {
+        "secondaryId": "xy10-54",
+        "secondarySet": "xy10",
+        "secondaryName": "Zygarde-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy10-54a": {
+        "secondaryId": "xy10-54a",
+        "secondarySet": "xy10",
+        "secondaryName": "Zygarde-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy10-55": {
+        "secondaryId": "xy10-55",
+        "secondarySet": "xy10",
+        "secondaryName": "Umbreon-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy10-64": {
+        "secondaryId": "xy10-64",
+        "secondarySet": "xy10",
+        "secondaryName": "Genesect-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy10-69": {
+        "secondaryId": "xy10-69",
+        "secondarySet": "xy10",
+        "secondaryName": "M Altaria-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy10-72": {
+        "secondaryId": "xy10-72",
+        "secondarySet": "xy10",
+        "secondaryName": "Diancie-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy10-73": {
+        "secondaryId": "xy10-73",
+        "secondarySet": "xy10",
+        "secondaryName": "Kingdra-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy10-83": {
+        "secondaryId": "xy10-83",
+        "secondarySet": "xy10",
+        "secondaryName": "Altaria-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy10-84": {
+        "secondaryId": "xy10-84",
+        "secondarySet": "xy10",
+        "secondaryName": "Audino-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy10-85": {
+        "secondaryId": "xy10-85",
+        "secondarySet": "xy10",
+        "secondaryName": "M Audino-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy10-116": {
+        "secondaryId": "xy10-116",
+        "secondarySet": "xy10",
+        "secondaryName": "Glaceon-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy10-117": {
+        "secondaryId": "xy10-117",
+        "secondarySet": "xy10",
+        "secondaryName": "Alakazam-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy10-118": {
+        "secondaryId": "xy10-118",
+        "secondarySet": "xy10",
+        "secondaryName": "M Alakazam-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy10-119": {
+        "secondaryId": "xy10-119",
+        "secondarySet": "xy10",
+        "secondaryName": "Umbreon-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy10-120": {
+        "secondaryId": "xy10-120",
+        "secondarySet": "xy10",
+        "secondaryName": "Genesect-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy10-121": {
+        "secondaryId": "xy10-121",
+        "secondarySet": "xy10",
+        "secondaryName": "M Altaria-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy10-122": {
+        "secondaryId": "xy10-122",
+        "secondarySet": "xy10",
+        "secondaryName": "Kingdra-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy10-123": {
+        "secondaryId": "xy10-123",
+        "secondarySet": "xy10",
+        "secondaryName": "Altaria-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy10-125": {
+        "secondaryId": "xy10-125",
+        "secondarySet": "xy10",
+        "secondaryName": "Alakazam-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    },
+    "xy11": {
+      "xy11-26": {
+        "secondaryId": "xy11-26",
+        "secondarySet": "xy11",
+        "secondaryName": "Volcanion-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy11-43": {
+        "secondaryId": "xy11-43",
+        "secondarySet": "xy11",
+        "secondaryName": "Nidoran ♂",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy11-67": {
+        "secondaryId": "xy11-67",
+        "secondarySet": "xy11",
+        "secondaryName": "Steelix-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy11-68": {
+        "secondaryId": "xy11-68",
+        "secondarySet": "xy11",
+        "secondaryName": "M Steelix-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy11-75": {
+        "secondaryId": "xy11-75",
+        "secondarySet": "xy11",
+        "secondaryName": "Magearna-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy11-78": {
+        "secondaryId": "xy11-78",
+        "secondarySet": "xy11",
+        "secondaryName": "Gardevoir-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy11-79": {
+        "secondaryId": "xy11-79",
+        "secondarySet": "xy11",
+        "secondaryName": "M Gardevoir-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy11-107": {
+        "secondaryId": "xy11-107",
+        "secondarySet": "xy11",
+        "secondaryName": "Volcanion-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy11-108": {
+        "secondaryId": "xy11-108",
+        "secondarySet": "xy11",
+        "secondaryName": "Steelix-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy11-109": {
+        "secondaryId": "xy11-109",
+        "secondarySet": "xy11",
+        "secondaryName": "M Steelix-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy11-110": {
+        "secondaryId": "xy11-110",
+        "secondarySet": "xy11",
+        "secondaryName": "Magearna-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy11-111": {
+        "secondaryId": "xy11-111",
+        "secondarySet": "xy11",
+        "secondaryName": "Gardevoir-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy11-112": {
+        "secondaryId": "xy11-112",
+        "secondarySet": "xy11",
+        "secondaryName": "M Gardevoir-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy11-115": {
+        "secondaryId": "xy11-115",
+        "secondarySet": "xy11",
+        "secondaryName": "Volcanion-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy11-116": {
+        "secondaryId": "xy11-116",
+        "secondarySet": "xy11",
+        "secondaryName": "Gardevoir-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    },
+    "xy12": {
+      "xy12-1": {
+        "secondaryId": "xy12-1",
+        "secondarySet": "xy12",
+        "secondaryName": "Venusaur-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy12-2": {
+        "secondaryId": "xy12-2",
+        "secondarySet": "xy12",
+        "secondaryName": "M Venusaur-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy12-12": {
+        "secondaryId": "xy12-12",
+        "secondarySet": "xy12",
+        "secondaryName": "Charizard-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy12-13": {
+        "secondaryId": "xy12-13",
+        "secondarySet": "xy12",
+        "secondaryName": "M Charizard-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy12-21": {
+        "secondaryId": "xy12-21",
+        "secondarySet": "xy12",
+        "secondaryName": "Blastoise-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy12-22": {
+        "secondaryId": "xy12-22",
+        "secondarySet": "xy12",
+        "secondaryName": "M Blastoise-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy12-26": {
+        "secondaryId": "xy12-26",
+        "secondarySet": "xy12",
+        "secondaryName": "Slowbro-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy12-27": {
+        "secondaryId": "xy12-27",
+        "secondarySet": "xy12",
+        "secondaryName": "M Slowbro-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy12-43": {
+        "secondaryId": "xy12-43",
+        "secondarySet": "xy12",
+        "secondaryName": "Nidoran ♂",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy12-52": {
+        "secondaryId": "xy12-52",
+        "secondarySet": "xy12",
+        "secondaryName": "Mewtwo-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy12-64": {
+        "secondaryId": "xy12-64",
+        "secondarySet": "xy12",
+        "secondaryName": "Pidgeot-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy12-65": {
+        "secondaryId": "xy12-65",
+        "secondarySet": "xy12",
+        "secondaryName": "M Pidgeot-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy12-72": {
+        "secondaryId": "xy12-72",
+        "secondarySet": "xy12",
+        "secondaryName": "Dragonite-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy12-100": {
+        "secondaryId": "xy12-100",
+        "secondarySet": "xy12",
+        "secondaryName": "M Venusaur-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy12-101": {
+        "secondaryId": "xy12-101",
+        "secondarySet": "xy12",
+        "secondaryName": "M Charizard-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy12-102": {
+        "secondaryId": "xy12-102",
+        "secondarySet": "xy12",
+        "secondaryName": "M Blastoise-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy12-103": {
+        "secondaryId": "xy12-103",
+        "secondarySet": "xy12",
+        "secondaryName": "Mewtwo-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy12-104": {
+        "secondaryId": "xy12-104",
+        "secondarySet": "xy12",
+        "secondaryName": "Pidgeot-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy12-105": {
+        "secondaryId": "xy12-105",
+        "secondarySet": "xy12",
+        "secondaryName": "M Pidgeot-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "xy12-106": {
+        "secondaryId": "xy12-106",
+        "secondarySet": "xy12",
+        "secondaryName": "Dragonite-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    },
+    "sm10": {
+      "sm10-1": {
+        "secondaryId": "sm10-1",
+        "secondarySet": "sm10",
+        "secondaryName": "Pheromosa & Buzzwole-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-12": {
+        "secondaryId": "sm10-12",
+        "secondarySet": "sm10",
+        "secondaryName": "Venomoth-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-20": {
+        "secondaryId": "sm10-20",
+        "secondarySet": "sm10",
+        "secondaryName": "Reshiram & Charizard-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-35": {
+        "secondaryId": "sm10-35",
+        "secondarySet": "sm10",
+        "secondaryName": "Blastoise-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-57": {
+        "secondaryId": "sm10-57",
+        "secondarySet": "sm10",
+        "secondaryName": "Dedenne-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-61": {
+        "secondaryId": "sm10-61",
+        "secondarySet": "sm10",
+        "secondaryName": "Muk & Alolan Muk-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-82": {
+        "secondaryId": "sm10-82",
+        "secondarySet": "sm10",
+        "secondaryName": "Marshadow & Machamp-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-107": {
+        "secondaryId": "sm10-107",
+        "secondarySet": "sm10",
+        "secondaryName": "Greninja & Zoroark-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-109": {
+        "secondaryId": "sm10-109",
+        "secondarySet": "sm10",
+        "secondaryName": "Honchkrow-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-120": {
+        "secondaryId": "sm10-120",
+        "secondarySet": "sm10",
+        "secondaryName": "Lucario & Melmetal-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-130": {
+        "secondaryId": "sm10-130",
+        "secondarySet": "sm10",
+        "secondaryName": "Gardevoir & Sylveon-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-140": {
+        "secondaryId": "sm10-140",
+        "secondarySet": "sm10",
+        "secondaryName": "Whimsicott-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-149": {
+        "secondaryId": "sm10-149",
+        "secondarySet": "sm10",
+        "secondaryName": "Persian-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-163": {
+        "secondaryId": "sm10-163",
+        "secondarySet": "sm10",
+        "secondaryName": "Celesteela-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-191": {
+        "secondaryId": "sm10-191",
+        "secondarySet": "sm10",
+        "secondaryName": "Pheromosa & Buzzwole-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-192": {
+        "secondaryId": "sm10-192",
+        "secondarySet": "sm10",
+        "secondaryName": "Pheromosa & Buzzwole-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-193": {
+        "secondaryId": "sm10-193",
+        "secondarySet": "sm10",
+        "secondaryName": "Venomoth-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-194": {
+        "secondaryId": "sm10-194",
+        "secondarySet": "sm10",
+        "secondaryName": "Reshiram & Charizard-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-195": {
+        "secondaryId": "sm10-195",
+        "secondarySet": "sm10",
+        "secondaryName": "Dedenne-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-196": {
+        "secondaryId": "sm10-196",
+        "secondarySet": "sm10",
+        "secondaryName": "Muk & Alolan Muk-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-197": {
+        "secondaryId": "sm10-197",
+        "secondarySet": "sm10",
+        "secondaryName": "Muk & Alolan Muk-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-198": {
+        "secondaryId": "sm10-198",
+        "secondarySet": "sm10",
+        "secondaryName": "Marshadow & Machamp-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-199": {
+        "secondaryId": "sm10-199",
+        "secondarySet": "sm10",
+        "secondaryName": "Marshadow & Machamp-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-200": {
+        "secondaryId": "sm10-200",
+        "secondarySet": "sm10",
+        "secondaryName": "Greninja & Zoroark-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-201": {
+        "secondaryId": "sm10-201",
+        "secondarySet": "sm10",
+        "secondaryName": "Greninja & Zoroark-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-202": {
+        "secondaryId": "sm10-202",
+        "secondarySet": "sm10",
+        "secondaryName": "Honchkrow-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-203": {
+        "secondaryId": "sm10-203",
+        "secondarySet": "sm10",
+        "secondaryName": "Lucario & Melmetal-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-204": {
+        "secondaryId": "sm10-204",
+        "secondarySet": "sm10",
+        "secondaryName": "Gardevoir & Sylveon-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-205": {
+        "secondaryId": "sm10-205",
+        "secondarySet": "sm10",
+        "secondaryName": "Gardevoir & Sylveon-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-206": {
+        "secondaryId": "sm10-206",
+        "secondarySet": "sm10",
+        "secondaryName": "Whimsicott-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-207": {
+        "secondaryId": "sm10-207",
+        "secondarySet": "sm10",
+        "secondaryName": "Persian-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-208": {
+        "secondaryId": "sm10-208",
+        "secondarySet": "sm10",
+        "secondaryName": "Celesteela-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-215": {
+        "secondaryId": "sm10-215",
+        "secondarySet": "sm10",
+        "secondaryName": "Pheromosa & Buzzwole-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-216": {
+        "secondaryId": "sm10-216",
+        "secondarySet": "sm10",
+        "secondaryName": "Venomoth-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-217": {
+        "secondaryId": "sm10-217",
+        "secondarySet": "sm10",
+        "secondaryName": "Reshiram & Charizard-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-218": {
+        "secondaryId": "sm10-218",
+        "secondarySet": "sm10",
+        "secondaryName": "Blastoise-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-219": {
+        "secondaryId": "sm10-219",
+        "secondarySet": "sm10",
+        "secondaryName": "Dedenne-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-220": {
+        "secondaryId": "sm10-220",
+        "secondarySet": "sm10",
+        "secondaryName": "Muk & Alolan Muk-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-221": {
+        "secondaryId": "sm10-221",
+        "secondarySet": "sm10",
+        "secondaryName": "Marshadow & Machamp-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-222": {
+        "secondaryId": "sm10-222",
+        "secondarySet": "sm10",
+        "secondaryName": "Greninja & Zoroark-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-223": {
+        "secondaryId": "sm10-223",
+        "secondarySet": "sm10",
+        "secondaryName": "Honchkrow-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-224": {
+        "secondaryId": "sm10-224",
+        "secondarySet": "sm10",
+        "secondaryName": "Lucario & Melmetal-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-225": {
+        "secondaryId": "sm10-225",
+        "secondarySet": "sm10",
+        "secondaryName": "Gardevoir & Sylveon-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-226": {
+        "secondaryId": "sm10-226",
+        "secondarySet": "sm10",
+        "secondaryName": "Whimsicott-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-227": {
+        "secondaryId": "sm10-227",
+        "secondarySet": "sm10",
+        "secondaryName": "Persian-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm10-228": {
+        "secondaryId": "sm10-228",
+        "secondarySet": "sm10",
+        "secondaryName": "Celesteela-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    },
+    "sm115": {
+      "sm115-6": {
+        "secondaryId": "sm115-6",
+        "secondarySet": "sm115",
+        "secondaryName": "Pinsir-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm115-9": {
+        "secondaryId": "sm115-9",
+        "secondarySet": "sm115",
+        "secondaryName": "Charizard-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm115-14": {
+        "secondaryId": "sm115-14",
+        "secondarySet": "sm115",
+        "secondaryName": "Starmie-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm115-16": {
+        "secondaryId": "sm115-16",
+        "secondarySet": "sm115",
+        "secondaryName": "Gyarados-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm115-20": {
+        "secondaryId": "sm115-20",
+        "secondarySet": "sm115",
+        "secondaryName": "Raichu-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm115-31": {
+        "secondaryId": "sm115-31",
+        "secondarySet": "sm115",
+        "secondaryName": "Mewtwo-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm115-36": {
+        "secondaryId": "sm115-36",
+        "secondarySet": "sm115",
+        "secondaryName": "Onix-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm115-42": {
+        "secondaryId": "sm115-42",
+        "secondarySet": "sm115",
+        "secondaryName": "Wigglytuff-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm115-44": {
+        "secondaryId": "sm115-44",
+        "secondarySet": "sm115",
+        "secondaryName": "Moltres & Zapdos & Articuno-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm115-66": {
+        "secondaryId": "sm115-66",
+        "secondarySet": "sm115",
+        "secondaryName": "Moltres & Zapdos & Articuno-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sm115-69": {
+        "secondaryId": "sm115-69",
+        "secondarySet": "sm115",
+        "secondaryName": "Moltres & Zapdos & Articuno-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    },
+    "sv03.5": {
+      "sv03.5-029": {
+        "secondaryId": "sv3pt5-29",
+        "secondarySet": "sv3pt5",
+        "secondaryName": "Nidoran ♀",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      },
+      "sv03.5-032": {
+        "secondaryId": "sv3pt5-32",
+        "secondarySet": "sv3pt5",
+        "secondaryName": "Nidoran ♂",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    },
+    "30th": {
+      "30th-087": {
+        "secondaryId": "me55-87",
+        "secondarySet": "me55",
+        "secondaryName": "Nidoran ♀",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "evidence": "normalized-name-and-collector-number"
+      }
+    }
+  }
+}
