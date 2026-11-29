@@ -1,0 +1,48 @@
+import {chromium} from 'playwright';
+import fs from 'node:fs';
+const start=Number(process.env.START),end=Math.min(start+124,1025);
+const browser=await chromium.launch();
+const page=await browser.newPage({viewport:{width:390,height:844},isMobile:true,hasTouch:true});
+const rows=[];let id=0,form='',checked=0,processed=0;
+const add=(severity,category,detail)=>rows.push({id,form,severity,category,detail:String(detail)});
+page.on('pageerror',e=>add('error','javascript',e.message));
+await page.goto('http://127.0.0.1:8765/');
+await page.waitForSelector('#list .entry');
+async function check(){
+ checked++;
+ await page.evaluate(()=>setSheetTab('info'));
+ try{await page.waitForFunction(()=>!document.querySelector('#generalInfo').textContent.startsWith('Chargement'),null,{timeout:25000})}catch{add('error','information','Délai dépassé')}
+ if(!await page.locator('#generalInfo .generalCard').count())add('error','information',await page.locator('#generalInfo').innerText());
+ await page.evaluate(()=>setSheetTab('obtain'));
+ try{await page.waitForFunction(()=>!document.querySelector('#encResults').textContent.startsWith('Recherche'),null,{timeout:25000})}catch{add('error','obtention','Délai dépassé')}
+ const enc=await page.locator('#encResults').textContent();
+ if(/Impossible de charger/.test(enc))add('error','obtention',enc);
+ else if(/Aucune méthode vérifiée|Aucune rencontre/.test(enc))add('review','obtention',enc.slice(0,400));
+ await page.evaluate(()=>setSheetTab('shiny'));
+ if(!await page.locator('#shinyGuide h3').count())add('error','shiny','Guide absent');
+ const ok=await page.locator('#editArt').evaluate(async img=>{try{await Promise.race([img.decode(),new Promise((_,r)=>setTimeout(()=>r(Error()),8000))]);return img.naturalWidth>0}catch{return false}});
+ if(!ok)add('warning','illustration','Image non chargée');
+}
+function save(){fs.writeFileSync('audit-'+start+'.json',JSON.stringify({start,end,processed,checked,rows},null,2))}
+for(id=start;id<=end;id++){
+ form='principale';
+ try{
+ const s=await page.evaluate(async n=>{try{return await guideFetch('https://pokeapi.co/api/v2/pokemon-species/'+n)}catch{return null}},id);
+ if(!s){add('error','source','Espèce inaccessible');continue}
+ if(!s.names.some(x=>x.language.name==='fr'))add('warning','nom','Nom français absent');
+ const missing=await page.evaluate(s=>versionGroups.flat().filter(v=>versionGroups.findIndex(g=>g.includes(v))+1>=genOf(s.id)&&!s.flavor_text_entries.some(e=>e.language.name==='fr'&&e.version.name===v)),s);
+ for(const v of missing)add('review','description',v+' : texte absent de PokéAPI ; disponibilité et source historique à vérifier');
+ await page.evaluate(async n=>{edit(n);await loadForms(n)},id);
+ await check();
+ const forms=await page.evaluate(()=>formList.map(f=>({id:f.id,label:f.label})));
+ for(const v of s.varieties.filter(v=>!v.is_default)){const fid=Number(v.pokemon.url.split('/').filter(Boolean).pop());if(!forms.some(f=>f.id===fid))add('review','forme','Variante source non exposée : '+v.pokemon.name)}
+ for(const f of forms.filter(f=>f.id!==0)){
+ form=f.label+' ('+f.id+')';
+ try{await page.evaluate(fid=>{activeForm=fid;showFormFields();refreshTransformTabs();loadGeneral(current);loadEncounters(current)},f.id);await check()}catch(e){add('error','forme',e.message)}
+ }
+ }catch(e){add('error','fiche',e.message)}finally{processed++;save()}
+ if(id%10===0)console.log('Progression',id,'/',end,'anomalies',rows.length);
+}
+await browser.close();
+save();
+if(rows.some(r=>r.severity==='error'))process.exitCode=1;
