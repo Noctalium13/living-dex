@@ -592,7 +592,7 @@ function acquisitionEvidence(n,game,rows,form=0){
 function transferGuide(game,now=Date.now()){
  // Official French Pokémon Support announcement, updated 2026-08-18, checked 2026-11-29.
  const bankEnd=Date.parse('2027-02-26T03:00:00Z');
- const home='https://home.pokemon.com/fr-be/move/',bank='https://www.pokemon.com/fr/jeux-video-pokemon/banque-pokemon';
+ const home='https://home.pokemon.com/fr-be/move/',bank='https://support.pokemon.com/hc/fr/articles/52629477077012-Banque-Pok%C3%A9mon-et-Pok%C3%A9mon-HOME';
  const bankStatus=now<bankEnd?'Conditionnel — fermeture le 26 février 2027 à 04 h (France métropolitaine)':'Service fermé';
  const out=[];
  const add=(route,status,detail,url=home)=>out.push({route,status,detail,url});
