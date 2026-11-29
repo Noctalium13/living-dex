@@ -1,10 +1,7 @@
 name: Vérification des jaquettes
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - '.github/workflows/verify-covers.yml'
-      - 'index.html'
+  workflow_call:
 jobs:
   covers:
     runs-on: ubuntu-latest
@@ -36,6 +33,10 @@ jobs:
           fs.writeFileSync('jaquettes.json',JSON.stringify(rows,null,2));
           console.log(JSON.stringify(rows,null,2));
           await browser.close();
+          if(!rows.length) throw Error('Aucune version contrôlée');
+          const issues=rows.filter(r=>!r.url);
+          for(const r of issues) console.log('::warning::'+JSON.stringify(r));
+
           JS
       - uses: actions/upload-artifact@v4
         if: always()
