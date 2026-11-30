@@ -29,12 +29,13 @@
       "name": "Bulbizarre",
       "source": "https://www.pokecardex.com/carte/19621",
       "level": "localized-catalog-listing",
-      "status": "localized-listing-found",
+      "status": "french-print-not-established",
       "image": null,
       "additionalSources": [
         "https://kotapo.fr/search?setName=Promo+SWSH"
       ],
-      "note": "French-labelled catalog listing; printed language still requires independent confirmation."
+      "note": "Contest promotion English and Japanese prints; translated listings do not establish French printing.",
+      "releaseSource": "https://bulbapedia.bulbagarden.net/wiki/Bulbasaur_(SWSH_Promo_303)"
     },
     {
       "set": "swshp",
@@ -43,12 +44,13 @@
       "name": "Arcanin",
       "source": "https://www.pokecardex.com/forums/viewtopic.php?p=523902",
       "level": "community-checklist",
-      "status": "localized-listing-found",
+      "status": "french-print-not-established",
       "image": null,
       "additionalSources": [
         "https://kotapo.fr/search?setName=Promo+SWSH"
       ],
-      "note": "French-labelled catalog listing; printed language still requires independent confirmation."
+      "note": "Contest promotion English and Japanese prints; translated listings do not establish French printing.",
+      "releaseSource": "https://bulbapedia.bulbagarden.net/wiki/Arcanine_(SWSH_Promo_304)"
     },
     {
       "set": "swshp",
@@ -57,12 +59,13 @@
       "name": "Amphinobi",
       "source": "https://www.pokecardex.com/forums/viewtopic.php?p=523902",
       "level": "community-checklist",
-      "status": "localized-listing-found",
+      "status": "french-print-not-established",
       "image": null,
       "additionalSources": [
         "https://kotapo.fr/search?setName=Promo+SWSH"
       ],
-      "note": "French-labelled catalog listing; printed language still requires independent confirmation."
+      "note": "Contest promotion English and Japanese prints; translated listings do not establish French printing.",
+      "releaseSource": "https://bulbapedia.bulbagarden.net/wiki/Greninja_(SWSH_Promo_305)"
     },
     {
       "set": "swshp",
@@ -73,6 +76,26 @@
       "status": "regional-distribution-evidence",
       "note": "Canadian Pokémon Center launch; no French printing established.",
       "image": null
+    },
+    {
+      "set": "swshp",
+      "id": "swshp-SWSH075",
+      "number": "SWSH075",
+      "name": "Special Delivery Charizard",
+      "image": null,
+      "status": "french-print-not-established",
+      "releaseSource": "https://bulbapedia.bulbagarden.net/wiki/Special_Delivery_Charizard_(SWSH_Promo_75)",
+      "note": "US Canada excluding Quebec and UK promotion; translated listings do not establish French printing."
+    },
+    {
+      "set": "swshp",
+      "id": "swshp-SWSH177",
+      "number": "SWSH177",
+      "name": "Special Delivery Bidoof",
+      "image": null,
+      "status": "french-print-not-established",
+      "releaseSource": "https://bulbapedia.bulbagarden.net/wiki/Special_Delivery_Bidoof_(SWSH_Promo_177)",
+      "note": "US and Canada promotion; translated listings do not establish French printing."
     }
   ]
 }
