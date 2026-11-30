@@ -19,6 +19,31 @@ function validCollection(value){return !!value&&typeof value==='object'&&!Array.
 const backupBar=make('div'),exportBtn=make('button','Exporter la collection'),importBtn=make('button','Importer une sauvegarde'),file=make('input'),backupNotice=make('p');file.type='file';file.accept='.json,application/json';file.hidden=true;backupBar.append(exportBtn,importBtn,file,backupNotice);dialog.insertBefore(backupBar,status);
 exportBtn.onclick=()=>{if(storageError||!validCollection(owned)){backupNotice.textContent='Sauvegarde invalide : export bloqué.';return;}const url=URL.createObjectURL(new Blob([JSON.stringify({version:1,module:moduleName,collection:owned,exportedAt:new Date().toISOString()},null,2)],{type:'application/json'}));const a=make('a');a.href=url;a.download='livingdex-'+moduleName+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
 importBtn.onclick=()=>file.click();
+const cloudSave=make('button','Sauvegarder en ligne'),cloudLoad=make('button','Restaurer depuis le cloud');
+backupBar.append(cloudSave,cloudLoad);
+let cloudBusy=false;
+async function cloudAction(restore){
+if(cloudBusy)return;cloudBusy=true;cloudSave.disabled=cloudLoad.disabled=true;
+try{
+const client=globalThis.LivingDexCloudClient;if(!client||!globalThis.LivingDexTCGSync)throw Error('Service en ligne indisponible');
+const {data,error}=await client.auth.getUser();if(error||!data?.user)throw Error('Connexion au compte requise');
+const uid=data.user.id,revisionKey=storageKey+'.cloudRevision.'+uid,remote=await LivingDexTCGSync.pull(client,uid,collection);
+if(remote&&!validCollection(remote.collection))throw Error('Sauvegarde distante invalide');
+if(restore){
+if(!remote)throw Error('Aucune sauvegarde distante');
+if(!confirm('Remplacer la collection locale '+label+' par la sauvegarde distante ?'))return;
+localStorage.setItem(storageKey,JSON.stringify(remote.collection));owned=remote.collection;localStorage.setItem(revisionKey,remote.revision);storageError=false;detail.hidden=true;render();refreshGlobal();backupNotice.textContent='Collection restaurée.';
+}else{
+if(storageError||!validCollection(owned))throw Error('Sauvegarde locale invalide');
+if(remote&&localStorage.getItem(revisionKey)!==remote.revision&&JSON.stringify(remote.collection)!==JSON.stringify(owned))throw Error('Collections différentes : exportez les deux sauvegardes avant résolution. Aucun écrasement effectué.');
+const result=await LivingDexTCGSync.push(client,uid,collection,owned,remote?.revision??null);
+if(result.conflict)throw Error('Conflit détecté : aucune donnée écrasée');
+localStorage.setItem(revisionKey,result.revision);backupNotice.textContent='Sauvegarde en ligne réussie.';
+}
+}catch(e){backupNotice.textContent=e.message;}finally{cloudBusy=false;cloudSave.disabled=cloudLoad.disabled=false;}
+}
+cloudSave.onclick=()=>cloudAction(false);cloudLoad.onclick=()=>cloudAction(true);
+
 file.onchange=async()=>{try{const f=file.files[0];if(!f)return;if(f.size>20*1024*1024)throw Error('Fichier trop volumineux');const data=JSON.parse(await f.text());if(data.version!==1||data.module!==moduleName||!validCollection(data.collection))throw Error('Sauvegarde incompatible');if(!confirm('Remplacer uniquement la collection '+label+' par cette sauvegarde ?'))return;localStorage.setItem(storageKey,JSON.stringify(data.collection));owned=data.collection;storageError=false;detail.hidden=true;render();refreshGlobal();backupNotice.textContent='Collection importée.';}catch(e){backupNotice.textContent='Import refusé : '+e.message;}finally{file.value='';}};
 const key=c=>JSON.stringify([lang.value,set.value,c.id]);
 const quantity=c=>owned[key(c)]||0;
