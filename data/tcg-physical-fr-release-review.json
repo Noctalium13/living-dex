@@ -1,0 +1,342 @@
+{
+  "version": 2,
+  "summary": {
+    "resolvedSets": 2,
+    "resolvedGap": 41,
+    "sets": 7,
+    "expectedGap": 85,
+    "candidateNumbers": 42,
+    "recoveredPartial": 160
+  },
+  "resolved": [
+    {
+      "id": "basep",
+      "sourceExpected": 53,
+      "expected": 26,
+      "actual": 26,
+      "removedGap": 27
+    },
+    {
+      "id": "dpp",
+      "sourceExpected": 56,
+      "expected": 42,
+      "actual": 42,
+      "removedGap": 14
+    }
+  ],
+  "entries": [
+    {
+      "id": "np",
+      "expected": 40,
+      "actual": 21,
+      "missing": 19,
+      "candidates": [
+        {
+          "id": "np-1",
+          "number": "1",
+          "englishName": "Kyogre ex",
+          "status": "requires-french-release-evidence"
+        },
+        {
+          "id": "np-2",
+          "number": "2",
+          "englishName": "Groudon ex",
+          "status": "requires-french-release-evidence"
+        },
+        {
+          "id": "np-12",
+          "number": "12",
+          "englishName": "Pikachu",
+          "status": "requires-french-release-evidence"
+        },
+        {
+          "id": "np-13",
+          "number": "13",
+          "englishName": "Meowth",
+          "status": "requires-french-release-evidence"
+        },
+        {
+          "id": "np-14",
+          "number": "14",
+          "englishName": "Latias",
+          "status": "requires-french-release-evidence"
+        },
+        {
+          "id": "np-15",
+          "number": "15",
+          "englishName": "Latios",
+          "status": "requires-french-release-evidence"
+        },
+        {
+          "id": "np-16",
+          "number": "16",
+          "englishName": "Treecko",
+          "status": "requires-french-release-evidence"
+        },
+        {
+          "id": "np-17",
+          "number": "17",
+          "englishName": "Torchic",
+          "status": "requires-french-release-evidence"
+        },
+        {
+          "id": "np-18",
+          "number": "18",
+          "englishName": "Mudkip",
+          "status": "requires-french-release-evidence"
+        },
+        {
+          "id": "np-19",
+          "number": "19",
+          "englishName": "Whismur",
+          "status": "requires-french-release-evidence"
+        },
+        {
+          "id": "np-20",
+          "number": "20",
+          "englishName": "Ludicolo",
+          "status": "requires-french-release-evidence"
+        },
+        {
+          "id": "np-21",
+          "number": "21",
+          "englishName": "Jirachi",
+          "status": "requires-french-release-evidence"
+        },
+        {
+          "id": "np-22",
+          "number": "22",
+          "englishName": "Beldum",
+          "status": "requires-french-release-evidence"
+        },
+        {
+          "id": "np-23",
+          "number": "23",
+          "englishName": "Metang",
+          "status": "requires-french-release-evidence"
+        },
+        {
+          "id": "np-24",
+          "number": "24",
+          "englishName": "Chimecho",
+          "status": "requires-french-release-evidence"
+        },
+        {
+          "id": "np-28",
+          "number": "28",
+          "englishName": "Championship Arena",
+          "status": "requires-french-release-evidence"
+        },
+        {
+          "id": "np-34",
+          "number": "34",
+          "englishName": "Typhlosion",
+          "status": "requires-french-release-evidence"
+        },
+        {
+          "id": "np-35",
+          "number": "35",
+          "englishName": "Pikachu δ",
+          "status": "requires-french-release-evidence"
+        },
+        {
+          "id": "np-40",
+          "number": "40",
+          "englishName": "Mew",
+          "status": "requires-french-release-evidence"
+        }
+      ]
+    },
+    {
+      "id": "rc",
+      "expected": 25,
+      "actual": 0,
+      "missing": 25,
+      "candidates": []
+    },
+    {
+      "id": "svp",
+      "expected": 225,
+      "actual": 220,
+      "missing": 5,
+      "candidates": [
+        {
+          "id": "svp-085",
+          "number": "085",
+          "englishName": "Pikachu with Grey Felt Hat",
+          "status": "requires-french-release-evidence"
+        },
+        {
+          "id": "svp-102",
+          "number": "102",
+          "englishName": "Oddish",
+          "status": "requires-french-release-evidence"
+        },
+        {
+          "id": "svp-213",
+          "number": "213",
+          "englishName": "Feraligatr",
+          "status": "requires-french-release-evidence"
+        },
+        {
+          "id": "svp-214",
+          "number": "214",
+          "englishName": "Pikachu",
+          "status": "requires-french-release-evidence"
+        },
+        {
+          "id": "svp-215",
+          "number": "215",
+          "englishName": "Toxtricity ex",
+          "status": "requires-french-release-evidence"
+        },
+        {
+          "id": "svp-500",
+          "number": "500",
+          "englishName": "Terapagos & Friends",
+          "status": "requires-french-release-evidence"
+        }
+      ]
+    },
+    {
+      "id": "swshp",
+      "expected": 307,
+      "actual": 301,
+      "missing": 6,
+      "candidates": [
+        {
+          "id": "swshp-SWSH074",
+          "number": "SWSH074",
+          "englishName": "Special Delivery Pikachu",
+          "status": "regional-distribution-evidence"
+        },
+        {
+          "id": "swshp-SWSH075",
+          "number": "SWSH075",
+          "englishName": "Special Delivery Charizard",
+          "status": "french-print-not-established"
+        },
+        {
+          "id": "swshp-SWSH177",
+          "number": "SWSH177",
+          "englishName": "Special Delivery Bidoof",
+          "status": "french-print-not-established"
+        },
+        {
+          "id": "swshp-SWSH303",
+          "number": "SWSH303",
+          "englishName": "Bulbasaur",
+          "status": "french-print-not-established"
+        },
+        {
+          "id": "swshp-SWSH304",
+          "number": "SWSH304",
+          "englishName": "Arcanine",
+          "status": "french-print-not-established"
+        },
+        {
+          "id": "swshp-SWSH305",
+          "number": "SWSH305",
+          "englishName": "Greninja",
+          "status": "french-print-not-established"
+        }
+      ]
+    },
+    {
+      "id": "tk-sm-l",
+      "expected": 30,
+      "actual": 18,
+      "missing": 12,
+      "candidates": []
+    },
+    {
+      "id": "tk-sm-r",
+      "expected": 30,
+      "actual": 19,
+      "missing": 11,
+      "candidates": [
+        {
+          "id": "tk-sm-r-1",
+          "number": "1",
+          "englishName": "Lightning Energy",
+          "status": "requires-french-release-evidence"
+        },
+        {
+          "id": "tk-sm-r-3",
+          "number": "3",
+          "englishName": "Lightning Energy",
+          "status": "requires-french-release-evidence"
+        },
+        {
+          "id": "tk-sm-r-5",
+          "number": "5",
+          "englishName": "Lightning Energy",
+          "status": "requires-french-release-evidence"
+        },
+        {
+          "id": "tk-sm-r-7",
+          "number": "7",
+          "englishName": "Lightning Energy",
+          "status": "requires-french-release-evidence"
+        },
+        {
+          "id": "tk-sm-r-8",
+          "number": "8",
+          "englishName": "Lightning Energy",
+          "status": "requires-french-release-evidence"
+        },
+        {
+          "id": "tk-sm-r-9",
+          "number": "9",
+          "englishName": "Lightning Energy",
+          "status": "requires-french-release-evidence"
+        },
+        {
+          "id": "tk-sm-r-10",
+          "number": "10",
+          "englishName": "Lightning Energy",
+          "status": "requires-french-release-evidence"
+        },
+        {
+          "id": "tk-sm-r-12",
+          "number": "12",
+          "englishName": "Lightning Energy",
+          "status": "requires-french-release-evidence"
+        },
+        {
+          "id": "tk-sm-r-24",
+          "number": "24",
+          "englishName": "Psychic Energy",
+          "status": "requires-french-release-evidence"
+        },
+        {
+          "id": "tk-sm-r-27",
+          "number": "27",
+          "englishName": "Psychic Energy",
+          "status": "requires-french-release-evidence"
+        },
+        {
+          "id": "tk-sm-r-28",
+          "number": "28",
+          "englishName": "Psychic Energy",
+          "status": "requires-french-release-evidence"
+        }
+      ]
+    },
+    {
+      "id": "wp",
+      "expected": 7,
+      "actual": 0,
+      "missing": 7,
+      "candidates": []
+    }
+  ],
+  "partial": [
+    {
+      "id": "jumbo",
+      "actual": 160,
+      "sourceExpected": 160,
+      "exhaustive": false
+    }
+  ]
+}

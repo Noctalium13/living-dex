@@ -1,0 +1,319 @@
+{
+  "version": 1,
+  "language": "en",
+  "entries": [
+    {
+      "secondarySet": "base1",
+      "primarySet": "base1",
+      "secondaryName": "Base",
+      "primaryName": "Base Set",
+      "score": 1,
+      "secondaryCount": 102,
+      "primaryCount": 102
+    },
+    {
+      "secondarySet": "ecard2",
+      "primarySet": "ecard2",
+      "secondaryName": "Aquapolis",
+      "primaryName": "Aquapolis",
+      "score": 1,
+      "secondaryCount": 182,
+      "primaryCount": 186
+    },
+    {
+      "secondarySet": "ex10",
+      "primarySet": "ex10",
+      "secondaryName": "Unseen Forces",
+      "primaryName": "Unseen Forces",
+      "score": 0.9915254237288136,
+      "secondaryCount": 145,
+      "primaryCount": 117
+    },
+    {
+      "secondarySet": "hgss2",
+      "primarySet": "hgss2",
+      "secondaryName": "HS—Unleashed",
+      "primaryName": "Unleashed",
+      "score": 1,
+      "secondaryCount": 96,
+      "primaryCount": 96
+    },
+    {
+      "secondarySet": "hgss3",
+      "primarySet": "hgss3",
+      "secondaryName": "HS—Undaunted",
+      "primaryName": "Undaunted",
+      "score": 1,
+      "secondaryCount": 91,
+      "primaryCount": 91
+    },
+    {
+      "secondarySet": "hgss4",
+      "primarySet": "hgss4",
+      "secondaryName": "HS—Triumphant",
+      "primaryName": "Triumphant",
+      "score": 1,
+      "secondaryCount": 103,
+      "primaryCount": 103
+    },
+    {
+      "secondarySet": "xy7",
+      "primarySet": "xy7",
+      "secondaryName": "Ancient Origins",
+      "primaryName": "Ancient Origins",
+      "score": 1,
+      "secondaryCount": 101,
+      "primaryCount": 101
+    },
+    {
+      "secondarySet": "sm1",
+      "primarySet": "sm1",
+      "secondaryName": "Sun & Moon",
+      "primaryName": "Sun & Moon",
+      "score": 1,
+      "secondaryCount": 173,
+      "primaryCount": 172
+    },
+    {
+      "secondarySet": "smp",
+      "primarySet": "smp",
+      "secondaryName": "SM Black Star Promos",
+      "primaryName": "SM Black Star Promos",
+      "score": 1,
+      "secondaryCount": 251,
+      "primaryCount": 248
+    },
+    {
+      "secondarySet": "sm2",
+      "primarySet": "sm2",
+      "secondaryName": "Guardians Rising",
+      "primaryName": "Guardians Rising",
+      "score": 1,
+      "secondaryCount": 180,
+      "primaryCount": 169
+    },
+    {
+      "secondarySet": "sm3",
+      "primarySet": "sm3",
+      "secondaryName": "Burning Shadows",
+      "primaryName": "Burning Shadows",
+      "score": 1,
+      "secondaryCount": 177,
+      "primaryCount": 169
+    },
+    {
+      "secondarySet": "sm35",
+      "primarySet": "sm3.5",
+      "secondaryName": "Shining Legends",
+      "primaryName": "Shining Legends",
+      "score": 1,
+      "secondaryCount": 81,
+      "primaryCount": 78
+    },
+    {
+      "secondarySet": "sm4",
+      "primarySet": "sm4",
+      "secondaryName": "Crimson Invasion",
+      "primaryName": "Crimson Invasion",
+      "score": 1,
+      "secondaryCount": 126,
+      "primaryCount": 125
+    },
+    {
+      "secondarySet": "sm5",
+      "primarySet": "sm5",
+      "secondaryName": "Ultra Prism",
+      "primaryName": "Ultra Prism",
+      "score": 1,
+      "secondaryCount": 178,
+      "primaryCount": 173
+    },
+    {
+      "secondarySet": "sm6",
+      "primarySet": "sm6",
+      "secondaryName": "Forbidden Light",
+      "primaryName": "Forbidden Light",
+      "score": 1,
+      "secondaryCount": 150,
+      "primaryCount": 146
+    },
+    {
+      "secondarySet": "sm7",
+      "primarySet": "sm7",
+      "secondaryName": "Celestial Storm",
+      "primaryName": "Celestial Storm",
+      "score": 1,
+      "secondaryCount": 187,
+      "primaryCount": 183
+    },
+    {
+      "secondarySet": "sm75",
+      "primarySet": "sm7.5",
+      "secondaryName": "Dragon Majesty",
+      "primaryName": "Dragon Majesty",
+      "score": 1,
+      "secondaryCount": 80,
+      "primaryCount": 78
+    },
+    {
+      "secondarySet": "sm8",
+      "primarySet": "sm8",
+      "secondaryName": "Lost Thunder",
+      "primaryName": "Lost Thunder",
+      "score": 1,
+      "secondaryCount": 240,
+      "primaryCount": 236
+    },
+    {
+      "secondarySet": "sm9",
+      "primarySet": "sm9",
+      "secondaryName": "Team Up",
+      "primaryName": "Team Up",
+      "score": 1,
+      "secondaryCount": 198,
+      "primaryCount": 196
+    },
+    {
+      "secondarySet": "det1",
+      "primarySet": "det1",
+      "secondaryName": "Detective Pikachu",
+      "primaryName": "Detective Pikachu",
+      "score": 0.9473684210526315,
+      "secondaryCount": 18,
+      "primaryCount": 19
+    },
+    {
+      "secondarySet": "sm11",
+      "primarySet": "sm11",
+      "secondaryName": "Unified Minds",
+      "primaryName": "Unified Minds",
+      "score": 1,
+      "secondaryCount": 261,
+      "primaryCount": 258
+    },
+    {
+      "secondarySet": "sm12",
+      "primarySet": "sm12",
+      "secondaryName": "Cosmic Eclipse",
+      "primaryName": "Cosmic Eclipse",
+      "score": 1,
+      "secondaryCount": 272,
+      "primaryCount": 271
+    },
+    {
+      "secondarySet": "swshp",
+      "primarySet": "swshp",
+      "secondaryName": "SWSH Black Star Promos",
+      "primaryName": "SWSH Black Star Promos",
+      "score": 0.9742489270386266,
+      "secondaryCount": 304,
+      "primaryCount": 307
+    },
+    {
+      "secondarySet": "fut20",
+      "primarySet": "fut2020",
+      "secondaryName": "Pokémon Futsal Collection",
+      "primaryName": "Pokémon Futsal 2020",
+      "score": 1,
+      "secondaryCount": 5,
+      "primaryCount": 5
+    },
+    {
+      "secondarySet": "me55c",
+      "primarySet": "30th-c",
+      "secondaryName": "30th Celebration: Classic Collection",
+      "primaryName": "30th Classic Collection",
+      "score": 0.9333333333333333,
+      "secondaryCount": 30,
+      "primaryCount": 30
+    }
+  ],
+  "pending": [
+    {
+      "id": "svp",
+      "name": "Scarlet & Violet Black Star Promos",
+      "count": 165,
+      "previousStatus": "review",
+      "ranked": [
+        {
+          "id": "svp",
+          "name": "SVP Black Star Promos",
+          "count": 226,
+          "overlap": 138,
+          "score": 0.75
+        },
+        {
+          "id": "B2a",
+          "name": "Paldean Wonders",
+          "count": 131,
+          "overlap": 35,
+          "score": 0.17587939698492464
+        },
+        {
+          "id": "A2b",
+          "name": "Shining Revelry",
+          "count": 111,
+          "overlap": 20,
+          "score": 0.10471204188481675
+        },
+        {
+          "id": "A4",
+          "name": "Wisdom of Sea and Sky",
+          "count": 241,
+          "overlap": 22,
+          "score": 0.0738255033557047
+        },
+        {
+          "id": "P-A",
+          "name": "Promos-A",
+          "count": 100,
+          "overlap": 16,
+          "score": 0.07373271889400922
+        }
+      ]
+    },
+    {
+      "id": "sve",
+      "name": "Scarlet & Violet Energies",
+      "count": 16,
+      "previousStatus": "review",
+      "ranked": [
+        {
+          "id": "mee",
+          "name": "Mega Evolution Energy",
+          "count": 16,
+          "overlap": 8,
+          "score": 0.5
+        },
+        {
+          "id": "2023sv",
+          "name": "McDonald's Collection 2023",
+          "count": 15,
+          "overlap": 0,
+          "score": 0
+        },
+        {
+          "id": "2024sv",
+          "name": "McDonald's Collection 2024",
+          "count": 15,
+          "overlap": 0,
+          "score": 0
+        },
+        {
+          "id": "30th-c",
+          "name": "30th Classic Collection",
+          "count": 30,
+          "overlap": 0,
+          "score": 0
+        },
+        {
+          "id": "A1",
+          "name": "Genetic Apex",
+          "count": 286,
+          "overlap": 0,
+          "score": 0
+        }
+      ]
+    }
+  ]
+}

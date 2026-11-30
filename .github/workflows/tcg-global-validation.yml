@@ -17,6 +17,8 @@ jobs:
       - run: node scripts/test-tcg-sync.cjs
       - run: node scripts/build-tcg-collection-classification.cjs
       - run: git diff --exit-code -- data/tcg-collection-classification.json
+      - run: node scripts/test-pocket-artwork.cjs
+      - run: node scripts/test-pocket-french-recovery.cjs
       - run: node scripts/test-tcg-catalog.cjs
       - run: node scripts/reconcile-tcg-sets.cjs
       - run: node scripts/reconcile-tcg-cards.cjs
@@ -101,11 +103,23 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - run: node scripts/audit-tcg-pocket-french-alternative.cjs
+      - run: node scripts/audit-tcg-pocket-fr-images.cjs
+      - run: node scripts/audit-tcg-physical-fr-release.cjs
+      - run: node scripts/audit-tcg-french-card-recovery.cjs
       - run: node scripts/audit-tcg-french-assets.cjs
+      - run: node scripts/build-tcg-french-image-candidates.cjs
+      - run: node scripts/test-tcg-catalog.cjs
       - uses: actions/upload-artifact@v4
         with:
           name: tcg-french-asset-evidence
-          path: data/tcg-french-asset-evidence.json
+          path: |
+            data/tcg-pocket-fr-image-evidence.json
+            data/tcg-pocket-french-alternative.json
+            data/tcg-physical-fr-release-review.json
+            data/tcg-french-card-recovery.json
+            data/tcg-french-asset-evidence.json
+            data/tcg-french-image-candidates.json
   tcg-unmapped-sets:
     runs-on: ubuntu-latest
     steps:

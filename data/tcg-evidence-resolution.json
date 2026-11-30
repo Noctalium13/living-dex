@@ -1,0 +1,2935 @@
+{
+  "version": 1,
+  "language": "en",
+  "summary": {
+    "total": 98,
+    "accepted": 1,
+    "pending": 97
+  },
+  "accepted": [
+    {
+      "primarySet": "sv10.5b",
+      "primaryId": "sv10.5b-060",
+      "secondarySet": "zsv10pt5",
+      "secondaryId": "zsv10pt5-60",
+      "language": "en",
+      "evidence": "normalized-name-and-number"
+    }
+  ],
+  "pending": [
+    {
+      "category": "different-name",
+      "primarySet": "base4",
+      "secondarySet": "base4",
+      "secondary": {
+        "id": "base4-102",
+        "name": "Imposter Professor Oak",
+        "number": "102",
+        "rarity": "Rare",
+        "supertype": "Trainer",
+        "images": {
+          "small": "https://images.pokemontcg.io/base4/102.png",
+          "large": "https://images.pokemontcg.io/base4/102_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "base4-102",
+          "localId": "102",
+          "name": "Impostor Professor Oak",
+          "image": "https://assets.tcgdex.net/en/base/base4/102",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "neo4",
+      "secondarySet": "neo4",
+      "secondary": {
+        "id": "neo4-96",
+        "name": "Thought Wave Machine",
+        "number": "96",
+        "rarity": "Rare",
+        "supertype": "Trainer",
+        "subtypes": [
+          "Rocket's Secret Machine"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/neo4/96.png",
+          "large": "https://images.pokemontcg.io/neo4/96_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "neo4-96",
+          "localId": "96",
+          "name": "Thought Wave Machine (Rocket's Secret Machine)",
+          "image": "https://assets.tcgdex.net/en/neo/neo4/96",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "ex11",
+      "secondarySet": "ex11",
+      "secondary": {
+        "id": "ex11-111",
+        "name": "Groudon ★",
+        "number": "111",
+        "rarity": "Rare Holo Star",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Basic",
+          "Star"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/ex11/111.png",
+          "large": "https://images.pokemontcg.io/ex11/111_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "ex11-111",
+          "localId": "111",
+          "name": "Groudon Star",
+          "image": "https://assets.tcgdex.net/en/ex/ex11/111",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "ex11",
+      "secondarySet": "ex11",
+      "secondary": {
+        "id": "ex11-112",
+        "name": "Kyogre ★",
+        "number": "112",
+        "rarity": "Rare Holo Star",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Basic",
+          "Star"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/ex11/112.png",
+          "large": "https://images.pokemontcg.io/ex11/112_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "ex11-112",
+          "localId": "112",
+          "name": "Kyogre Star",
+          "image": "https://assets.tcgdex.net/en/ex/ex11/112",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "ex11",
+      "secondarySet": "ex11",
+      "secondary": {
+        "id": "ex11-113",
+        "name": "Metagross ★",
+        "number": "113",
+        "rarity": "Rare Holo Star",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Basic",
+          "Star"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/ex11/113.png",
+          "large": "https://images.pokemontcg.io/ex11/113_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "ex11-113",
+          "localId": "113",
+          "name": "Metagross Star",
+          "image": "https://assets.tcgdex.net/en/ex/ex11/113",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "ex13",
+      "secondarySet": "ex13",
+      "secondary": {
+        "id": "ex13-103",
+        "name": "Mewtwo ★",
+        "number": "103",
+        "rarity": "Rare Holo Star",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Basic",
+          "Star"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/ex13/103.png",
+          "large": "https://images.pokemontcg.io/ex13/103_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "ex13-103",
+          "localId": "103",
+          "name": "Mewtwo Star",
+          "image": "https://assets.tcgdex.net/en/ex/ex13/103",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "ex13",
+      "secondarySet": "ex13",
+      "secondary": {
+        "id": "ex13-104",
+        "name": "Pikachu ★",
+        "number": "104",
+        "rarity": "Rare Holo Star",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Basic",
+          "Star"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/ex13/104.png",
+          "large": "https://images.pokemontcg.io/ex13/104_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "ex13-78",
+          "localId": "78",
+          "name": "Pikachu",
+          "image": "https://assets.tcgdex.net/en/ex/ex13/78",
+          "imageLanguage": "en"
+        },
+        {
+          "id": "ex13-104",
+          "localId": "104",
+          "name": "Pikachu Star",
+          "image": "https://assets.tcgdex.net/en/ex/ex13/104",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dp1",
+      "secondarySet": "dp1",
+      "secondary": {
+        "id": "dp1-120",
+        "name": "Empoleon LV.X",
+        "number": "120",
+        "rarity": "Rare Holo LV.X",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dp1/120.png",
+          "large": "https://images.pokemontcg.io/dp1/120_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dp1-120",
+          "localId": "120",
+          "name": "Empoleon",
+          "image": "https://assets.tcgdex.net/en/dp/dp1/120",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dp1",
+      "secondarySet": "dp1",
+      "secondary": {
+        "id": "dp1-121",
+        "name": "Infernape LV.X",
+        "number": "121",
+        "rarity": "Rare Holo LV.X",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dp1/121.png",
+          "large": "https://images.pokemontcg.io/dp1/121_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dp1-121",
+          "localId": "121",
+          "name": "Infernape",
+          "image": "https://assets.tcgdex.net/en/dp/dp1/121",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dp1",
+      "secondarySet": "dp1",
+      "secondary": {
+        "id": "dp1-122",
+        "name": "Torterra LV.X",
+        "number": "122",
+        "rarity": "Rare Holo LV.X",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dp1/122.png",
+          "large": "https://images.pokemontcg.io/dp1/122_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dp1-122",
+          "localId": "122",
+          "name": "Torterra",
+          "image": "https://assets.tcgdex.net/en/dp/dp1/122",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dpp",
+      "secondarySet": "dpp",
+      "secondary": {
+        "id": "dpp-DP09",
+        "name": "Torterra LV.X",
+        "number": "DP09",
+        "rarity": "Promo",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dpp/DP09.png",
+          "large": "https://images.pokemontcg.io/dpp/DP09_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dpp-DP09",
+          "localId": "DP09",
+          "name": "Torterra",
+          "image": "https://assets.tcgdex.net/en/dp/dpp/DP09",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dpp",
+      "secondarySet": "dpp",
+      "secondary": {
+        "id": "dpp-DP10",
+        "name": "Infernape LV.X",
+        "number": "DP10",
+        "rarity": "Promo",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dpp/DP10.png",
+          "large": "https://images.pokemontcg.io/dpp/DP10_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dpp-DP10",
+          "localId": "DP10",
+          "name": "Infernape",
+          "image": "https://assets.tcgdex.net/en/dp/dpp/DP10",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dpp",
+      "secondarySet": "dpp",
+      "secondary": {
+        "id": "dpp-DP11",
+        "name": "Empoleon LV.X",
+        "number": "DP11",
+        "rarity": "Promo",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dpp/DP11.png",
+          "large": "https://images.pokemontcg.io/dpp/DP11_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dpp-DP11",
+          "localId": "DP11",
+          "name": "Empoleon",
+          "image": "https://assets.tcgdex.net/en/dp/dpp/DP11",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dpp",
+      "secondarySet": "dpp",
+      "secondary": {
+        "id": "dpp-DP12",
+        "name": "Lucario LV.X",
+        "number": "DP12",
+        "rarity": "Promo",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dpp/DP12.png",
+          "large": "https://images.pokemontcg.io/dpp/DP12_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dpp-DP12",
+          "localId": "DP12",
+          "name": "Lucario",
+          "image": "https://assets.tcgdex.net/en/dp/dpp/DP12",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dpp",
+      "secondarySet": "dpp",
+      "secondary": {
+        "id": "dpp-DP17",
+        "name": "Dialga LV.X",
+        "number": "DP17",
+        "rarity": "Promo",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dpp/DP17.png",
+          "large": "https://images.pokemontcg.io/dpp/DP17_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dpp-DP17",
+          "localId": "DP17",
+          "name": "Dialga",
+          "image": "https://assets.tcgdex.net/en/dp/dpp/DP17",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dpp",
+      "secondarySet": "dpp",
+      "secondary": {
+        "id": "dpp-DP18",
+        "name": "Palkia LV.X",
+        "number": "DP18",
+        "rarity": "Promo",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dpp/DP18.png",
+          "large": "https://images.pokemontcg.io/dpp/DP18_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dpp-DP18",
+          "localId": "DP18",
+          "name": "Palkia",
+          "image": "https://assets.tcgdex.net/en/dp/dpp/DP18",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dpp",
+      "secondarySet": "dpp",
+      "secondary": {
+        "id": "dpp-DP19",
+        "name": "Darkrai LV.X",
+        "number": "DP19",
+        "rarity": "Promo",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dpp/DP19.png",
+          "large": "https://images.pokemontcg.io/dpp/DP19_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dpp-DP19",
+          "localId": "DP19",
+          "name": "Darkrai",
+          "image": "https://assets.tcgdex.net/en/dp/dpp/DP19",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dpp",
+      "secondarySet": "dpp",
+      "secondary": {
+        "id": "dpp-DP28",
+        "name": "Mewtwo LV.X",
+        "number": "DP28",
+        "rarity": "Promo",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dpp/DP28.png",
+          "large": "https://images.pokemontcg.io/dpp/DP28_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dpp-DP28",
+          "localId": "DP28",
+          "name": "Mewtwo",
+          "image": "https://assets.tcgdex.net/en/dp/dpp/DP28",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dpp",
+      "secondarySet": "dpp",
+      "secondary": {
+        "id": "dpp-DP29",
+        "name": "Rhyperior LV.X",
+        "number": "DP29",
+        "rarity": "Promo",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dpp/DP29.png",
+          "large": "https://images.pokemontcg.io/dpp/DP29_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dpp-DP29",
+          "localId": "DP29",
+          "name": "Rhyperior",
+          "image": "https://assets.tcgdex.net/en/dp/dpp/DP29",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dpp",
+      "secondarySet": "dpp",
+      "secondary": {
+        "id": "dpp-DP30",
+        "name": "Regigigas LV.X",
+        "number": "DP30",
+        "rarity": "Promo",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dpp/DP30.png",
+          "large": "https://images.pokemontcg.io/dpp/DP30_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dpp-DP30",
+          "localId": "DP30",
+          "name": "Regigigas",
+          "image": "https://assets.tcgdex.net/en/dp/dpp/DP30",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dpp",
+      "secondarySet": "dpp",
+      "secondary": {
+        "id": "dpp-DP31",
+        "name": "Heatran LV.X",
+        "number": "DP31",
+        "rarity": "Promo",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dpp/DP31.png",
+          "large": "https://images.pokemontcg.io/dpp/DP31_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dpp-DP31",
+          "localId": "DP31",
+          "name": "Heatran",
+          "image": "https://assets.tcgdex.net/en/dp/dpp/DP31",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dpp",
+      "secondarySet": "dpp",
+      "secondary": {
+        "id": "dpp-DP37",
+        "name": "Dialga LV.X",
+        "number": "DP37",
+        "rarity": "Promo",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dpp/DP37.png",
+          "large": "https://images.pokemontcg.io/dpp/DP37_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dpp-DP37",
+          "localId": "DP37",
+          "name": "Dialga",
+          "image": "https://assets.tcgdex.net/en/dp/dpp/DP37",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dpp",
+      "secondarySet": "dpp",
+      "secondary": {
+        "id": "dpp-DP38",
+        "name": "Giratina LV.X",
+        "number": "DP38",
+        "rarity": "Promo",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dpp/DP38.png",
+          "large": "https://images.pokemontcg.io/dpp/DP38_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dpp-DP38",
+          "localId": "DP38",
+          "name": "Giratina",
+          "image": "https://assets.tcgdex.net/en/dp/dpp/DP38",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dpp",
+      "secondarySet": "dpp",
+      "secondary": {
+        "id": "dpp-DP39",
+        "name": "Shaymin LV.X",
+        "number": "DP39",
+        "rarity": "Promo",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dpp/DP39.png",
+          "large": "https://images.pokemontcg.io/dpp/DP39_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dpp-DP39",
+          "localId": "DP39",
+          "name": "Shaymin",
+          "image": "https://assets.tcgdex.net/en/dp/dpp/DP39",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dpp",
+      "secondarySet": "dpp",
+      "secondary": {
+        "id": "dpp-DP45",
+        "name": "Charizard G LV.X",
+        "number": "DP45",
+        "rarity": "Promo",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up",
+          "SP"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dpp/DP45.png",
+          "large": "https://images.pokemontcg.io/dpp/DP45_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dpp-DP45",
+          "localId": "DP45",
+          "name": "Charizard G",
+          "image": "https://assets.tcgdex.net/en/dp/dpp/DP45",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dpp",
+      "secondarySet": "dpp",
+      "secondary": {
+        "id": "dpp-DP46",
+        "name": "Garchomp C LV.X",
+        "number": "DP46",
+        "rarity": "Promo",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up",
+          "SP"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dpp/DP46.png",
+          "large": "https://images.pokemontcg.io/dpp/DP46_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dpp-DP46",
+          "localId": "DP46",
+          "name": "Garchomp C",
+          "image": "https://assets.tcgdex.net/en/dp/dpp/DP46",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dpp",
+      "secondarySet": "dpp",
+      "secondary": {
+        "id": "dpp-DP47",
+        "name": "Rayquaza C LV.X",
+        "number": "DP47",
+        "rarity": "Promo",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up",
+          "SP"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dpp/DP47.png",
+          "large": "https://images.pokemontcg.io/dpp/DP47_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dpp-DP47",
+          "localId": "DP47",
+          "name": "Rayquaza C",
+          "image": "https://assets.tcgdex.net/en/dp/dpp/DP47",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dpp",
+      "secondarySet": "dpp",
+      "secondary": {
+        "id": "dpp-DP53",
+        "name": "Arceus LV.X",
+        "number": "DP53",
+        "rarity": "Promo",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dpp/DP53.png",
+          "large": "https://images.pokemontcg.io/dpp/DP53_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dpp-DP53",
+          "localId": "DP53",
+          "name": "Arceus",
+          "image": "https://assets.tcgdex.net/en/dp/dpp/DP53",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dpp",
+      "secondarySet": "dpp",
+      "secondary": {
+        "id": "dpp-DP56",
+        "name": "Arceus LV.X",
+        "number": "DP56",
+        "rarity": "Promo",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dpp/DP56.png",
+          "large": "https://images.pokemontcg.io/dpp/DP56_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dpp-DP56",
+          "localId": "DP56",
+          "name": "Arceus",
+          "image": "https://assets.tcgdex.net/en/dp/dpp/DP56",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dp2",
+      "secondarySet": "dp2",
+      "secondary": {
+        "id": "dp2-121",
+        "name": "Electivire LV.X",
+        "number": "121",
+        "rarity": "Rare Holo LV.X",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dp2/121.png",
+          "large": "https://images.pokemontcg.io/dp2/121_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dp2-121",
+          "localId": "121",
+          "name": "Electivire",
+          "image": "https://assets.tcgdex.net/en/dp/dp2/121",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dp2",
+      "secondarySet": "dp2",
+      "secondary": {
+        "id": "dp2-122",
+        "name": "Lucario LV.X",
+        "number": "122",
+        "rarity": "Rare Holo LV.X",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dp2/122.png",
+          "large": "https://images.pokemontcg.io/dp2/122_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dp2-122",
+          "localId": "122",
+          "name": "Lucario",
+          "image": "https://assets.tcgdex.net/en/dp/dp2/122",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dp2",
+      "secondarySet": "dp2",
+      "secondary": {
+        "id": "dp2-123",
+        "name": "Magmortar LV.X",
+        "number": "123",
+        "rarity": "Rare Holo LV.X",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dp2/123.png",
+          "large": "https://images.pokemontcg.io/dp2/123_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dp2-123",
+          "localId": "123",
+          "name": "Magmortar",
+          "image": "https://assets.tcgdex.net/en/dp/dp2/123",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dp3",
+      "secondarySet": "dp3",
+      "secondary": {
+        "id": "dp3-131",
+        "name": "Gardevoir LV.X",
+        "number": "131",
+        "rarity": "Rare Holo LV.X",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dp3/131.png",
+          "large": "https://images.pokemontcg.io/dp3/131_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dp3-131",
+          "localId": "131",
+          "name": "Gardevoir",
+          "image": "https://assets.tcgdex.net/en/dp/dp3/131",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dp3",
+      "secondarySet": "dp3",
+      "secondary": {
+        "id": "dp3-132",
+        "name": "Honchkrow LV.X",
+        "number": "132",
+        "rarity": "Rare Holo LV.X",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dp3/132.png",
+          "large": "https://images.pokemontcg.io/dp3/132_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dp3-132",
+          "localId": "132",
+          "name": "Honchkrow",
+          "image": "https://assets.tcgdex.net/en/dp/dp3/132",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dp4",
+      "secondarySet": "dp4",
+      "secondary": {
+        "id": "dp4-103",
+        "name": "Cresselia LV.X",
+        "number": "103",
+        "rarity": "Rare Holo LV.X",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dp4/103.png",
+          "large": "https://images.pokemontcg.io/dp4/103_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dp4-103",
+          "localId": "103",
+          "name": "Cresselia",
+          "image": "https://assets.tcgdex.net/en/dp/dp4/103",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dp4",
+      "secondarySet": "dp4",
+      "secondary": {
+        "id": "dp4-104",
+        "name": "Darkrai LV.X",
+        "number": "104",
+        "rarity": "Rare Holo LV.X",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dp4/104.png",
+          "large": "https://images.pokemontcg.io/dp4/104_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dp4-104",
+          "localId": "104",
+          "name": "Darkrai",
+          "image": "https://assets.tcgdex.net/en/dp/dp4/104",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dp4",
+      "secondarySet": "dp4",
+      "secondary": {
+        "id": "dp4-105",
+        "name": "Dialga LV.X",
+        "number": "105",
+        "rarity": "Rare Holo LV.X",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dp4/105.png",
+          "large": "https://images.pokemontcg.io/dp4/105_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dp4-105",
+          "localId": "105",
+          "name": "Dialga",
+          "image": "https://assets.tcgdex.net/en/dp/dp4/105",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dp4",
+      "secondarySet": "dp4",
+      "secondary": {
+        "id": "dp4-106",
+        "name": "Palkia LV.X",
+        "number": "106",
+        "rarity": "Rare Holo LV.X",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dp4/106.png",
+          "large": "https://images.pokemontcg.io/dp4/106_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dp4-106",
+          "localId": "106",
+          "name": "Palkia",
+          "image": "https://assets.tcgdex.net/en/dp/dp4/106",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dp5",
+      "secondarySet": "dp5",
+      "secondary": {
+        "id": "dp5-97",
+        "name": "Garchomp LV.X",
+        "number": "97",
+        "rarity": "Rare Holo LV.X",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dp5/97.png",
+          "large": "https://images.pokemontcg.io/dp5/97_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dp5-97",
+          "localId": "97",
+          "name": "Garchomp",
+          "image": "https://assets.tcgdex.net/en/dp/dp5/97",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dp5",
+      "secondarySet": "dp5",
+      "secondary": {
+        "id": "dp5-98",
+        "name": "Glaceon LV.X",
+        "number": "98",
+        "rarity": "Rare Holo LV.X",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dp5/98.png",
+          "large": "https://images.pokemontcg.io/dp5/98_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dp5-98",
+          "localId": "98",
+          "name": "Glaceon",
+          "image": "https://assets.tcgdex.net/en/dp/dp5/98",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dp5",
+      "secondarySet": "dp5",
+      "secondary": {
+        "id": "dp5-99",
+        "name": "Leafeon LV.X",
+        "number": "99",
+        "rarity": "Rare Holo LV.X",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dp5/99.png",
+          "large": "https://images.pokemontcg.io/dp5/99_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dp5-99",
+          "localId": "99",
+          "name": "Leafeon",
+          "image": "https://assets.tcgdex.net/en/dp/dp5/99",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dp5",
+      "secondarySet": "dp5",
+      "secondary": {
+        "id": "dp5-100",
+        "name": "Porygon-Z LV.X",
+        "number": "100",
+        "rarity": "Rare Holo LV.X",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dp5/100.png",
+          "large": "https://images.pokemontcg.io/dp5/100_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dp5-100",
+          "localId": "100",
+          "name": "Porygon-Z",
+          "image": "https://assets.tcgdex.net/en/dp/dp5/100",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dp6",
+      "secondarySet": "dp6",
+      "secondary": {
+        "id": "dp6-140",
+        "name": "Azelf LV.X",
+        "number": "140",
+        "rarity": "Rare Holo LV.X",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dp6/140.png",
+          "large": "https://images.pokemontcg.io/dp6/140_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dp6-140",
+          "localId": "140",
+          "name": "Azelf",
+          "image": "https://assets.tcgdex.net/en/dp/dp6/140",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dp6",
+      "secondarySet": "dp6",
+      "secondary": {
+        "id": "dp6-141",
+        "name": "Gliscor LV.X",
+        "number": "141",
+        "rarity": "Rare Holo LV.X",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dp6/141.png",
+          "large": "https://images.pokemontcg.io/dp6/141_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dp6-141",
+          "localId": "141",
+          "name": "Gliscor",
+          "image": "https://assets.tcgdex.net/en/dp/dp6/141",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dp6",
+      "secondarySet": "dp6",
+      "secondary": {
+        "id": "dp6-142",
+        "name": "Magnezone LV.X",
+        "number": "142",
+        "rarity": "Rare Holo LV.X",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dp6/142.png",
+          "large": "https://images.pokemontcg.io/dp6/142_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dp6-142",
+          "localId": "142",
+          "name": "Magnezone",
+          "image": "https://assets.tcgdex.net/en/dp/dp6/142",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dp6",
+      "secondarySet": "dp6",
+      "secondary": {
+        "id": "dp6-143",
+        "name": "Mesprit LV.X",
+        "number": "143",
+        "rarity": "Rare Holo LV.X",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dp6/143.png",
+          "large": "https://images.pokemontcg.io/dp6/143_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dp6-143",
+          "localId": "143",
+          "name": "Mesprit",
+          "image": "https://assets.tcgdex.net/en/dp/dp6/143",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dp6",
+      "secondarySet": "dp6",
+      "secondary": {
+        "id": "dp6-144",
+        "name": "Mewtwo LV.X",
+        "number": "144",
+        "rarity": "Rare Holo LV.X",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dp6/144.png",
+          "large": "https://images.pokemontcg.io/dp6/144_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dp6-144",
+          "localId": "144",
+          "name": "Mewtwo",
+          "image": "https://assets.tcgdex.net/en/dp/dp6/144",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dp6",
+      "secondarySet": "dp6",
+      "secondary": {
+        "id": "dp6-145",
+        "name": "Rhyperior LV.X",
+        "number": "145",
+        "rarity": "Rare Holo LV.X",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dp6/145.png",
+          "large": "https://images.pokemontcg.io/dp6/145_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dp6-145",
+          "localId": "145",
+          "name": "Rhyperior",
+          "image": "https://assets.tcgdex.net/en/dp/dp6/145",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dp6",
+      "secondarySet": "dp6",
+      "secondary": {
+        "id": "dp6-146",
+        "name": "Uxie LV.X",
+        "number": "146",
+        "rarity": "Rare Holo LV.X",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dp6/146.png",
+          "large": "https://images.pokemontcg.io/dp6/146_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dp6-146",
+          "localId": "146",
+          "name": "Uxie",
+          "image": "https://assets.tcgdex.net/en/dp/dp6/146",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dp7",
+      "secondarySet": "dp7",
+      "secondary": {
+        "id": "dp7-96",
+        "name": "Dusknoir LV.X",
+        "number": "96",
+        "rarity": "Rare Holo LV.X",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dp7/96.png",
+          "large": "https://images.pokemontcg.io/dp7/96_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dp7-96",
+          "localId": "96",
+          "name": "Dusknoir",
+          "image": "https://assets.tcgdex.net/en/dp/dp7/96",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dp7",
+      "secondarySet": "dp7",
+      "secondary": {
+        "id": "dp7-97",
+        "name": "Heatran LV.X",
+        "number": "97",
+        "rarity": "Rare Holo LV.X",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dp7/97.png",
+          "large": "https://images.pokemontcg.io/dp7/97_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dp7-97",
+          "localId": "97",
+          "name": "Heatran",
+          "image": "https://assets.tcgdex.net/en/dp/dp7/97",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dp7",
+      "secondarySet": "dp7",
+      "secondary": {
+        "id": "dp7-98",
+        "name": "Machamp LV.X",
+        "number": "98",
+        "rarity": "Rare Holo LV.X",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dp7/98.png",
+          "large": "https://images.pokemontcg.io/dp7/98_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dp7-98",
+          "localId": "98",
+          "name": "Machamp",
+          "image": "https://assets.tcgdex.net/en/dp/dp7/98",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dp7",
+      "secondarySet": "dp7",
+      "secondary": {
+        "id": "dp7-99",
+        "name": "Raichu LV.X",
+        "number": "99",
+        "rarity": "Rare Holo LV.X",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dp7/99.png",
+          "large": "https://images.pokemontcg.io/dp7/99_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dp7-99",
+          "localId": "99",
+          "name": "Raichu",
+          "image": "https://assets.tcgdex.net/en/dp/dp7/99",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "dp7",
+      "secondarySet": "dp7",
+      "secondary": {
+        "id": "dp7-100",
+        "name": "Regigigas LV.X",
+        "number": "100",
+        "rarity": "Rare Holo LV.X",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/dp7/100.png",
+          "large": "https://images.pokemontcg.io/dp7/100_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "dp7-100",
+          "localId": "100",
+          "name": "Regigigas",
+          "image": "https://assets.tcgdex.net/en/dp/dp7/100",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "swsh2",
+      "secondarySet": "swsh2",
+      "secondary": {
+        "id": "swsh2-154",
+        "name": "Boss's Orders",
+        "number": "154",
+        "rarity": "Rare Holo",
+        "supertype": "Trainer",
+        "subtypes": [
+          "Supporter"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/swsh2/154.png",
+          "large": "https://images.pokemontcg.io/swsh2/154_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "swsh2-154",
+          "localId": "154",
+          "name": "Boss's Orders (Giovanni)",
+          "image": "https://assets.tcgdex.net/en/swsh/swsh2/154",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "swsh2",
+      "secondarySet": "swsh2",
+      "secondary": {
+        "id": "swsh2-189",
+        "name": "Boss's Orders",
+        "number": "189",
+        "rarity": "Rare Ultra",
+        "supertype": "Trainer",
+        "subtypes": [
+          "Supporter"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/swsh2/189.png",
+          "large": "https://images.pokemontcg.io/swsh2/189_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "swsh2-189",
+          "localId": "189",
+          "name": "Boss's Orders (Giovanni)",
+          "image": "https://assets.tcgdex.net/en/swsh/swsh2/189",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "swsh2",
+      "secondarySet": "swsh2",
+      "secondary": {
+        "id": "swsh2-200",
+        "name": "Boss's Orders",
+        "number": "200",
+        "rarity": "Rare Rainbow",
+        "supertype": "Trainer",
+        "subtypes": [
+          "Supporter"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/swsh2/200.png",
+          "large": "https://images.pokemontcg.io/swsh2/200_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "swsh2-200",
+          "localId": "200",
+          "name": "Boss's Orders (Giovanni)",
+          "image": "https://assets.tcgdex.net/en/swsh/swsh2/200",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "swsh4.5",
+      "secondarySet": "swsh45",
+      "secondary": {
+        "id": "swsh45-58",
+        "name": "Boss's Orders",
+        "number": "58",
+        "rarity": "Rare",
+        "supertype": "Trainer",
+        "subtypes": [
+          "Supporter"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/swsh45/58.png",
+          "large": "https://images.pokemontcg.io/swsh45/58_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "swsh4.5-58",
+          "localId": "58",
+          "name": "Boss's Orders (Lysandre)",
+          "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/58",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "swsh4.5",
+      "secondarySet": "swsh45",
+      "secondary": {
+        "id": "swsh45-60",
+        "name": "Professor's Research",
+        "number": "60",
+        "rarity": "Rare",
+        "supertype": "Trainer",
+        "subtypes": [
+          "Supporter"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/swsh45/60.png",
+          "large": "https://images.pokemontcg.io/swsh45/60_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "swsh4.5-60",
+          "localId": "60",
+          "name": "Professor's Research (Professor Juniper)",
+          "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/60",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "ambiguous-number",
+      "primarySet": "cel25cc",
+      "secondarySet": "cel25c",
+      "secondary": {
+        "id": "cel25c-15_A1",
+        "name": "Venusaur",
+        "number": "15",
+        "rarity": "Classic Collection",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Stage 2"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/cel25c/15_A.png",
+          "large": "https://images.pokemontcg.io/cel25c/15_A_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "cel25cc-CC003",
+          "localId": "CC003",
+          "name": "Venusaur",
+          "image": null,
+          "imageLanguage": null
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "ambiguous-number",
+      "primarySet": "cel25cc",
+      "secondarySet": "cel25c",
+      "secondary": {
+        "id": "cel25c-15_A2",
+        "name": "Here Comes Team Rocket!",
+        "number": "15",
+        "rarity": "Classic Collection",
+        "supertype": "Trainer",
+        "images": {
+          "small": "https://images.pokemontcg.io/cel25c/15_B.png",
+          "large": "https://images.pokemontcg.io/cel25c/15_B_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "cel25cc-CC006",
+          "localId": "CC006",
+          "name": "Here Comes Team Rocket!",
+          "image": null,
+          "imageLanguage": null
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "ambiguous-number",
+      "primarySet": "cel25cc",
+      "secondarySet": "cel25c",
+      "secondary": {
+        "id": "cel25c-15_A3",
+        "name": "Rocket's Zapdos",
+        "number": "15",
+        "rarity": "Classic Collection",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Basic"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/cel25c/15_C.png",
+          "large": "https://images.pokemontcg.io/cel25c/15_C_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "cel25cc-CC007",
+          "localId": "CC007",
+          "name": "Rocket's Zapdos",
+          "image": null,
+          "imageLanguage": null
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "ambiguous-number",
+      "primarySet": "cel25cc",
+      "secondarySet": "cel25c",
+      "secondary": {
+        "id": "cel25c-15_A4",
+        "name": "Claydol",
+        "number": "15",
+        "rarity": "Classic Collection",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Stage 1"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/cel25c/15_D.png",
+          "large": "https://images.pokemontcg.io/cel25c/15_D_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "cel25cc-CC016",
+          "localId": "CC016",
+          "name": "Claydol",
+          "image": null,
+          "imageLanguage": null
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "sv01",
+      "secondarySet": "sv1",
+      "secondary": {
+        "id": "sv1-189",
+        "name": "Professor's Research (Professor Sada)",
+        "number": "189",
+        "rarity": "Rare",
+        "supertype": "Trainer",
+        "subtypes": [
+          "Supporter"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/sv1/189.png",
+          "large": "https://images.pokemontcg.io/sv1/189_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "sv01-189",
+          "localId": "189",
+          "name": "Professor's Research",
+          "image": "https://assets.tcgdex.net/en/sv/sv01/189",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "sv01",
+      "secondarySet": "sv1",
+      "secondary": {
+        "id": "sv1-190",
+        "name": "Professor's Research (Professor Turo)",
+        "number": "190",
+        "rarity": "Rare",
+        "supertype": "Trainer",
+        "subtypes": [
+          "Supporter"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/sv1/190.png",
+          "large": "https://images.pokemontcg.io/sv1/190_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "sv01-190",
+          "localId": "190",
+          "name": "Professor's Research",
+          "image": "https://assets.tcgdex.net/en/sv/sv01/190",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "sv01",
+      "secondarySet": "sv1",
+      "secondary": {
+        "id": "sv1-240",
+        "name": "Professor's Research (Professor Sada)",
+        "number": "240",
+        "rarity": "Ultra Rare",
+        "supertype": "Trainer",
+        "subtypes": [
+          "Supporter"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/sv1/240.png",
+          "large": "https://images.pokemontcg.io/sv1/240_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "sv01-240",
+          "localId": "240",
+          "name": "Professor's Research",
+          "image": "https://assets.tcgdex.net/en/sv/sv01/240",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "sv01",
+      "secondarySet": "sv1",
+      "secondary": {
+        "id": "sv1-241",
+        "name": "Professor's Research (Professor Turo)",
+        "number": "241",
+        "rarity": "Ultra Rare",
+        "supertype": "Trainer",
+        "subtypes": [
+          "Supporter"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/sv1/241.png",
+          "large": "https://images.pokemontcg.io/sv1/241_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "sv01-241",
+          "localId": "241",
+          "name": "Professor's Research",
+          "image": "https://assets.tcgdex.net/en/sv/sv01/241",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "sv02",
+      "secondarySet": "sv2",
+      "secondary": {
+        "id": "sv2-172",
+        "name": "Boss's Orders (Ghetsis)",
+        "number": "172",
+        "rarity": "Rare",
+        "supertype": "Trainer",
+        "subtypes": [
+          "Supporter"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/sv2/172.png",
+          "large": "https://images.pokemontcg.io/sv2/172_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "sv02-172",
+          "localId": "172",
+          "name": "Boss's Orders",
+          "image": "https://assets.tcgdex.net/en/sv/sv02/172",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "sv02",
+      "secondarySet": "sv2",
+      "secondary": {
+        "id": "sv2-248",
+        "name": "Boss's Orders (Ghetsis)",
+        "number": "248",
+        "rarity": "Ultra Rare",
+        "supertype": "Trainer",
+        "subtypes": [
+          "Supporter"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/sv2/248.png",
+          "large": "https://images.pokemontcg.io/sv2/248_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "sv02-248",
+          "localId": "248",
+          "name": "Boss's Orders",
+          "image": "https://assets.tcgdex.net/en/sv/sv02/248",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "possible-name-qualifier",
+      "primarySet": "sv02",
+      "secondarySet": "sv2",
+      "secondary": {
+        "id": "sv2-265",
+        "name": "Boss's Orders (Ghetsis)",
+        "number": "265",
+        "rarity": "Special Illustration Rare",
+        "supertype": "Trainer",
+        "subtypes": [
+          "Supporter"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/sv2/265.png",
+          "large": "https://images.pokemontcg.io/sv2/265_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "sv02-265",
+          "localId": "265",
+          "name": "Boss's Orders",
+          "image": "https://assets.tcgdex.net/en/sv/sv02/265",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "ambiguous-number",
+      "primarySet": "sv10.5b",
+      "secondarySet": "zsv10pt5",
+      "secondary": {
+        "id": "zsv10pt5-80",
+        "name": "Antique Cover Fossil",
+        "number": "60",
+        "rarity": "Common",
+        "supertype": "Trainer",
+        "subtypes": [
+          "Item"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/zsv10pt5/80.png",
+          "large": "https://images.pokemontcg.io/zsv10pt5/80_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "sv10.5b-080",
+          "localId": "080",
+          "name": "Antique Cover Fossil",
+          "image": "https://assets.tcgdex.net/en/sv/sv10.5b/080",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "unmatched-name",
+      "primarySet": "ecard3",
+      "secondarySet": "ecard3",
+      "secondary": {
+        "id": "ecard3-H1",
+        "name": "Alakazam",
+        "number": "H1",
+        "rarity": "Rare Holo",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Stage 2"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/ecard3/H1.png",
+          "large": "https://images.pokemontcg.io/ecard3/H1_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "ecard3-2",
+          "localId": "2",
+          "name": "Alakazam",
+          "image": "https://assets.tcgdex.net/en/ecard/ecard3/2",
+          "imageLanguage": "en"
+        },
+        {
+          "id": "ecard3-H01",
+          "localId": "H01",
+          "name": "Alakazam",
+          "image": null,
+          "imageLanguage": null
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "unmatched-name",
+      "primarySet": "ecard3",
+      "secondarySet": "ecard3",
+      "secondary": {
+        "id": "ecard3-H2",
+        "name": "Arcanine",
+        "number": "H2",
+        "rarity": "Rare Holo",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Stage 1"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/ecard3/H2.png",
+          "large": "https://images.pokemontcg.io/ecard3/H2_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "ecard3-3",
+          "localId": "3",
+          "name": "Arcanine",
+          "image": "https://assets.tcgdex.net/en/ecard/ecard3/3",
+          "imageLanguage": "en"
+        },
+        {
+          "id": "ecard3-H02",
+          "localId": "H02",
+          "name": "Arcanine",
+          "image": null,
+          "imageLanguage": null
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "unmatched-name",
+      "primarySet": "ecard3",
+      "secondarySet": "ecard3",
+      "secondary": {
+        "id": "ecard3-H3",
+        "name": "Articuno",
+        "number": "H3",
+        "rarity": "Rare Holo",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Basic"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/ecard3/H3.png",
+          "large": "https://images.pokemontcg.io/ecard3/H3_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "ecard3-4",
+          "localId": "4",
+          "name": "Articuno",
+          "image": "https://assets.tcgdex.net/en/ecard/ecard3/4",
+          "imageLanguage": "en"
+        },
+        {
+          "id": "ecard3-H03",
+          "localId": "H03",
+          "name": "Articuno",
+          "image": null,
+          "imageLanguage": null
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "unmatched-name",
+      "primarySet": "ecard3",
+      "secondarySet": "ecard3",
+      "secondary": {
+        "id": "ecard3-H4",
+        "name": "Beedrill",
+        "number": "H4",
+        "rarity": "Rare Holo",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Stage 2"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/ecard3/H4.png",
+          "large": "https://images.pokemontcg.io/ecard3/H4_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "ecard3-5",
+          "localId": "5",
+          "name": "Beedrill",
+          "image": "https://assets.tcgdex.net/en/ecard/ecard3/5",
+          "imageLanguage": "en"
+        },
+        {
+          "id": "ecard3-H04",
+          "localId": "H04",
+          "name": "Beedrill",
+          "image": null,
+          "imageLanguage": null
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "unmatched-name",
+      "primarySet": "ecard3",
+      "secondarySet": "ecard3",
+      "secondary": {
+        "id": "ecard3-H5",
+        "name": "Crobat",
+        "number": "H5",
+        "rarity": "Rare Holo",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Stage 2"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/ecard3/H5.png",
+          "large": "https://images.pokemontcg.io/ecard3/H5_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "ecard3-6",
+          "localId": "6",
+          "name": "Crobat",
+          "image": "https://assets.tcgdex.net/en/ecard/ecard3/6",
+          "imageLanguage": "en"
+        },
+        {
+          "id": "ecard3-147",
+          "localId": "147",
+          "name": "Crobat",
+          "image": "https://assets.tcgdex.net/en/ecard/ecard3/147",
+          "imageLanguage": "en"
+        },
+        {
+          "id": "ecard3-H05",
+          "localId": "H05",
+          "name": "Crobat",
+          "image": null,
+          "imageLanguage": null
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "unmatched-name",
+      "primarySet": "ecard3",
+      "secondarySet": "ecard3",
+      "secondary": {
+        "id": "ecard3-H6",
+        "name": "Dewgong",
+        "number": "H6",
+        "rarity": "Rare Holo",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Stage 1"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/ecard3/H6.png",
+          "large": "https://images.pokemontcg.io/ecard3/H6_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "ecard3-7",
+          "localId": "7",
+          "name": "Dewgong",
+          "image": "https://assets.tcgdex.net/en/ecard/ecard3/7",
+          "imageLanguage": "en"
+        },
+        {
+          "id": "ecard3-H06",
+          "localId": "H06",
+          "name": "Dewgong",
+          "image": null,
+          "imageLanguage": null
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "unmatched-name",
+      "primarySet": "ecard3",
+      "secondarySet": "ecard3",
+      "secondary": {
+        "id": "ecard3-H7",
+        "name": "Flareon",
+        "number": "H7",
+        "rarity": "Rare Holo",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Stage 1"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/ecard3/H7.png",
+          "large": "https://images.pokemontcg.io/ecard3/H7_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "ecard3-8",
+          "localId": "8",
+          "name": "Flareon",
+          "image": "https://assets.tcgdex.net/en/ecard/ecard3/8",
+          "imageLanguage": "en"
+        },
+        {
+          "id": "ecard3-H07",
+          "localId": "H07",
+          "name": "Flareon",
+          "image": null,
+          "imageLanguage": null
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "unmatched-name",
+      "primarySet": "ecard3",
+      "secondarySet": "ecard3",
+      "secondary": {
+        "id": "ecard3-H8",
+        "name": "Forretress",
+        "number": "H8",
+        "rarity": "Rare Holo",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Stage 1"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/ecard3/H8.png",
+          "large": "https://images.pokemontcg.io/ecard3/H8_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "ecard3-9",
+          "localId": "9",
+          "name": "Forretress",
+          "image": "https://assets.tcgdex.net/en/ecard/ecard3/9",
+          "imageLanguage": "en"
+        },
+        {
+          "id": "ecard3-56",
+          "localId": "56",
+          "name": "Forretress",
+          "image": "https://assets.tcgdex.net/en/ecard/ecard3/56",
+          "imageLanguage": "en"
+        },
+        {
+          "id": "ecard3-H08",
+          "localId": "H08",
+          "name": "Forretress",
+          "image": null,
+          "imageLanguage": null
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "unmatched-name",
+      "primarySet": "ecard3",
+      "secondarySet": "ecard3",
+      "secondary": {
+        "id": "ecard3-H9",
+        "name": "Gengar",
+        "number": "H9",
+        "rarity": "Rare Holo",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Stage 2"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/ecard3/H9.png",
+          "large": "https://images.pokemontcg.io/ecard3/H9_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "ecard3-10",
+          "localId": "10",
+          "name": "Gengar",
+          "image": "https://assets.tcgdex.net/en/ecard/ecard3/10",
+          "imageLanguage": "en"
+        },
+        {
+          "id": "ecard3-H09",
+          "localId": "H09",
+          "name": "Gengar",
+          "image": null,
+          "imageLanguage": null
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "unmatched-name",
+      "primarySet": "bwp",
+      "secondarySet": "bwp",
+      "secondary": {
+        "id": "bwp-BW004",
+        "name": "Reshiram",
+        "number": "BW004",
+        "rarity": "Promo",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Basic"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/bwp/BW004.png",
+          "large": "https://images.pokemontcg.io/bwp/BW004_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "bwp-BW04",
+          "localId": "BW04",
+          "name": "Reshiram",
+          "image": null,
+          "imageLanguage": null
+        },
+        {
+          "id": "bwp-BW23",
+          "localId": "BW23",
+          "name": "Reshiram",
+          "image": "https://assets.tcgdex.net/en/bw/bwp/BW23",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "unmatched-name",
+      "primarySet": "bwp",
+      "secondarySet": "bwp",
+      "secondary": {
+        "id": "bwp-BW005",
+        "name": "Zekrom",
+        "number": "BW005",
+        "rarity": "Promo",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Basic"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/bwp/BW005.png",
+          "large": "https://images.pokemontcg.io/bwp/BW005_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "bwp-BW05",
+          "localId": "BW05",
+          "name": "Zekrom",
+          "image": null,
+          "imageLanguage": null
+        },
+        {
+          "id": "bwp-BW24",
+          "localId": "BW24",
+          "name": "Zekrom",
+          "image": "https://assets.tcgdex.net/en/bw/bwp/BW24",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "unmatched-name",
+      "primarySet": "cel25cc",
+      "secondarySet": "cel25c",
+      "secondary": {
+        "id": "cel25c-2_A",
+        "name": "Blastoise",
+        "number": "2",
+        "rarity": "Classic Collection",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Stage 2"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/cel25c/2_A.png",
+          "large": "https://images.pokemontcg.io/cel25c/2_A_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "cel25cc-CC001",
+          "localId": "CC001",
+          "name": "Blastoise",
+          "image": null,
+          "imageLanguage": null
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "unmatched-name",
+      "primarySet": "cel25cc",
+      "secondarySet": "cel25c",
+      "secondary": {
+        "id": "cel25c-4_A",
+        "name": "Charizard",
+        "number": "4",
+        "rarity": "Classic Collection",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Stage 2"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/cel25c/4_A.png",
+          "large": "https://images.pokemontcg.io/cel25c/4_A_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "cel25cc-CC002",
+          "localId": "CC002",
+          "name": "Charizard",
+          "image": null,
+          "imageLanguage": null
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "unmatched-name",
+      "primarySet": "cel25cc",
+      "secondarySet": "cel25c",
+      "secondary": {
+        "id": "cel25c-73_A",
+        "name": "Imposter Professor Oak",
+        "number": "73",
+        "rarity": "Classic Collection",
+        "supertype": "Trainer",
+        "images": {
+          "small": "https://images.pokemontcg.io/cel25c/73_A.png",
+          "large": "https://images.pokemontcg.io/cel25c/73_A_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "cel25cc-CC004",
+          "localId": "CC004",
+          "name": "Imposter Professor Oak",
+          "image": null,
+          "imageLanguage": null
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "unmatched-name",
+      "primarySet": "cel25cc",
+      "secondarySet": "cel25c",
+      "secondary": {
+        "id": "cel25c-8_A",
+        "name": "Dark Gyarados",
+        "number": "8",
+        "rarity": "Classic Collection",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Stage 1"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/cel25c/8_A.png",
+          "large": "https://images.pokemontcg.io/cel25c/8_A_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "cel25cc-CC005",
+          "localId": "CC005",
+          "name": "Dark Gyarados",
+          "image": null,
+          "imageLanguage": null
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "unmatched-name",
+      "primarySet": "cel25cc",
+      "secondarySet": "cel25c",
+      "secondary": {
+        "id": "cel25c-24_A",
+        "name": "_____'s Pikachu",
+        "number": "24",
+        "rarity": "Classic Collection",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Basic"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/cel25c/24_A.png",
+          "large": "https://images.pokemontcg.io/cel25c/24_A_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "cel25cc-CC008",
+          "localId": "CC008",
+          "name": "_____'s Pikachu",
+          "image": null,
+          "imageLanguage": null
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "unmatched-name",
+      "primarySet": "cel25cc",
+      "secondarySet": "cel25c",
+      "secondary": {
+        "id": "cel25c-20_A",
+        "name": "Cleffa",
+        "number": "20",
+        "rarity": "Classic Collection",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Baby"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/cel25c/20_A.png",
+          "large": "https://images.pokemontcg.io/cel25c/20_A_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "cel25cc-CC009",
+          "localId": "CC009",
+          "name": "Cleffa",
+          "image": null,
+          "imageLanguage": null
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "unmatched-name",
+      "primarySet": "cel25cc",
+      "secondarySet": "cel25c",
+      "secondary": {
+        "id": "cel25c-66_A",
+        "name": "Shining Magikarp",
+        "number": "66",
+        "rarity": "Classic Collection",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Basic"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/cel25c/66_A.png",
+          "large": "https://images.pokemontcg.io/cel25c/66_A_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "cel25cc-CC010",
+          "localId": "CC010",
+          "name": "Shining Magikarp",
+          "image": null,
+          "imageLanguage": null
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "unmatched-name",
+      "primarySet": "cel25cc",
+      "secondarySet": "cel25c",
+      "secondary": {
+        "id": "cel25c-9_A",
+        "name": "Team Magma's Groudon",
+        "number": "9",
+        "rarity": "Classic Collection",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Basic"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/cel25c/9_A.png",
+          "large": "https://images.pokemontcg.io/cel25c/9_A_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "cel25cc-CC011",
+          "localId": "CC011",
+          "name": "Team Magma's Groudon",
+          "image": null,
+          "imageLanguage": null
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "unmatched-name",
+      "primarySet": "cel25cc",
+      "secondarySet": "cel25c",
+      "secondary": {
+        "id": "cel25c-86_A",
+        "name": "Rocket's Admin.",
+        "number": "86",
+        "rarity": "Classic Collection",
+        "supertype": "Trainer",
+        "subtypes": [
+          "Supporter"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/cel25c/86_A.png",
+          "large": "https://images.pokemontcg.io/cel25c/86_A_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "cel25cc-CC012",
+          "localId": "CC012",
+          "name": "Rocket's Admin.",
+          "image": null,
+          "imageLanguage": null
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "unmatched-name",
+      "primarySet": "cel25cc",
+      "secondarySet": "cel25c",
+      "secondary": {
+        "id": "cel25c-88_A",
+        "name": "Mew ex",
+        "number": "88",
+        "rarity": "Classic Collection",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Basic",
+          "ex"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/cel25c/88_A.png",
+          "large": "https://images.pokemontcg.io/cel25c/88_A_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "cel25cc-CC013",
+          "localId": "CC013",
+          "name": "Mew ex",
+          "image": null,
+          "imageLanguage": null
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "unmatched-name",
+      "primarySet": "cel25cc",
+      "secondarySet": "cel25c",
+      "secondary": {
+        "id": "cel25c-109_A",
+        "name": "Luxray GL LV.X",
+        "number": "109",
+        "rarity": "Classic Collection",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up",
+          "SP"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/cel25c/109_A.png",
+          "large": "https://images.pokemontcg.io/cel25c/109_A_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "cel25cc-CC017",
+          "localId": "CC017",
+          "name": "Luxray GL LV.X",
+          "image": null,
+          "imageLanguage": null
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "unmatched-name",
+      "primarySet": "cel25cc",
+      "secondarySet": "cel25c",
+      "secondary": {
+        "id": "cel25c-145_A",
+        "name": "Garchomp C LV.X",
+        "number": "145",
+        "rarity": "Classic Collection",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Level-Up",
+          "SP"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/cel25c/145_A.png",
+          "large": "https://images.pokemontcg.io/cel25c/145_A_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "cel25cc-CC018",
+          "localId": "CC018",
+          "name": "Garchomp C LV.X",
+          "image": null,
+          "imageLanguage": null
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "unmatched-name",
+      "primarySet": "cel25cc",
+      "secondarySet": "cel25c",
+      "secondary": {
+        "id": "cel25c-107_A",
+        "name": "Donphan",
+        "number": "107",
+        "rarity": "Classic Collection",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Stage 1",
+          "Prime"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/cel25c/107_A.png",
+          "large": "https://images.pokemontcg.io/cel25c/107_A_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "cel25cc-CC019",
+          "localId": "CC019",
+          "name": "Donphan",
+          "image": null,
+          "imageLanguage": null
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "unmatched-name",
+      "primarySet": "cel25cc",
+      "secondarySet": "cel25c",
+      "secondary": {
+        "id": "cel25c-113_A",
+        "name": "Reshiram",
+        "number": "113",
+        "rarity": "Classic Collection",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Basic"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/cel25c/113_A.png",
+          "large": "https://images.pokemontcg.io/cel25c/113_A_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "cel25cc-CC020",
+          "localId": "CC020",
+          "name": "Reshiram",
+          "image": null,
+          "imageLanguage": null
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    },
+    {
+      "category": "unmatched-name",
+      "primarySet": "cel25cc",
+      "secondarySet": "cel25c",
+      "secondary": {
+        "id": "cel25c-114_A",
+        "name": "Zekrom",
+        "number": "114",
+        "rarity": "Classic Collection",
+        "supertype": "Pokémon",
+        "subtypes": [
+          "Basic"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/cel25c/114_A.png",
+          "large": "https://images.pokemontcg.io/cel25c/114_A_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "cel25cc-CC021",
+          "localId": "CC021",
+          "name": "Zekrom",
+          "image": null,
+          "imageLanguage": null
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    }
+  ]
+}

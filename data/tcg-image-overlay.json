@@ -1,0 +1,3317 @@
+{
+  "version": 1,
+  "language": "en",
+  "count": 542,
+  "sets": {
+    "bog": {
+      "bog-1": {
+        "url": "https://images.pokemontcg.io/bp/1_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "bp-1"
+      },
+      "bog-2": {
+        "url": "https://images.pokemontcg.io/bp/2_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "bp-2"
+      },
+      "bog-3": {
+        "url": "https://images.pokemontcg.io/bp/3_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "bp-3"
+      },
+      "bog-4": {
+        "url": "https://images.pokemontcg.io/bp/4_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "bp-4"
+      },
+      "bog-5": {
+        "url": "https://images.pokemontcg.io/bp/5_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "bp-5"
+      },
+      "bog-6": {
+        "url": "https://images.pokemontcg.io/bp/6_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "bp-6"
+      },
+      "bog-7": {
+        "url": "https://images.pokemontcg.io/bp/7_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "bp-7"
+      },
+      "bog-8": {
+        "url": "https://images.pokemontcg.io/bp/8_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "bp-8"
+      },
+      "bog-9": {
+        "url": "https://images.pokemontcg.io/bp/9_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "bp-9"
+      }
+    },
+    "ecard3": {
+      "ecard3-H10": {
+        "url": "https://images.pokemontcg.io/ecard3/H10_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "ecard3-H10"
+      },
+      "ecard3-H11": {
+        "url": "https://images.pokemontcg.io/ecard3/H11_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "ecard3-H11"
+      },
+      "ecard3-H12": {
+        "url": "https://images.pokemontcg.io/ecard3/H12_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "ecard3-H12"
+      },
+      "ecard3-H13": {
+        "url": "https://images.pokemontcg.io/ecard3/H13_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "ecard3-H13"
+      },
+      "ecard3-H14": {
+        "url": "https://images.pokemontcg.io/ecard3/H14_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "ecard3-H14"
+      },
+      "ecard3-H15": {
+        "url": "https://images.pokemontcg.io/ecard3/H15_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "ecard3-H15"
+      },
+      "ecard3-H16": {
+        "url": "https://images.pokemontcg.io/ecard3/H16_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "ecard3-H16"
+      },
+      "ecard3-H17": {
+        "url": "https://images.pokemontcg.io/ecard3/H17_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "ecard3-H17"
+      },
+      "ecard3-H18": {
+        "url": "https://images.pokemontcg.io/ecard3/H18_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "ecard3-H18"
+      },
+      "ecard3-H19": {
+        "url": "https://images.pokemontcg.io/ecard3/H19_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "ecard3-H19"
+      },
+      "ecard3-H20": {
+        "url": "https://images.pokemontcg.io/ecard3/H20_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "ecard3-H20"
+      },
+      "ecard3-H21": {
+        "url": "https://images.pokemontcg.io/ecard3/H21_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "ecard3-H21"
+      },
+      "ecard3-H22": {
+        "url": "https://images.pokemontcg.io/ecard3/H22_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "ecard3-H22"
+      },
+      "ecard3-H23": {
+        "url": "https://images.pokemontcg.io/ecard3/H23_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "ecard3-H23"
+      },
+      "ecard3-H24": {
+        "url": "https://images.pokemontcg.io/ecard3/H24_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "ecard3-H24"
+      },
+      "ecard3-H25": {
+        "url": "https://images.pokemontcg.io/ecard3/H25_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "ecard3-H25"
+      },
+      "ecard3-H26": {
+        "url": "https://images.pokemontcg.io/ecard3/H26_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "ecard3-H26"
+      },
+      "ecard3-H27": {
+        "url": "https://images.pokemontcg.io/ecard3/H27_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "ecard3-H27"
+      },
+      "ecard3-H28": {
+        "url": "https://images.pokemontcg.io/ecard3/H28_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "ecard3-H28"
+      },
+      "ecard3-H29": {
+        "url": "https://images.pokemontcg.io/ecard3/H29_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "ecard3-H29"
+      },
+      "ecard3-H30": {
+        "url": "https://images.pokemontcg.io/ecard3/H30_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "ecard3-H30"
+      },
+      "ecard3-H31": {
+        "url": "https://images.pokemontcg.io/ecard3/H31_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "ecard3-H31"
+      },
+      "ecard3-H32": {
+        "url": "https://images.pokemontcg.io/ecard3/H32_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "ecard3-H32"
+      }
+    },
+    "tk-ex-latia": {
+      "tk-ex-latia-1": {
+        "url": "https://images.pokemontcg.io/tk1a/1_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk1a-1"
+      },
+      "tk-ex-latia-2": {
+        "url": "https://images.pokemontcg.io/tk1a/2_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk1a-2"
+      },
+      "tk-ex-latia-3": {
+        "url": "https://images.pokemontcg.io/tk1a/3_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk1a-3"
+      },
+      "tk-ex-latia-4": {
+        "url": "https://images.pokemontcg.io/tk1a/4_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk1a-4"
+      },
+      "tk-ex-latia-5": {
+        "url": "https://images.pokemontcg.io/tk1a/5_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk1a-5"
+      },
+      "tk-ex-latia-6": {
+        "url": "https://images.pokemontcg.io/tk1a/6_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk1a-6"
+      },
+      "tk-ex-latia-7": {
+        "url": "https://images.pokemontcg.io/tk1a/7_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk1a-7"
+      },
+      "tk-ex-latia-8": {
+        "url": "https://images.pokemontcg.io/tk1a/8_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk1a-8"
+      },
+      "tk-ex-latia-9": {
+        "url": "https://images.pokemontcg.io/tk1a/9_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk1a-9"
+      },
+      "tk-ex-latia-10": {
+        "url": "https://images.pokemontcg.io/tk1a/10_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk1a-10"
+      }
+    },
+    "tk-ex-latio": {
+      "tk-ex-latio-1": {
+        "url": "https://images.pokemontcg.io/tk1b/1_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk1b-1"
+      },
+      "tk-ex-latio-2": {
+        "url": "https://images.pokemontcg.io/tk1b/2_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk1b-2"
+      },
+      "tk-ex-latio-3": {
+        "url": "https://images.pokemontcg.io/tk1b/3_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk1b-3"
+      },
+      "tk-ex-latio-4": {
+        "url": "https://images.pokemontcg.io/tk1b/4_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk1b-4"
+      },
+      "tk-ex-latio-5": {
+        "url": "https://images.pokemontcg.io/tk1b/5_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk1b-5"
+      },
+      "tk-ex-latio-6": {
+        "url": "https://images.pokemontcg.io/tk1b/6_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk1b-6"
+      },
+      "tk-ex-latio-7": {
+        "url": "https://images.pokemontcg.io/tk1b/7_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk1b-7"
+      },
+      "tk-ex-latio-8": {
+        "url": "https://images.pokemontcg.io/tk1b/8_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk1b-8"
+      },
+      "tk-ex-latio-9": {
+        "url": "https://images.pokemontcg.io/tk1b/9_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk1b-9"
+      },
+      "tk-ex-latio-10": {
+        "url": "https://images.pokemontcg.io/tk1b/10_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk1b-10"
+      }
+    },
+    "tk-ex-p": {
+      "tk-ex-p-1": {
+        "url": "https://images.pokemontcg.io/tk2a/1_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk2a-1"
+      },
+      "tk-ex-p-2": {
+        "url": "https://images.pokemontcg.io/tk2a/2_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk2a-2"
+      },
+      "tk-ex-p-3": {
+        "url": "https://images.pokemontcg.io/tk2a/3_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk2a-3"
+      },
+      "tk-ex-p-4": {
+        "url": "https://images.pokemontcg.io/tk2a/4_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk2a-4"
+      },
+      "tk-ex-p-5": {
+        "url": "https://images.pokemontcg.io/tk2a/5_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk2a-5"
+      },
+      "tk-ex-p-6": {
+        "url": "https://images.pokemontcg.io/tk2a/6_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk2a-6"
+      },
+      "tk-ex-p-7": {
+        "url": "https://images.pokemontcg.io/tk2a/7_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk2a-7"
+      },
+      "tk-ex-p-8": {
+        "url": "https://images.pokemontcg.io/tk2a/8_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk2a-8"
+      },
+      "tk-ex-p-9": {
+        "url": "https://images.pokemontcg.io/tk2a/9_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk2a-9"
+      },
+      "tk-ex-p-10": {
+        "url": "https://images.pokemontcg.io/tk2a/10_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk2a-10"
+      },
+      "tk-ex-p-11": {
+        "url": "https://images.pokemontcg.io/tk2a/11_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk2a-11"
+      },
+      "tk-ex-p-12": {
+        "url": "https://images.pokemontcg.io/tk2a/12_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk2a-12"
+      }
+    },
+    "tk-ex-m": {
+      "tk-ex-m-1": {
+        "url": "https://images.pokemontcg.io/tk2b/1_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk2b-1"
+      },
+      "tk-ex-m-2": {
+        "url": "https://images.pokemontcg.io/tk2b/2_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk2b-2"
+      },
+      "tk-ex-m-3": {
+        "url": "https://images.pokemontcg.io/tk2b/3_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk2b-3"
+      },
+      "tk-ex-m-4": {
+        "url": "https://images.pokemontcg.io/tk2b/4_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk2b-4"
+      },
+      "tk-ex-m-5": {
+        "url": "https://images.pokemontcg.io/tk2b/5_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk2b-5"
+      },
+      "tk-ex-m-6": {
+        "url": "https://images.pokemontcg.io/tk2b/6_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk2b-6"
+      },
+      "tk-ex-m-7": {
+        "url": "https://images.pokemontcg.io/tk2b/7_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk2b-7"
+      },
+      "tk-ex-m-8": {
+        "url": "https://images.pokemontcg.io/tk2b/8_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk2b-8"
+      },
+      "tk-ex-m-9": {
+        "url": "https://images.pokemontcg.io/tk2b/9_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk2b-9"
+      },
+      "tk-ex-m-10": {
+        "url": "https://images.pokemontcg.io/tk2b/10_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk2b-10"
+      },
+      "tk-ex-m-11": {
+        "url": "https://images.pokemontcg.io/tk2b/11_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk2b-11"
+      },
+      "tk-ex-m-12": {
+        "url": "https://images.pokemontcg.io/tk2b/12_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "tk2b-12"
+      }
+    },
+    "pop6": {
+      "pop6-13": {
+        "url": "https://images.pokemontcg.io/pop6/13_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "pop6-13"
+      },
+      "pop6-17": {
+        "url": "https://images.pokemontcg.io/pop6/17_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "pop6-17"
+      }
+    },
+    "pl2": {
+      "pl2-84": {
+        "url": "https://images.pokemontcg.io/pl2/84_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "pl2-84"
+      }
+    },
+    "hgssp": {
+      "hgssp-HGSS17": {
+        "url": "https://images.pokemontcg.io/hsp/HGSS17_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "hsp-HGSS17"
+      },
+      "hgssp-HGSS18": {
+        "url": "https://images.pokemontcg.io/hsp/HGSS18_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "hsp-HGSS18"
+      },
+      "hgssp-HGSS19": {
+        "url": "https://images.pokemontcg.io/hsp/HGSS19_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "hsp-HGSS19"
+      },
+      "hgssp-HGSS20": {
+        "url": "https://images.pokemontcg.io/hsp/HGSS20_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "hsp-HGSS20"
+      },
+      "hgssp-HGSS21": {
+        "url": "https://images.pokemontcg.io/hsp/HGSS21_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "hsp-HGSS21"
+      },
+      "hgssp-HGSS22": {
+        "url": "https://images.pokemontcg.io/hsp/HGSS22_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "hsp-HGSS22"
+      },
+      "hgssp-HGSS23": {
+        "url": "https://images.pokemontcg.io/hsp/HGSS23_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "hsp-HGSS23"
+      },
+      "hgssp-HGSS24": {
+        "url": "https://images.pokemontcg.io/hsp/HGSS24_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "hsp-HGSS24"
+      },
+      "hgssp-HGSS25": {
+        "url": "https://images.pokemontcg.io/hsp/HGSS25_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "hsp-HGSS25"
+      }
+    },
+    "bwp": {
+      "bwp-BW96": {
+        "url": "https://images.pokemontcg.io/bwp/BW96_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "bwp-BW96"
+      }
+    },
+    "2011bw": {
+      "2011bw-1": {
+        "url": "https://images.pokemontcg.io/mcd11/1_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd11-1"
+      },
+      "2011bw-2": {
+        "url": "https://images.pokemontcg.io/mcd11/2_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd11-2"
+      },
+      "2011bw-3": {
+        "url": "https://images.pokemontcg.io/mcd11/3_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd11-3"
+      },
+      "2011bw-4": {
+        "url": "https://images.pokemontcg.io/mcd11/4_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd11-4"
+      },
+      "2011bw-5": {
+        "url": "https://images.pokemontcg.io/mcd11/5_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd11-5"
+      },
+      "2011bw-6": {
+        "url": "https://images.pokemontcg.io/mcd11/6_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd11-6"
+      },
+      "2011bw-7": {
+        "url": "https://images.pokemontcg.io/mcd11/7_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd11-7"
+      },
+      "2011bw-8": {
+        "url": "https://images.pokemontcg.io/mcd11/8_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd11-8"
+      },
+      "2011bw-9": {
+        "url": "https://images.pokemontcg.io/mcd11/9_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd11-9"
+      },
+      "2011bw-10": {
+        "url": "https://images.pokemontcg.io/mcd11/10_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd11-10"
+      },
+      "2011bw-11": {
+        "url": "https://images.pokemontcg.io/mcd11/11_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd11-11"
+      },
+      "2011bw-12": {
+        "url": "https://images.pokemontcg.io/mcd11/12_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd11-12"
+      }
+    },
+    "2012bw": {
+      "2012bw-1": {
+        "url": "https://images.pokemontcg.io/mcd12/1_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd12-1"
+      },
+      "2012bw-2": {
+        "url": "https://images.pokemontcg.io/mcd12/2_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd12-2"
+      },
+      "2012bw-3": {
+        "url": "https://images.pokemontcg.io/mcd12/3_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd12-3"
+      },
+      "2012bw-4": {
+        "url": "https://images.pokemontcg.io/mcd12/4_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd12-4"
+      },
+      "2012bw-5": {
+        "url": "https://images.pokemontcg.io/mcd12/5_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd12-5"
+      },
+      "2012bw-6": {
+        "url": "https://images.pokemontcg.io/mcd12/6_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd12-6"
+      },
+      "2012bw-7": {
+        "url": "https://images.pokemontcg.io/mcd12/7_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd12-7"
+      },
+      "2012bw-8": {
+        "url": "https://images.pokemontcg.io/mcd12/8_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd12-8"
+      },
+      "2012bw-9": {
+        "url": "https://images.pokemontcg.io/mcd12/9_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd12-9"
+      },
+      "2012bw-10": {
+        "url": "https://images.pokemontcg.io/mcd12/10_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd12-10"
+      },
+      "2012bw-11": {
+        "url": "https://images.pokemontcg.io/mcd12/11_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd12-11"
+      },
+      "2012bw-12": {
+        "url": "https://images.pokemontcg.io/mcd12/12_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd12-12"
+      }
+    },
+    "xyp": {
+      "xyp-XY39": {
+        "url": "https://images.pokemontcg.io/xyp/XY39_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "xyp-XY39"
+      },
+      "xyp-XY46": {
+        "url": "https://images.pokemontcg.io/xyp/XY46_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "xyp-XY46"
+      },
+      "xyp-XY68": {
+        "url": "https://images.pokemontcg.io/xyp/XY68_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "xyp-XY68"
+      }
+    },
+    "2014xy": {
+      "2014xy-1": {
+        "url": "https://images.pokemontcg.io/mcd14/1_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd14-1"
+      },
+      "2014xy-2": {
+        "url": "https://images.pokemontcg.io/mcd14/2_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd14-2"
+      },
+      "2014xy-3": {
+        "url": "https://images.pokemontcg.io/mcd14/3_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd14-3"
+      },
+      "2014xy-4": {
+        "url": "https://images.pokemontcg.io/mcd14/4_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd14-4"
+      },
+      "2014xy-5": {
+        "url": "https://images.pokemontcg.io/mcd14/5_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd14-5"
+      },
+      "2014xy-6": {
+        "url": "https://images.pokemontcg.io/mcd14/6_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd14-6"
+      },
+      "2014xy-7": {
+        "url": "https://images.pokemontcg.io/mcd14/7_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd14-7"
+      },
+      "2014xy-8": {
+        "url": "https://images.pokemontcg.io/mcd14/8_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd14-8"
+      },
+      "2014xy-9": {
+        "url": "https://images.pokemontcg.io/mcd14/9_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd14-9"
+      },
+      "2014xy-10": {
+        "url": "https://images.pokemontcg.io/mcd14/10_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd14-10"
+      },
+      "2014xy-11": {
+        "url": "https://images.pokemontcg.io/mcd14/11_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd14-11"
+      },
+      "2014xy-12": {
+        "url": "https://images.pokemontcg.io/mcd14/12_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd14-12"
+      }
+    },
+    "xy8": {
+      "xy8-146a": {
+        "url": "https://images.pokemontcg.io/xy8/146a_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "xy8-146a"
+      }
+    },
+    "2015xy": {
+      "2015xy-1": {
+        "url": "https://images.pokemontcg.io/mcd15/1_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd15-1"
+      },
+      "2015xy-2": {
+        "url": "https://images.pokemontcg.io/mcd15/2_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd15-2"
+      },
+      "2015xy-3": {
+        "url": "https://images.pokemontcg.io/mcd15/3_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd15-3"
+      },
+      "2015xy-4": {
+        "url": "https://images.pokemontcg.io/mcd15/4_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd15-4"
+      },
+      "2015xy-5": {
+        "url": "https://images.pokemontcg.io/mcd15/5_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd15-5"
+      },
+      "2015xy-6": {
+        "url": "https://images.pokemontcg.io/mcd15/6_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd15-6"
+      },
+      "2015xy-7": {
+        "url": "https://images.pokemontcg.io/mcd15/7_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd15-7"
+      },
+      "2015xy-8": {
+        "url": "https://images.pokemontcg.io/mcd15/8_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd15-8"
+      },
+      "2015xy-9": {
+        "url": "https://images.pokemontcg.io/mcd15/9_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd15-9"
+      },
+      "2015xy-10": {
+        "url": "https://images.pokemontcg.io/mcd15/10_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd15-10"
+      },
+      "2015xy-11": {
+        "url": "https://images.pokemontcg.io/mcd15/11_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd15-11"
+      },
+      "2015xy-12": {
+        "url": "https://images.pokemontcg.io/mcd15/12_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd15-12"
+      }
+    },
+    "2016xy": {
+      "2016xy-1": {
+        "url": "https://images.pokemontcg.io/mcd16/1_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd16-1"
+      },
+      "2016xy-2": {
+        "url": "https://images.pokemontcg.io/mcd16/2_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd16-2"
+      },
+      "2016xy-3": {
+        "url": "https://images.pokemontcg.io/mcd16/3_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd16-3"
+      },
+      "2016xy-4": {
+        "url": "https://images.pokemontcg.io/mcd16/4_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd16-4"
+      },
+      "2016xy-5": {
+        "url": "https://images.pokemontcg.io/mcd16/5_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd16-5"
+      },
+      "2016xy-6": {
+        "url": "https://images.pokemontcg.io/mcd16/6_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd16-6"
+      },
+      "2016xy-7": {
+        "url": "https://images.pokemontcg.io/mcd16/7_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd16-7"
+      },
+      "2016xy-8": {
+        "url": "https://images.pokemontcg.io/mcd16/8_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd16-8"
+      },
+      "2016xy-9": {
+        "url": "https://images.pokemontcg.io/mcd16/9_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd16-9"
+      },
+      "2016xy-10": {
+        "url": "https://images.pokemontcg.io/mcd16/10_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd16-10"
+      },
+      "2016xy-11": {
+        "url": "https://images.pokemontcg.io/mcd16/11_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd16-11"
+      },
+      "2016xy-12": {
+        "url": "https://images.pokemontcg.io/mcd16/12_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd16-12"
+      }
+    },
+    "2017sm": {
+      "2017sm-1": {
+        "url": "https://images.pokemontcg.io/mcd17/1_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd17-1"
+      },
+      "2017sm-2": {
+        "url": "https://images.pokemontcg.io/mcd17/2_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd17-2"
+      },
+      "2017sm-3": {
+        "url": "https://images.pokemontcg.io/mcd17/3_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd17-3"
+      },
+      "2017sm-4": {
+        "url": "https://images.pokemontcg.io/mcd17/4_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd17-4"
+      },
+      "2017sm-5": {
+        "url": "https://images.pokemontcg.io/mcd17/5_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd17-5"
+      },
+      "2017sm-6": {
+        "url": "https://images.pokemontcg.io/mcd17/6_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd17-6"
+      },
+      "2017sm-7": {
+        "url": "https://images.pokemontcg.io/mcd17/7_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd17-7"
+      },
+      "2017sm-8": {
+        "url": "https://images.pokemontcg.io/mcd17/8_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd17-8"
+      },
+      "2017sm-9": {
+        "url": "https://images.pokemontcg.io/mcd17/9_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd17-9"
+      },
+      "2017sm-10": {
+        "url": "https://images.pokemontcg.io/mcd17/10_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd17-10"
+      },
+      "2017sm-11": {
+        "url": "https://images.pokemontcg.io/mcd17/11_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd17-11"
+      },
+      "2017sm-12": {
+        "url": "https://images.pokemontcg.io/mcd17/12_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd17-12"
+      }
+    },
+    "2018sm": {
+      "2018sm-1": {
+        "url": "https://images.pokemontcg.io/mcd18/1_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd18-1"
+      },
+      "2018sm-2": {
+        "url": "https://images.pokemontcg.io/mcd18/2_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd18-2"
+      },
+      "2018sm-3": {
+        "url": "https://images.pokemontcg.io/mcd18/3_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd18-3"
+      },
+      "2018sm-4": {
+        "url": "https://images.pokemontcg.io/mcd18/4_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd18-4"
+      },
+      "2018sm-5": {
+        "url": "https://images.pokemontcg.io/mcd18/5_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd18-5"
+      },
+      "2018sm-6": {
+        "url": "https://images.pokemontcg.io/mcd18/6_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd18-6"
+      },
+      "2018sm-7": {
+        "url": "https://images.pokemontcg.io/mcd18/7_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd18-7"
+      },
+      "2018sm-8": {
+        "url": "https://images.pokemontcg.io/mcd18/8_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd18-8"
+      },
+      "2018sm-9": {
+        "url": "https://images.pokemontcg.io/mcd18/9_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd18-9"
+      },
+      "2018sm-10": {
+        "url": "https://images.pokemontcg.io/mcd18/10_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd18-10"
+      },
+      "2018sm-11": {
+        "url": "https://images.pokemontcg.io/mcd18/11_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd18-11"
+      },
+      "2018sm-12": {
+        "url": "https://images.pokemontcg.io/mcd18/12_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd18-12"
+      }
+    },
+    "2019sm": {
+      "2019sm-1": {
+        "url": "https://images.pokemontcg.io/mcd19/1_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd19-1"
+      },
+      "2019sm-2": {
+        "url": "https://images.pokemontcg.io/mcd19/2_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd19-2"
+      },
+      "2019sm-3": {
+        "url": "https://images.pokemontcg.io/mcd19/3_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd19-3"
+      },
+      "2019sm-4": {
+        "url": "https://images.pokemontcg.io/mcd19/4_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd19-4"
+      },
+      "2019sm-5": {
+        "url": "https://images.pokemontcg.io/mcd19/5_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd19-5"
+      },
+      "2019sm-6": {
+        "url": "https://images.pokemontcg.io/mcd19/6_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd19-6"
+      },
+      "2019sm-7": {
+        "url": "https://images.pokemontcg.io/mcd19/7_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd19-7"
+      },
+      "2019sm-8": {
+        "url": "https://images.pokemontcg.io/mcd19/8_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd19-8"
+      },
+      "2019sm-9": {
+        "url": "https://images.pokemontcg.io/mcd19/9_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd19-9"
+      },
+      "2019sm-10": {
+        "url": "https://images.pokemontcg.io/mcd19/10_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd19-10"
+      },
+      "2019sm-11": {
+        "url": "https://images.pokemontcg.io/mcd19/11_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd19-11"
+      },
+      "2019sm-12": {
+        "url": "https://images.pokemontcg.io/mcd19/12_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd19-12"
+      }
+    },
+    "swsh4.5sv": {
+      "swsh4.5sv-SV001": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV001_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV001"
+      },
+      "swsh4.5sv-SV002": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV002_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV002"
+      },
+      "swsh4.5sv-SV003": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV003_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV003"
+      },
+      "swsh4.5sv-SV004": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV004_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV004"
+      },
+      "swsh4.5sv-SV005": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV005_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV005"
+      },
+      "swsh4.5sv-SV006": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV006_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV006"
+      },
+      "swsh4.5sv-SV007": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV007_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV007"
+      },
+      "swsh4.5sv-SV008": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV008_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV008"
+      },
+      "swsh4.5sv-SV009": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV009_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV009"
+      },
+      "swsh4.5sv-SV010": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV010_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV010"
+      },
+      "swsh4.5sv-SV011": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV011_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV011"
+      },
+      "swsh4.5sv-SV012": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV012_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV012"
+      },
+      "swsh4.5sv-SV013": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV013_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV013"
+      },
+      "swsh4.5sv-SV014": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV014_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV014"
+      },
+      "swsh4.5sv-SV015": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV015_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV015"
+      },
+      "swsh4.5sv-SV016": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV016_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV016"
+      },
+      "swsh4.5sv-SV017": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV017_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV017"
+      },
+      "swsh4.5sv-SV018": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV018_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV018"
+      },
+      "swsh4.5sv-SV019": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV019_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV019"
+      },
+      "swsh4.5sv-SV020": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV020_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV020"
+      },
+      "swsh4.5sv-SV021": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV021_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV021"
+      },
+      "swsh4.5sv-SV022": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV022_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV022"
+      },
+      "swsh4.5sv-SV023": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV023_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV023"
+      },
+      "swsh4.5sv-SV024": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV024_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV024"
+      },
+      "swsh4.5sv-SV025": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV025_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV025"
+      },
+      "swsh4.5sv-SV026": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV026_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV026"
+      },
+      "swsh4.5sv-SV027": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV027_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV027"
+      },
+      "swsh4.5sv-SV028": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV028_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV028"
+      },
+      "swsh4.5sv-SV029": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV029_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV029"
+      },
+      "swsh4.5sv-SV030": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV030_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV030"
+      },
+      "swsh4.5sv-SV031": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV031_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV031"
+      },
+      "swsh4.5sv-SV032": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV032_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV032"
+      },
+      "swsh4.5sv-SV033": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV033_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV033"
+      },
+      "swsh4.5sv-SV034": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV034_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV034"
+      },
+      "swsh4.5sv-SV035": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV035_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV035"
+      },
+      "swsh4.5sv-SV036": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV036_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV036"
+      },
+      "swsh4.5sv-SV037": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV037_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV037"
+      },
+      "swsh4.5sv-SV038": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV038_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV038"
+      },
+      "swsh4.5sv-SV039": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV039_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV039"
+      },
+      "swsh4.5sv-SV040": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV040_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV040"
+      },
+      "swsh4.5sv-SV041": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV041_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV041"
+      },
+      "swsh4.5sv-SV042": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV042_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV042"
+      },
+      "swsh4.5sv-SV043": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV043_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV043"
+      },
+      "swsh4.5sv-SV044": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV044_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV044"
+      },
+      "swsh4.5sv-SV045": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV045_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV045"
+      },
+      "swsh4.5sv-SV046": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV046_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV046"
+      },
+      "swsh4.5sv-SV047": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV047_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV047"
+      },
+      "swsh4.5sv-SV048": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV048_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV048"
+      },
+      "swsh4.5sv-SV049": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV049_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV049"
+      },
+      "swsh4.5sv-SV050": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV050_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV050"
+      },
+      "swsh4.5sv-SV051": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV051_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV051"
+      },
+      "swsh4.5sv-SV052": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV052_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV052"
+      },
+      "swsh4.5sv-SV053": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV053_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV053"
+      },
+      "swsh4.5sv-SV054": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV054_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV054"
+      },
+      "swsh4.5sv-SV055": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV055_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV055"
+      },
+      "swsh4.5sv-SV056": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV056_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV056"
+      },
+      "swsh4.5sv-SV057": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV057_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV057"
+      },
+      "swsh4.5sv-SV058": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV058_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV058"
+      },
+      "swsh4.5sv-SV059": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV059_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV059"
+      },
+      "swsh4.5sv-SV060": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV060_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV060"
+      },
+      "swsh4.5sv-SV061": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV061_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV061"
+      },
+      "swsh4.5sv-SV062": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV062_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV062"
+      },
+      "swsh4.5sv-SV063": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV063_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV063"
+      },
+      "swsh4.5sv-SV064": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV064_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV064"
+      },
+      "swsh4.5sv-SV065": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV065_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV065"
+      },
+      "swsh4.5sv-SV066": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV066_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV066"
+      },
+      "swsh4.5sv-SV067": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV067_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV067"
+      },
+      "swsh4.5sv-SV068": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV068_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV068"
+      },
+      "swsh4.5sv-SV069": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV069_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV069"
+      },
+      "swsh4.5sv-SV070": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV070_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV070"
+      },
+      "swsh4.5sv-SV071": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV071_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV071"
+      },
+      "swsh4.5sv-SV072": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV072_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV072"
+      },
+      "swsh4.5sv-SV073": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV073_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV073"
+      },
+      "swsh4.5sv-SV074": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV074_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV074"
+      },
+      "swsh4.5sv-SV075": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV075_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV075"
+      },
+      "swsh4.5sv-SV076": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV076_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV076"
+      },
+      "swsh4.5sv-SV077": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV077_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV077"
+      },
+      "swsh4.5sv-SV078": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV078_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV078"
+      },
+      "swsh4.5sv-SV079": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV079_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV079"
+      },
+      "swsh4.5sv-SV080": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV080_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV080"
+      },
+      "swsh4.5sv-SV081": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV081_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV081"
+      },
+      "swsh4.5sv-SV082": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV082_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV082"
+      },
+      "swsh4.5sv-SV083": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV083_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV083"
+      },
+      "swsh4.5sv-SV084": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV084_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV084"
+      },
+      "swsh4.5sv-SV085": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV085_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV085"
+      },
+      "swsh4.5sv-SV086": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV086_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV086"
+      },
+      "swsh4.5sv-SV087": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV087_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV087"
+      },
+      "swsh4.5sv-SV088": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV088_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV088"
+      },
+      "swsh4.5sv-SV089": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV089_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV089"
+      },
+      "swsh4.5sv-SV090": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV090_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV090"
+      },
+      "swsh4.5sv-SV091": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV091_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV091"
+      },
+      "swsh4.5sv-SV092": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV092_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV092"
+      },
+      "swsh4.5sv-SV093": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV093_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV093"
+      },
+      "swsh4.5sv-SV094": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV094_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV094"
+      },
+      "swsh4.5sv-SV095": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV095_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV095"
+      },
+      "swsh4.5sv-SV096": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV096_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV096"
+      },
+      "swsh4.5sv-SV097": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV097_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV097"
+      },
+      "swsh4.5sv-SV098": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV098_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV098"
+      },
+      "swsh4.5sv-SV099": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV099_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV099"
+      },
+      "swsh4.5sv-SV100": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV100_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV100"
+      },
+      "swsh4.5sv-SV101": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV101_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV101"
+      },
+      "swsh4.5sv-SV102": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV102_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV102"
+      },
+      "swsh4.5sv-SV103": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV103_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV103"
+      },
+      "swsh4.5sv-SV104": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV104_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV104"
+      },
+      "swsh4.5sv-SV105": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV105_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV105"
+      },
+      "swsh4.5sv-SV106": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV106_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV106"
+      },
+      "swsh4.5sv-SV107": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV107_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV107"
+      },
+      "swsh4.5sv-SV108": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV108_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV108"
+      },
+      "swsh4.5sv-SV109": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV109_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV109"
+      },
+      "swsh4.5sv-SV110": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV110_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV110"
+      },
+      "swsh4.5sv-SV111": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV111_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV111"
+      },
+      "swsh4.5sv-SV112": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV112_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV112"
+      },
+      "swsh4.5sv-SV113": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV113_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV113"
+      },
+      "swsh4.5sv-SV114": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV114_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV114"
+      },
+      "swsh4.5sv-SV115": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV115_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV115"
+      },
+      "swsh4.5sv-SV116": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV116_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV116"
+      },
+      "swsh4.5sv-SV117": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV117_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV117"
+      },
+      "swsh4.5sv-SV118": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV118_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV118"
+      },
+      "swsh4.5sv-SV119": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV119_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV119"
+      },
+      "swsh4.5sv-SV120": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV120_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV120"
+      },
+      "swsh4.5sv-SV121": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV121_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV121"
+      },
+      "swsh4.5sv-SV122": {
+        "url": "https://images.pokemontcg.io/swsh45sv/SV122_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh45sv-SV122"
+      }
+    },
+    "2021swsh": {
+      "2021swsh-1": {
+        "url": "https://images.pokemontcg.io/mcd21/1_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd21-1"
+      },
+      "2021swsh-2": {
+        "url": "https://images.pokemontcg.io/mcd21/2_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd21-2"
+      },
+      "2021swsh-3": {
+        "url": "https://images.pokemontcg.io/mcd21/3_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd21-3"
+      },
+      "2021swsh-4": {
+        "url": "https://images.pokemontcg.io/mcd21/4_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd21-4"
+      },
+      "2021swsh-5": {
+        "url": "https://images.pokemontcg.io/mcd21/5_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd21-5"
+      },
+      "2021swsh-6": {
+        "url": "https://images.pokemontcg.io/mcd21/6_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd21-6"
+      },
+      "2021swsh-7": {
+        "url": "https://images.pokemontcg.io/mcd21/7_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd21-7"
+      },
+      "2021swsh-8": {
+        "url": "https://images.pokemontcg.io/mcd21/8_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd21-8"
+      },
+      "2021swsh-9": {
+        "url": "https://images.pokemontcg.io/mcd21/9_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd21-9"
+      },
+      "2021swsh-10": {
+        "url": "https://images.pokemontcg.io/mcd21/10_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd21-10"
+      },
+      "2021swsh-11": {
+        "url": "https://images.pokemontcg.io/mcd21/11_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd21-11"
+      },
+      "2021swsh-12": {
+        "url": "https://images.pokemontcg.io/mcd21/12_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd21-12"
+      },
+      "2021swsh-13": {
+        "url": "https://images.pokemontcg.io/mcd21/13_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd21-13"
+      },
+      "2021swsh-14": {
+        "url": "https://images.pokemontcg.io/mcd21/14_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd21-14"
+      },
+      "2021swsh-15": {
+        "url": "https://images.pokemontcg.io/mcd21/15_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd21-15"
+      },
+      "2021swsh-16": {
+        "url": "https://images.pokemontcg.io/mcd21/16_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd21-16"
+      },
+      "2021swsh-17": {
+        "url": "https://images.pokemontcg.io/mcd21/17_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd21-17"
+      },
+      "2021swsh-18": {
+        "url": "https://images.pokemontcg.io/mcd21/18_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd21-18"
+      },
+      "2021swsh-19": {
+        "url": "https://images.pokemontcg.io/mcd21/19_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd21-19"
+      },
+      "2021swsh-20": {
+        "url": "https://images.pokemontcg.io/mcd21/20_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd21-20"
+      },
+      "2021swsh-21": {
+        "url": "https://images.pokemontcg.io/mcd21/21_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd21-21"
+      },
+      "2021swsh-22": {
+        "url": "https://images.pokemontcg.io/mcd21/22_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd21-22"
+      },
+      "2021swsh-23": {
+        "url": "https://images.pokemontcg.io/mcd21/23_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd21-23"
+      },
+      "2021swsh-24": {
+        "url": "https://images.pokemontcg.io/mcd21/24_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd21-24"
+      },
+      "2021swsh-25": {
+        "url": "https://images.pokemontcg.io/mcd21/25_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd21-25"
+      }
+    },
+    "cel25": {
+      "cel25-25": {
+        "url": "https://images.pokemontcg.io/cel25/25_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "cel25-25"
+      }
+    },
+    "swsh9tg": {
+      "swsh9tg-TG01": {
+        "url": "https://images.pokemontcg.io/swsh9tg/TG01_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh9tg-TG01"
+      },
+      "swsh9tg-TG02": {
+        "url": "https://images.pokemontcg.io/swsh9tg/TG02_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh9tg-TG02"
+      },
+      "swsh9tg-TG03": {
+        "url": "https://images.pokemontcg.io/swsh9tg/TG03_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh9tg-TG03"
+      },
+      "swsh9tg-TG04": {
+        "url": "https://images.pokemontcg.io/swsh9tg/TG04_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh9tg-TG04"
+      },
+      "swsh9tg-TG05": {
+        "url": "https://images.pokemontcg.io/swsh9tg/TG05_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh9tg-TG05"
+      },
+      "swsh9tg-TG06": {
+        "url": "https://images.pokemontcg.io/swsh9tg/TG06_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh9tg-TG06"
+      },
+      "swsh9tg-TG07": {
+        "url": "https://images.pokemontcg.io/swsh9tg/TG07_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh9tg-TG07"
+      },
+      "swsh9tg-TG08": {
+        "url": "https://images.pokemontcg.io/swsh9tg/TG08_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh9tg-TG08"
+      },
+      "swsh9tg-TG09": {
+        "url": "https://images.pokemontcg.io/swsh9tg/TG09_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh9tg-TG09"
+      },
+      "swsh9tg-TG10": {
+        "url": "https://images.pokemontcg.io/swsh9tg/TG10_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh9tg-TG10"
+      },
+      "swsh9tg-TG11": {
+        "url": "https://images.pokemontcg.io/swsh9tg/TG11_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh9tg-TG11"
+      },
+      "swsh9tg-TG12": {
+        "url": "https://images.pokemontcg.io/swsh9tg/TG12_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh9tg-TG12"
+      },
+      "swsh9tg-TG13": {
+        "url": "https://images.pokemontcg.io/swsh9tg/TG13_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh9tg-TG13"
+      },
+      "swsh9tg-TG14": {
+        "url": "https://images.pokemontcg.io/swsh9tg/TG14_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh9tg-TG14"
+      },
+      "swsh9tg-TG15": {
+        "url": "https://images.pokemontcg.io/swsh9tg/TG15_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh9tg-TG15"
+      },
+      "swsh9tg-TG16": {
+        "url": "https://images.pokemontcg.io/swsh9tg/TG16_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh9tg-TG16"
+      },
+      "swsh9tg-TG17": {
+        "url": "https://images.pokemontcg.io/swsh9tg/TG17_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh9tg-TG17"
+      },
+      "swsh9tg-TG18": {
+        "url": "https://images.pokemontcg.io/swsh9tg/TG18_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh9tg-TG18"
+      },
+      "swsh9tg-TG19": {
+        "url": "https://images.pokemontcg.io/swsh9tg/TG19_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh9tg-TG19"
+      },
+      "swsh9tg-TG20": {
+        "url": "https://images.pokemontcg.io/swsh9tg/TG20_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh9tg-TG20"
+      },
+      "swsh9tg-TG21": {
+        "url": "https://images.pokemontcg.io/swsh9tg/TG21_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh9tg-TG21"
+      },
+      "swsh9tg-TG22": {
+        "url": "https://images.pokemontcg.io/swsh9tg/TG22_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh9tg-TG22"
+      },
+      "swsh9tg-TG23": {
+        "url": "https://images.pokemontcg.io/swsh9tg/TG23_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh9tg-TG23"
+      },
+      "swsh9tg-TG24": {
+        "url": "https://images.pokemontcg.io/swsh9tg/TG24_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh9tg-TG24"
+      },
+      "swsh9tg-TG25": {
+        "url": "https://images.pokemontcg.io/swsh9tg/TG25_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh9tg-TG25"
+      },
+      "swsh9tg-TG26": {
+        "url": "https://images.pokemontcg.io/swsh9tg/TG26_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh9tg-TG26"
+      },
+      "swsh9tg-TG27": {
+        "url": "https://images.pokemontcg.io/swsh9tg/TG27_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh9tg-TG27"
+      },
+      "swsh9tg-TG28": {
+        "url": "https://images.pokemontcg.io/swsh9tg/TG28_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh9tg-TG28"
+      },
+      "swsh9tg-TG29": {
+        "url": "https://images.pokemontcg.io/swsh9tg/TG29_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh9tg-TG29"
+      },
+      "swsh9tg-TG30": {
+        "url": "https://images.pokemontcg.io/swsh9tg/TG30_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh9tg-TG30"
+      }
+    },
+    "swsh10tg": {
+      "swsh10tg-TG01": {
+        "url": "https://images.pokemontcg.io/swsh10tg/TG01_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh10tg-TG01"
+      },
+      "swsh10tg-TG02": {
+        "url": "https://images.pokemontcg.io/swsh10tg/TG02_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh10tg-TG02"
+      },
+      "swsh10tg-TG03": {
+        "url": "https://images.pokemontcg.io/swsh10tg/TG03_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh10tg-TG03"
+      },
+      "swsh10tg-TG04": {
+        "url": "https://images.pokemontcg.io/swsh10tg/TG04_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh10tg-TG04"
+      },
+      "swsh10tg-TG05": {
+        "url": "https://images.pokemontcg.io/swsh10tg/TG05_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh10tg-TG05"
+      },
+      "swsh10tg-TG06": {
+        "url": "https://images.pokemontcg.io/swsh10tg/TG06_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh10tg-TG06"
+      },
+      "swsh10tg-TG07": {
+        "url": "https://images.pokemontcg.io/swsh10tg/TG07_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh10tg-TG07"
+      },
+      "swsh10tg-TG08": {
+        "url": "https://images.pokemontcg.io/swsh10tg/TG08_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh10tg-TG08"
+      },
+      "swsh10tg-TG09": {
+        "url": "https://images.pokemontcg.io/swsh10tg/TG09_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh10tg-TG09"
+      },
+      "swsh10tg-TG10": {
+        "url": "https://images.pokemontcg.io/swsh10tg/TG10_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh10tg-TG10"
+      },
+      "swsh10tg-TG11": {
+        "url": "https://images.pokemontcg.io/swsh10tg/TG11_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh10tg-TG11"
+      },
+      "swsh10tg-TG12": {
+        "url": "https://images.pokemontcg.io/swsh10tg/TG12_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh10tg-TG12"
+      },
+      "swsh10tg-TG13": {
+        "url": "https://images.pokemontcg.io/swsh10tg/TG13_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh10tg-TG13"
+      },
+      "swsh10tg-TG14": {
+        "url": "https://images.pokemontcg.io/swsh10tg/TG14_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh10tg-TG14"
+      },
+      "swsh10tg-TG15": {
+        "url": "https://images.pokemontcg.io/swsh10tg/TG15_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh10tg-TG15"
+      },
+      "swsh10tg-TG16": {
+        "url": "https://images.pokemontcg.io/swsh10tg/TG16_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh10tg-TG16"
+      },
+      "swsh10tg-TG17": {
+        "url": "https://images.pokemontcg.io/swsh10tg/TG17_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh10tg-TG17"
+      },
+      "swsh10tg-TG18": {
+        "url": "https://images.pokemontcg.io/swsh10tg/TG18_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh10tg-TG18"
+      },
+      "swsh10tg-TG19": {
+        "url": "https://images.pokemontcg.io/swsh10tg/TG19_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh10tg-TG19"
+      },
+      "swsh10tg-TG20": {
+        "url": "https://images.pokemontcg.io/swsh10tg/TG20_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh10tg-TG20"
+      },
+      "swsh10tg-TG21": {
+        "url": "https://images.pokemontcg.io/swsh10tg/TG21_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh10tg-TG21"
+      },
+      "swsh10tg-TG22": {
+        "url": "https://images.pokemontcg.io/swsh10tg/TG22_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh10tg-TG22"
+      },
+      "swsh10tg-TG23": {
+        "url": "https://images.pokemontcg.io/swsh10tg/TG23_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh10tg-TG23"
+      },
+      "swsh10tg-TG24": {
+        "url": "https://images.pokemontcg.io/swsh10tg/TG24_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh10tg-TG24"
+      },
+      "swsh10tg-TG25": {
+        "url": "https://images.pokemontcg.io/swsh10tg/TG25_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh10tg-TG25"
+      },
+      "swsh10tg-TG26": {
+        "url": "https://images.pokemontcg.io/swsh10tg/TG26_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh10tg-TG26"
+      },
+      "swsh10tg-TG27": {
+        "url": "https://images.pokemontcg.io/swsh10tg/TG27_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh10tg-TG27"
+      },
+      "swsh10tg-TG28": {
+        "url": "https://images.pokemontcg.io/swsh10tg/TG28_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh10tg-TG28"
+      },
+      "swsh10tg-TG29": {
+        "url": "https://images.pokemontcg.io/swsh10tg/TG29_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh10tg-TG29"
+      },
+      "swsh10tg-TG30": {
+        "url": "https://images.pokemontcg.io/swsh10tg/TG30_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh10tg-TG30"
+      }
+    },
+    "2022swsh": {
+      "2022swsh-1": {
+        "url": "https://images.pokemontcg.io/mcd22/1_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd22-1"
+      },
+      "2022swsh-2": {
+        "url": "https://images.pokemontcg.io/mcd22/2_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd22-2"
+      },
+      "2022swsh-3": {
+        "url": "https://images.pokemontcg.io/mcd22/3_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd22-3"
+      },
+      "2022swsh-4": {
+        "url": "https://images.pokemontcg.io/mcd22/4_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd22-4"
+      },
+      "2022swsh-5": {
+        "url": "https://images.pokemontcg.io/mcd22/5_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd22-5"
+      },
+      "2022swsh-6": {
+        "url": "https://images.pokemontcg.io/mcd22/6_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd22-6"
+      },
+      "2022swsh-7": {
+        "url": "https://images.pokemontcg.io/mcd22/7_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd22-7"
+      },
+      "2022swsh-8": {
+        "url": "https://images.pokemontcg.io/mcd22/8_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd22-8"
+      },
+      "2022swsh-9": {
+        "url": "https://images.pokemontcg.io/mcd22/9_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd22-9"
+      },
+      "2022swsh-10": {
+        "url": "https://images.pokemontcg.io/mcd22/10_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd22-10"
+      },
+      "2022swsh-11": {
+        "url": "https://images.pokemontcg.io/mcd22/11_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd22-11"
+      },
+      "2022swsh-12": {
+        "url": "https://images.pokemontcg.io/mcd22/12_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd22-12"
+      },
+      "2022swsh-13": {
+        "url": "https://images.pokemontcg.io/mcd22/13_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd22-13"
+      },
+      "2022swsh-14": {
+        "url": "https://images.pokemontcg.io/mcd22/14_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd22-14"
+      },
+      "2022swsh-15": {
+        "url": "https://images.pokemontcg.io/mcd22/15_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "mcd22-15"
+      }
+    },
+    "swsh11tg": {
+      "swsh11tg-TG01": {
+        "url": "https://images.pokemontcg.io/swsh11tg/TG01_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh11tg-TG01"
+      },
+      "swsh11tg-TG02": {
+        "url": "https://images.pokemontcg.io/swsh11tg/TG02_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh11tg-TG02"
+      },
+      "swsh11tg-TG03": {
+        "url": "https://images.pokemontcg.io/swsh11tg/TG03_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh11tg-TG03"
+      },
+      "swsh11tg-TG04": {
+        "url": "https://images.pokemontcg.io/swsh11tg/TG04_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh11tg-TG04"
+      },
+      "swsh11tg-TG05": {
+        "url": "https://images.pokemontcg.io/swsh11tg/TG05_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh11tg-TG05"
+      },
+      "swsh11tg-TG06": {
+        "url": "https://images.pokemontcg.io/swsh11tg/TG06_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh11tg-TG06"
+      },
+      "swsh11tg-TG07": {
+        "url": "https://images.pokemontcg.io/swsh11tg/TG07_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh11tg-TG07"
+      },
+      "swsh11tg-TG08": {
+        "url": "https://images.pokemontcg.io/swsh11tg/TG08_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh11tg-TG08"
+      },
+      "swsh11tg-TG09": {
+        "url": "https://images.pokemontcg.io/swsh11tg/TG09_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh11tg-TG09"
+      },
+      "swsh11tg-TG10": {
+        "url": "https://images.pokemontcg.io/swsh11tg/TG10_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh11tg-TG10"
+      },
+      "swsh11tg-TG11": {
+        "url": "https://images.pokemontcg.io/swsh11tg/TG11_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh11tg-TG11"
+      },
+      "swsh11tg-TG12": {
+        "url": "https://images.pokemontcg.io/swsh11tg/TG12_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh11tg-TG12"
+      },
+      "swsh11tg-TG13": {
+        "url": "https://images.pokemontcg.io/swsh11tg/TG13_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh11tg-TG13"
+      },
+      "swsh11tg-TG14": {
+        "url": "https://images.pokemontcg.io/swsh11tg/TG14_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh11tg-TG14"
+      },
+      "swsh11tg-TG15": {
+        "url": "https://images.pokemontcg.io/swsh11tg/TG15_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh11tg-TG15"
+      },
+      "swsh11tg-TG16": {
+        "url": "https://images.pokemontcg.io/swsh11tg/TG16_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh11tg-TG16"
+      },
+      "swsh11tg-TG17": {
+        "url": "https://images.pokemontcg.io/swsh11tg/TG17_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh11tg-TG17"
+      },
+      "swsh11tg-TG18": {
+        "url": "https://images.pokemontcg.io/swsh11tg/TG18_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh11tg-TG18"
+      },
+      "swsh11tg-TG19": {
+        "url": "https://images.pokemontcg.io/swsh11tg/TG19_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh11tg-TG19"
+      },
+      "swsh11tg-TG20": {
+        "url": "https://images.pokemontcg.io/swsh11tg/TG20_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh11tg-TG20"
+      },
+      "swsh11tg-TG21": {
+        "url": "https://images.pokemontcg.io/swsh11tg/TG21_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh11tg-TG21"
+      },
+      "swsh11tg-TG22": {
+        "url": "https://images.pokemontcg.io/swsh11tg/TG22_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh11tg-TG22"
+      },
+      "swsh11tg-TG23": {
+        "url": "https://images.pokemontcg.io/swsh11tg/TG23_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh11tg-TG23"
+      },
+      "swsh11tg-TG24": {
+        "url": "https://images.pokemontcg.io/swsh11tg/TG24_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh11tg-TG24"
+      },
+      "swsh11tg-TG25": {
+        "url": "https://images.pokemontcg.io/swsh11tg/TG25_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh11tg-TG25"
+      },
+      "swsh11tg-TG26": {
+        "url": "https://images.pokemontcg.io/swsh11tg/TG26_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh11tg-TG26"
+      },
+      "swsh11tg-TG27": {
+        "url": "https://images.pokemontcg.io/swsh11tg/TG27_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh11tg-TG27"
+      },
+      "swsh11tg-TG28": {
+        "url": "https://images.pokemontcg.io/swsh11tg/TG28_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh11tg-TG28"
+      },
+      "swsh11tg-TG29": {
+        "url": "https://images.pokemontcg.io/swsh11tg/TG29_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh11tg-TG29"
+      },
+      "swsh11tg-TG30": {
+        "url": "https://images.pokemontcg.io/swsh11tg/TG30_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh11tg-TG30"
+      }
+    },
+    "swsh12tg": {
+      "swsh12tg-TG01": {
+        "url": "https://images.pokemontcg.io/swsh12tg/TG01_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12tg-TG01"
+      },
+      "swsh12tg-TG02": {
+        "url": "https://images.pokemontcg.io/swsh12tg/TG02_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12tg-TG02"
+      },
+      "swsh12tg-TG03": {
+        "url": "https://images.pokemontcg.io/swsh12tg/TG03_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12tg-TG03"
+      },
+      "swsh12tg-TG04": {
+        "url": "https://images.pokemontcg.io/swsh12tg/TG04_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12tg-TG04"
+      },
+      "swsh12tg-TG05": {
+        "url": "https://images.pokemontcg.io/swsh12tg/TG05_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12tg-TG05"
+      },
+      "swsh12tg-TG06": {
+        "url": "https://images.pokemontcg.io/swsh12tg/TG06_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12tg-TG06"
+      },
+      "swsh12tg-TG07": {
+        "url": "https://images.pokemontcg.io/swsh12tg/TG07_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12tg-TG07"
+      },
+      "swsh12tg-TG08": {
+        "url": "https://images.pokemontcg.io/swsh12tg/TG08_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12tg-TG08"
+      },
+      "swsh12tg-TG09": {
+        "url": "https://images.pokemontcg.io/swsh12tg/TG09_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12tg-TG09"
+      },
+      "swsh12tg-TG10": {
+        "url": "https://images.pokemontcg.io/swsh12tg/TG10_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12tg-TG10"
+      },
+      "swsh12tg-TG11": {
+        "url": "https://images.pokemontcg.io/swsh12tg/TG11_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12tg-TG11"
+      },
+      "swsh12tg-TG12": {
+        "url": "https://images.pokemontcg.io/swsh12tg/TG12_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12tg-TG12"
+      },
+      "swsh12tg-TG13": {
+        "url": "https://images.pokemontcg.io/swsh12tg/TG13_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12tg-TG13"
+      },
+      "swsh12tg-TG14": {
+        "url": "https://images.pokemontcg.io/swsh12tg/TG14_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12tg-TG14"
+      },
+      "swsh12tg-TG15": {
+        "url": "https://images.pokemontcg.io/swsh12tg/TG15_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12tg-TG15"
+      },
+      "swsh12tg-TG16": {
+        "url": "https://images.pokemontcg.io/swsh12tg/TG16_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12tg-TG16"
+      },
+      "swsh12tg-TG17": {
+        "url": "https://images.pokemontcg.io/swsh12tg/TG17_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12tg-TG17"
+      },
+      "swsh12tg-TG18": {
+        "url": "https://images.pokemontcg.io/swsh12tg/TG18_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12tg-TG18"
+      },
+      "swsh12tg-TG19": {
+        "url": "https://images.pokemontcg.io/swsh12tg/TG19_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12tg-TG19"
+      },
+      "swsh12tg-TG20": {
+        "url": "https://images.pokemontcg.io/swsh12tg/TG20_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12tg-TG20"
+      },
+      "swsh12tg-TG21": {
+        "url": "https://images.pokemontcg.io/swsh12tg/TG21_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12tg-TG21"
+      },
+      "swsh12tg-TG22": {
+        "url": "https://images.pokemontcg.io/swsh12tg/TG22_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12tg-TG22"
+      },
+      "swsh12tg-TG23": {
+        "url": "https://images.pokemontcg.io/swsh12tg/TG23_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12tg-TG23"
+      },
+      "swsh12tg-TG24": {
+        "url": "https://images.pokemontcg.io/swsh12tg/TG24_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12tg-TG24"
+      },
+      "swsh12tg-TG25": {
+        "url": "https://images.pokemontcg.io/swsh12tg/TG25_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12tg-TG25"
+      },
+      "swsh12tg-TG26": {
+        "url": "https://images.pokemontcg.io/swsh12tg/TG26_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12tg-TG26"
+      },
+      "swsh12tg-TG27": {
+        "url": "https://images.pokemontcg.io/swsh12tg/TG27_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12tg-TG27"
+      },
+      "swsh12tg-TG28": {
+        "url": "https://images.pokemontcg.io/swsh12tg/TG28_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12tg-TG28"
+      },
+      "swsh12tg-TG29": {
+        "url": "https://images.pokemontcg.io/swsh12tg/TG29_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12tg-TG29"
+      },
+      "swsh12tg-TG30": {
+        "url": "https://images.pokemontcg.io/swsh12tg/TG30_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12tg-TG30"
+      }
+    },
+    "swsh12.5gg": {
+      "swsh12.5gg-GG01": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG01_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG01"
+      },
+      "swsh12.5gg-GG02": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG02_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG02"
+      },
+      "swsh12.5gg-GG03": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG03_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG03"
+      },
+      "swsh12.5gg-GG04": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG04_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG04"
+      },
+      "swsh12.5gg-GG05": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG05_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG05"
+      },
+      "swsh12.5gg-GG06": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG06_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG06"
+      },
+      "swsh12.5gg-GG07": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG07_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG07"
+      },
+      "swsh12.5gg-GG08": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG08_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG08"
+      },
+      "swsh12.5gg-GG09": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG09_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG09"
+      },
+      "swsh12.5gg-GG10": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG10_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG10"
+      },
+      "swsh12.5gg-GG11": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG11_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG11"
+      },
+      "swsh12.5gg-GG12": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG12_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG12"
+      },
+      "swsh12.5gg-GG13": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG13_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG13"
+      },
+      "swsh12.5gg-GG14": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG14_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG14"
+      },
+      "swsh12.5gg-GG15": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG15_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG15"
+      },
+      "swsh12.5gg-GG16": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG16_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG16"
+      },
+      "swsh12.5gg-GG17": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG17_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG17"
+      },
+      "swsh12.5gg-GG18": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG18_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG18"
+      },
+      "swsh12.5gg-GG19": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG19_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG19"
+      },
+      "swsh12.5gg-GG20": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG20_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG20"
+      },
+      "swsh12.5gg-GG21": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG21_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG21"
+      },
+      "swsh12.5gg-GG22": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG22_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG22"
+      },
+      "swsh12.5gg-GG23": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG23_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG23"
+      },
+      "swsh12.5gg-GG24": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG24_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG24"
+      },
+      "swsh12.5gg-GG25": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG25_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG25"
+      },
+      "swsh12.5gg-GG26": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG26_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG26"
+      },
+      "swsh12.5gg-GG27": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG27_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG27"
+      },
+      "swsh12.5gg-GG28": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG28_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG28"
+      },
+      "swsh12.5gg-GG29": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG29_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG29"
+      },
+      "swsh12.5gg-GG30": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG30_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG30"
+      },
+      "swsh12.5gg-GG31": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG31_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG31"
+      },
+      "swsh12.5gg-GG32": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG32_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG32"
+      },
+      "swsh12.5gg-GG33": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG33_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG33"
+      },
+      "swsh12.5gg-GG34": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG34_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG34"
+      },
+      "swsh12.5gg-GG35": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG35_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG35"
+      },
+      "swsh12.5gg-GG36": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG36_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG36"
+      },
+      "swsh12.5gg-GG37": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG37_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG37"
+      },
+      "swsh12.5gg-GG38": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG38_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG38"
+      },
+      "swsh12.5gg-GG39": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG39_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG39"
+      },
+      "swsh12.5gg-GG40": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG40_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG40"
+      },
+      "swsh12.5gg-GG41": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG41_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG41"
+      },
+      "swsh12.5gg-GG42": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG42_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG42"
+      },
+      "swsh12.5gg-GG43": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG43_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG43"
+      },
+      "swsh12.5gg-GG44": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG44_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG44"
+      },
+      "swsh12.5gg-GG45": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG45_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG45"
+      },
+      "swsh12.5gg-GG46": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG46_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG46"
+      },
+      "swsh12.5gg-GG47": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG47_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG47"
+      },
+      "swsh12.5gg-GG48": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG48_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG48"
+      },
+      "swsh12.5gg-GG49": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG49_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG49"
+      },
+      "swsh12.5gg-GG50": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG50_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG50"
+      },
+      "swsh12.5gg-GG51": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG51_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG51"
+      },
+      "swsh12.5gg-GG52": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG52_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG52"
+      },
+      "swsh12.5gg-GG53": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG53_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG53"
+      },
+      "swsh12.5gg-GG54": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG54_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG54"
+      },
+      "swsh12.5gg-GG55": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG55_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG55"
+      },
+      "swsh12.5gg-GG56": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG56_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG56"
+      },
+      "swsh12.5gg-GG57": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG57_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG57"
+      },
+      "swsh12.5gg-GG58": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG58_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG58"
+      },
+      "swsh12.5gg-GG59": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG59_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG59"
+      },
+      "swsh12.5gg-GG60": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG60_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG60"
+      },
+      "swsh12.5gg-GG61": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG61_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG61"
+      },
+      "swsh12.5gg-GG62": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG62_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG62"
+      },
+      "swsh12.5gg-GG63": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG63_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG63"
+      },
+      "swsh12.5gg-GG64": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG64_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG64"
+      },
+      "swsh12.5gg-GG65": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG65_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG65"
+      },
+      "swsh12.5gg-GG66": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG66_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG66"
+      },
+      "swsh12.5gg-GG67": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG67_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG67"
+      },
+      "swsh12.5gg-GG68": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG68_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG68"
+      },
+      "swsh12.5gg-GG69": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG69_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG69"
+      },
+      "swsh12.5gg-GG70": {
+        "url": "https://images.pokemontcg.io/swsh12pt5gg/GG70_hires.png",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "secondaryId": "swsh12pt5gg-GG70"
+      }
+    }
+  }
+}

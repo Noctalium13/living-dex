@@ -1,0 +1,28 @@
+name: TCG card index
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: tcg-card-index-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/build-tcg-card-index.cjs
+      - run: |
+          node -e "const d=require('./data/tcg-cards/index.json');if(!d.sets.some(s=>s.id==='base1'&&s.languages.en?.actual>0))process.exit(1);if(d.sets.length!==require('./data/tcg-sets.json').sets.length)process.exit(1)"
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/tcg-cards
+          if ! git diff --cached --quiet; then
+            git commit -m 'Generate localized TCG card indexes'
+            git push origin HEAD:phase-10
+          fi

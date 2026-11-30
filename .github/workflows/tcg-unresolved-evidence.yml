@@ -1,0 +1,29 @@
+name: TCG unresolved evidence
+on:
+  workflow_dispatch:
+  push:
+    branches: [phase-10]
+    paths:
+      - scripts/build-tcg-unresolved-evidence.cjs
+      - .github/workflows/tcg-unresolved-evidence.yml
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/reconcile-tcg-sets.cjs
+      - run: node scripts/reconcile-tcg-cards.cjs
+      - run: node scripts/build-tcg-missing-review.cjs
+      - run: node scripts/audit-tcg-conflicts.cjs
+      - run: node scripts/build-tcg-unresolved-evidence.cjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tcg-unresolved-evidence
+          path: data/tcg-unresolved-evidence.json
+          if-no-files-found: error

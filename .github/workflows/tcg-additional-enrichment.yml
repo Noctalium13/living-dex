@@ -1,0 +1,30 @@
+name: TCG additional enrichment
+on:
+  workflow_dispatch:
+  push:
+    branches: [phase-10]
+    paths:
+      - scripts/enrich-tcg-additional-sets.cjs
+      - .github/workflows/tcg-additional-enrichment.yml
+permissions:
+  contents: write
+jobs:
+  enrich:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/reconcile-tcg-sets.cjs
+      - run: node scripts/audit-tcg-additional-sets.cjs
+      - run: node scripts/enrich-tcg-additional-sets.cjs
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/tcg-additional-enrichment.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish additional TCG enrichment evidence'
+            git push origin HEAD:phase-10
+          fi

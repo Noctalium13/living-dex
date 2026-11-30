@@ -1,0 +1,29 @@
+name: TCG French image overlay
+on:
+  workflow_dispatch:
+  push:
+    branches: [phase-10]
+    paths:
+      - scripts/build-tcg-french-overlay.cjs
+      - .github/workflows/tcg-french-overlay.yml
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/audit-tcg-french-assets.cjs
+      - run: node scripts/build-tcg-french-overlay.cjs
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/tcg-french-image-overlay.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish French image candidates'
+            git push origin HEAD:phase-10
+          fi

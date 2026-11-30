@@ -1,0 +1,25 @@
+name: TCG additional sets
+on:
+  workflow_dispatch:
+  push:
+    branches: [phase-10]
+    paths:
+      - .github/workflows/tcg-additional-sets.yml
+      - scripts/audit-tcg-additional-sets.cjs
+      - data/tcg-additional-set-candidates.json
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/reconcile-tcg-sets.cjs
+      - run: node scripts/audit-tcg-additional-sets.cjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tcg-additional-set-audit
+          path: data/tcg-additional-set-audit.json

@@ -1,0 +1,1448 @@
+{
+  "version": 1,
+  "source": "https://www.pokepedia.fr/Carte_Jumbo",
+  "scope": "numbered promotional subset only; excludes standard-set and multipart cards",
+  "entries": [
+    {
+      "baseSet": "dpp",
+      "baseId": "dpp-DP24",
+      "number": "DP24",
+      "name": "Darkrai",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "dpp",
+      "baseId": "dpp-DP26",
+      "number": "DP26",
+      "name": "Dialga",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "dpp",
+      "baseId": "dpp-DP27",
+      "number": "DP27",
+      "name": "Palkia",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "dpp",
+      "baseId": "dpp-DP40",
+      "number": "DP40",
+      "name": "Regigigas",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "bwp",
+      "baseId": "bwp-BW32",
+      "number": "BW32",
+      "name": "Victini",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "bwp",
+      "baseId": "bwp-BW73",
+      "number": "BW73",
+      "name": "Darkrai",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY06",
+      "number": "XY06",
+      "name": "Yveltal",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY05",
+      "number": "XY05",
+      "name": "Xerneas",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY25",
+      "number": "XY25",
+      "name": "Crocorible EX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY35",
+      "number": "XY35",
+      "name": "M Métalosse EX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY45",
+      "number": "XY45",
+      "name": "Gallame EX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY51",
+      "number": "XY51",
+      "name": "Kyogre",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY52",
+      "number": "XY52",
+      "name": "Groudon",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY61",
+      "number": "XY61",
+      "name": "Libégon EX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY63",
+      "number": "XY63",
+      "name": "M Absol EX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY64",
+      "number": "XY64",
+      "name": "Rayquaza",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY65",
+      "number": "XY65",
+      "name": "Latios",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY66",
+      "number": "XY66",
+      "name": "Rayquaza EX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY69",
+      "number": "XY69",
+      "name": "Rayquaza EX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY70",
+      "number": "XY70",
+      "name": "Rexillius EX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY44",
+      "number": "XY44",
+      "name": "M Diancie EX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY57",
+      "number": "XY57",
+      "name": "Rapasdepic",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY67",
+      "number": "XY67",
+      "name": "Jirachi",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY86",
+      "number": "XY86",
+      "name": "M Braségali EX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY87",
+      "number": "XY87",
+      "name": "M Laggron EX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY95",
+      "number": "XY95",
+      "name": "Pikachu",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY98",
+      "number": "XY98",
+      "name": "M Ptéra EX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY102",
+      "number": "XY102",
+      "name": "Dragmara EX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY104",
+      "number": "XY104",
+      "name": "M Mysdibule EX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY121",
+      "number": "XY121",
+      "name": "Dracaufeu EX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY122",
+      "number": "XY122",
+      "name": "Tortank EX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY123",
+      "number": "XY123",
+      "name": "Florizarre EX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY124",
+      "number": "XY124",
+      "name": "Pikachu EX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY131",
+      "number": "XY131",
+      "name": "Flamajou",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY133",
+      "number": "XY133",
+      "name": "Sachanobi EX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY140",
+      "number": "XY140",
+      "name": "Lucario",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY153",
+      "number": "XY153",
+      "name": "Ho-Oh",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY156",
+      "number": "XY156",
+      "name": "Lugia",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY183",
+      "number": "XY183",
+      "name": "Mewtwo-EX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY158",
+      "number": "XY158",
+      "name": "M-Dardargnan-EX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY166",
+      "number": "XY166",
+      "name": "M-Ectoplasma-EX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY168",
+      "number": "XY168",
+      "name": "M-Carchacrok-EX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY171",
+      "number": "XY171",
+      "name": "M-Drattak-EX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY180",
+      "number": "XY180",
+      "name": "Arcanin TURBO",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY198",
+      "number": "XY198",
+      "name": "M-Camérupt-EX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "xyp",
+      "baseId": "xyp-XY200",
+      "number": "XY200",
+      "name": "M-Sharpedo-EX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM05",
+      "number": "SM05",
+      "name": "Ronflex GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM14",
+      "number": "SM14",
+      "name": "Lougaroc GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM34",
+      "number": "SM34",
+      "name": "Chelours GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM37",
+      "number": "SM37",
+      "name": "Archéduc GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM50",
+      "number": "SM50",
+      "name": "Tokorico GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM39",
+      "number": "SM39",
+      "name": "Oratoria GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM38",
+      "number": "SM38",
+      "name": "Félinferno GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM35",
+      "number": "SM35",
+      "name": "Mentali GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM36",
+      "number": "SM36",
+      "name": "Noctali GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM29",
+      "number": "SM29",
+      "name": "Mimiqui",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM26",
+      "number": "SM26",
+      "name": "Sucreine",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM60",
+      "number": "SM60",
+      "name": "Dracaufeu GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM56",
+      "number": "SM56",
+      "name": "Sucreine GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM71",
+      "number": "SM71",
+      "name": "Ékaïser GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM65",
+      "number": "SM65",
+      "name": "Raichu d’Alola",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM66",
+      "number": "SM66",
+      "name": "Cancrelove GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM69",
+      "number": "SM69",
+      "name": "Mouscoto GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM91",
+      "number": "SM91",
+      "name": "Silvallié GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM84",
+      "number": "SM84",
+      "name": "Zoroark GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM80",
+      "number": "SM80",
+      "name": "Ho-Oh GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM90",
+      "number": "SM90",
+      "name": "Raichu GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM100",
+      "number": "SM100",
+      "name": "Lucario GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM122",
+      "number": "SM122",
+      "name": "Zygarde GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM103",
+      "number": "SM103",
+      "name": "Lunala GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM104",
+      "number": "SM104",
+      "name": "Solgaleo GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM156",
+      "number": "SM156",
+      "name": "Dracolosse GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM126",
+      "number": "SM126",
+      "name": "Ultra-Necrozma GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM166",
+      "number": "SM166",
+      "name": "Magicarpe et Wailord GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM174",
+      "number": "SM174",
+      "name": "Évoli GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM175",
+      "number": "SM175",
+      "name": "Évoli GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM176",
+      "number": "SM176",
+      "name": "Évoli GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM178",
+      "number": "SM178",
+      "name": "Melmetal GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM195",
+      "number": "SM195",
+      "name": "Dracaufeu GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM196",
+      "number": "SM196",
+      "name": "Mewtwo GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM197",
+      "number": "SM197",
+      "name": "Amphinobi GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM189",
+      "number": "SM189",
+      "name": "Tortank GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM216",
+      "number": "SM216",
+      "name": "Porygon-Z GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM188",
+      "number": "SM188",
+      "name": "Kangourex GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM187",
+      "number": "SM187",
+      "name": "Ossatueur d’Alola GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM217",
+      "number": "SM217",
+      "name": "Desséliande et Noctunoir GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM232",
+      "number": "SM232",
+      "name": "Pikachu GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM201",
+      "number": "SM201",
+      "name": "Reshiram et Dracaufeu GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM230",
+      "number": "SM230",
+      "name": "Dracaufeu et Roussil GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM236",
+      "number": "SM236",
+      "name": "Sablaireau d’Alola GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM242",
+      "number": "SM242",
+      "name": "Évoli GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM240",
+      "number": "SM240",
+      "name": "Mentali et Deoxys GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM241",
+      "number": "SM241",
+      "name": "Noctali et Darkrai GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "smp",
+      "baseId": "smp-SM239",
+      "number": "SM239",
+      "name": "Mégapagos GX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH005",
+      "number": "SWSH005",
+      "name": "Miaouss VMAX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH017",
+      "number": "SWSH017",
+      "name": "Salarsen V",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH021",
+      "number": "SWSH021",
+      "name": "Polthégeist V",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH030",
+      "number": "SWSH030",
+      "name": "Pachyradjah V",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH045",
+      "number": "SWSH045",
+      "name": "Éthernatos VMAX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH043",
+      "number": "SWSH043",
+      "name": "Palarticho de Galar V",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH049",
+      "number": "SWSH049",
+      "name": "Moumouflon V",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH055",
+      "number": "SWSH055",
+      "name": "Sorcilence V",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH057",
+      "number": "SWSH057",
+      "name": "Angoliath V",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH078",
+      "number": "SWSH078",
+      "name": "Astronelle V",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH083",
+      "number": "SWSH083",
+      "name": "Alakazam V",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH061",
+      "number": "SWSH061",
+      "name": "Pikachu V",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH097",
+      "number": "SWSH097",
+      "name": "Lanssorien VMAX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH099",
+      "number": "SWSH099",
+      "name": "Nostenfer VMAX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH102",
+      "number": "SWSH102",
+      "name": "Florizarre VMAX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH103",
+      "number": "SWSH103",
+      "name": "Tortank VMAX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH107",
+      "number": "SWSH107",
+      "name": "Shifours Mille Poings V",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH111",
+      "number": "SWSH111",
+      "name": "Galopa de Galar V",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH130",
+      "number": "SWSH130",
+      "name": "Sylveroy Cavalier du Froid V",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH131",
+      "number": "SWSH131",
+      "name": "Sylveroy Cavalier d'Effroi V",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH154",
+      "number": "SWSH154",
+      "name": "Dracolosse V",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH132",
+      "number": "SWSH132",
+      "name": "Lanssorien",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH133",
+      "number": "SWSH133",
+      "name": "Dracaufeu V de Peter",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH134",
+      "number": "SWSH134",
+      "name": "Nymphali obscur V",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH176",
+      "number": "SWSH176",
+      "name": "Hoopa V",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH195",
+      "number": "SWSH195",
+      "name": "Phyllali VSTAR",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH197",
+      "number": "SWSH197",
+      "name": "Givrali VSTAR",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH180",
+      "number": "SWSH180",
+      "name": "Pyroli VMAX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH182",
+      "number": "SWSH182",
+      "name": "Aquali VMAX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH184",
+      "number": "SWSH184",
+      "name": "Voltali VMAX",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH219",
+      "number": "SWSH219",
+      "name": "Fulgudog V",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH198",
+      "number": "SWSH198",
+      "name": "Pikachu V",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH214",
+      "number": "SWSH214",
+      "name": "Lucario VSTAR",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH225",
+      "number": "SWSH225",
+      "name": "Noadkoko d'Alola V",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH252",
+      "number": "SWSH252",
+      "name": "Simiabraz V",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH295",
+      "number": "SWSH295",
+      "name": "Viridium V",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH254",
+      "number": "SWSH254",
+      "name": "Palkia Originel VSTAR",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH256",
+      "number": "SWSH256",
+      "name": "Dialga Originel VSTAR",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH265",
+      "number": "SWSH265",
+      "name": "Zeraora VSTAR",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH268",
+      "number": "SWSH268",
+      "name": "Deoxys VSTAR",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "swshp",
+      "baseId": "swshp-SWSH301",
+      "number": "SWSH301",
+      "name": "Lugia V",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "svp",
+      "baseId": "svp-004",
+      "number": "004",
+      "name": "Mimiqui-ex",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "svp",
+      "baseId": "svp-018",
+      "number": "018",
+      "name": "Motorizard-ex",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "svp",
+      "baseId": "svp-067",
+      "number": "067",
+      "name": "Rugit-Lune-ex",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "svp",
+      "baseId": "svp-068",
+      "number": "068",
+      "name": "Garde-de-Fer-ex",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "svp",
+      "baseId": "svp-078",
+      "number": "078",
+      "name": "Miascarade-ex",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "svp",
+      "baseId": "svp-081",
+      "number": "081",
+      "name": "Flâmigator-ex",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "svp",
+      "baseId": "svp-084",
+      "number": "084",
+      "name": "Palmaval-ex",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "svp",
+      "baseId": "svp-086",
+      "number": "086",
+      "name": "Dogrino-ex",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "svp",
+      "baseId": "svp-100",
+      "number": "100",
+      "name": "Tag-Tag-ex",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "svp",
+      "baseId": "svp-126",
+      "number": "126",
+      "name": "Superdofin-ex",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "svp",
+      "baseId": "svp-162",
+      "number": "162",
+      "name": "Tomberro-ex",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "svp",
+      "baseId": "svp-177",
+      "number": "177",
+      "name": "Ursaking Lune Vermeille-ex",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "svp",
+      "baseId": "svp-193",
+      "number": "193",
+      "name": "Zacian-ex de Nabil",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "svp",
+      "baseId": "svp-196",
+      "number": "196",
+      "name": "Dracaufeu-ex",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "svp",
+      "baseId": "svp-205",
+      "number": "205",
+      "name": "Mewtwo-ex de la Team Rocket",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "svp",
+      "baseId": "svp-208",
+      "number": "208",
+      "name": "Victini",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "mep",
+      "baseId": "mep-011",
+      "number": "011",
+      "name": "Méga-Latias-ex",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "mep",
+      "baseId": "mep-012",
+      "number": "012",
+      "name": "Méga-Lucario-ex",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "mep",
+      "baseId": "mep-013",
+      "number": "013",
+      "name": "Méga-Florizarre-ex",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "mep",
+      "baseId": "mep-025",
+      "number": "025",
+      "name": "Méga-Kangourex-ex",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "mep",
+      "baseId": "mep-034",
+      "number": "034",
+      "name": "Méga-Méganium-ex",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "mep",
+      "baseId": "mep-035",
+      "number": "035",
+      "name": "Méga-Roitiflam-ex",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "mep",
+      "baseId": "mep-036",
+      "number": "036",
+      "name": "Méga-Aligatueur-ex",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "mep",
+      "baseId": "mep-071",
+      "number": "071",
+      "name": "Méga-Zygarde-ex",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    },
+    {
+      "baseSet": "mep",
+      "baseId": "mep-081",
+      "number": "081",
+      "name": "Méga-Amphinobi-ex",
+      "variant": "jumbo",
+      "status": "documented-french-release",
+      "image": null
+    }
+  ],
+  "unmatched": []
+}

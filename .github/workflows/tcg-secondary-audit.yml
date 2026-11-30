@@ -1,0 +1,20 @@
+name: TCG secondary source audit
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/audit-tcg-secondary.cjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tcg-secondary-audit
+          path: data/tcg-secondary-audit.json
+          if-no-files-found: error

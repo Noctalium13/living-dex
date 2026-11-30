@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "language": "fr",
+  "sets": {
+    "svp": {
+      "svp-179": {
+        "url": "https://assets.tcgdex.net/fr/sv/svp/179/low.webp",
+        "language": "fr"
+      },
+      "svp-183": {
+        "url": "https://assets.tcgdex.net/fr/sv/svp/183/low.webp",
+        "language": "fr"
+      },
+      "svp-184": {
+        "url": "https://assets.tcgdex.net/fr/sv/svp/184/low.webp",
+        "language": "fr"
+      },
+      "svp-193": {
+        "url": "https://assets.tcgdex.net/fr/sv/svp/193/low.webp",
+        "language": "fr"
+      }
+    }
+  }
+}
