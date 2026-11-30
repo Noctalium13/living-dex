@@ -227,7 +227,7 @@ const style=document.createElement('style');style.textContent=`
 /* PokéSpheria landing: existing launchers remain the single source of navigation. */
 (()=>{
 const root=document.createElement('section');root.id='spheriaLanding';root.setAttribute('aria-label','Accueil PokéSpheria');
-root.innerHTML='<div class="spheria-hero"><h1>PokéSpheria</h1><p>Votre univers Pokémon.</p><small>By Noctalium13</small></div><div class="spheria-grid"></div>';
+root.innerHTML='<div class="spheria-hero"><h1><img class="spheria-official-logo" src="assets/pokespheria-logo.png" alt="PokéSpheria — Votre univers Pokémon. — By Noctalium13" width="1536" height="1536"></h1></div><div class="spheria-grid"></div>';
 document.body.prepend(root);
 const menu=document.querySelector('#homeMenu nav');
 const entries=[['Mon Living Dex','🔴','#dc5265',menu.querySelector('.home-current')],['Cartes Pokémon','🃏','#60a5fa',[...menu.querySelectorAll('button')].find(b=>b.textContent.trim()==='Cartes Pokémon')],['Explorateur de lieux','🗺️','#34d399',document.getElementById('exploreOpen')],['Encyclopédie des objets','🎒','#e8b923',document.getElementById('itemsOpen')],['Jeux et consoles Pokémon','🎮','#a78bfa',document.getElementById('physicalOpen')]];
@@ -239,7 +239,7 @@ const style=document.createElement('style');style.textContent=`
 #spheriaLanding{display:none;max-width:760px;margin:auto;padding:24px 16px;min-height:100dvh;color:#fff;background:radial-gradient(ellipse at top,#243d70,#08152f 65%)}
 body.spheria-home #spheriaLanding{display:block}
 body.spheria-home #homeHeader,body.spheria-home>main,body.spheria-home>footer{display:none!important}
-.spheria-hero{text-align:center;padding:36px 0;color:#e8c66c}.spheria-hero h1{font-size:clamp(32px,8vw,52px)}.spheria-hero p{color:#fff}.spheria-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:20px 0}.spheria-grid button{min-height:100px;background:#142644;color:white;border:2px solid var(--module-color);border-radius:16px}
+.spheria-hero{text-align:center;padding:12px 0;color:#e8c66c}.spheria-official-logo{display:block;width:min(100%,360px);height:auto;margin:auto;border-radius:20px}.spheria-hero h1{font-size:clamp(32px,8vw,52px)}.spheria-hero p{color:#fff}.spheria-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:20px 0}.spheria-grid button{min-height:100px;background:#142644;color:white;border:2px solid var(--module-color);border-radius:16px}
 #exploreDialog{--accent:#34d399}#itemsDialog{--accent:#e8b923}#physicalDialog{--accent:#a78bfa}.tcg-view,#pocketDialog{--accent:#60a5fa}.tcg-head{border-bottom:3px solid var(--accent)}
 `;document.head.append(style);
 })();
