@@ -29,8 +29,12 @@
       "name": "Bulbizarre",
       "source": "https://www.pokecardex.com/carte/19621",
       "level": "localized-catalog-listing",
-      "status": "review-required",
-      "image": null
+      "status": "localized-listing-found",
+      "image": null,
+      "additionalSources": [
+        "https://kotapo.fr/search?setName=Promo+SWSH"
+      ],
+      "note": "French-labelled catalog listing; printed language still requires independent confirmation."
     },
     {
       "set": "swshp",
@@ -39,8 +43,12 @@
       "name": "Arcanin",
       "source": "https://www.pokecardex.com/forums/viewtopic.php?p=523902",
       "level": "community-checklist",
-      "status": "review-required",
-      "image": null
+      "status": "localized-listing-found",
+      "image": null,
+      "additionalSources": [
+        "https://kotapo.fr/search?setName=Promo+SWSH"
+      ],
+      "note": "French-labelled catalog listing; printed language still requires independent confirmation."
     },
     {
       "set": "swshp",
@@ -49,7 +57,21 @@
       "name": "Amphinobi",
       "source": "https://www.pokecardex.com/forums/viewtopic.php?p=523902",
       "level": "community-checklist",
-      "status": "review-required",
+      "status": "localized-listing-found",
+      "image": null,
+      "additionalSources": [
+        "https://kotapo.fr/search?setName=Promo+SWSH"
+      ],
+      "note": "French-labelled catalog listing; printed language still requires independent confirmation."
+    },
+    {
+      "set": "swshp",
+      "id": "swshp-SWSH074",
+      "number": "SWSH074",
+      "name": "Special Delivery Pikachu",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Special_Delivery_Pikachu_(SWSH_Promo_74)",
+      "status": "regional-distribution-evidence",
+      "note": "Canadian Pokémon Center launch; no French printing established.",
       "image": null
     }
   ]
