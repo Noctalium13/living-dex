@@ -4,7 +4,9 @@
     "physicalCandidates": 409,
     "pocket": 15,
     "review": 0,
-    "liveVerified": 0
+    "liveVerified": 0,
+    "liveCandidates": 49,
+    "liveExcluded": 32
   },
   "collectionNamespaces": [
     "physical",
@@ -14,13 +16,13 @@
   "entries": {
     "2011bw": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "excluded",
+      "evidence": "official-migration-exclusions"
     },
     "2012bw": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "excluded",
+      "evidence": "official-migration-exclusions"
     },
     "2013bw": {
       "collection": "physical-candidate",
@@ -29,28 +31,28 @@
     },
     "2014xy": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "excluded",
+      "evidence": "official-migration-exclusions"
     },
     "2015xy": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "excluded",
+      "evidence": "official-migration-exclusions"
     },
     "2016xy": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "excluded",
+      "evidence": "official-migration-exclusions"
     },
     "2017sm": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "excluded",
+      "evidence": "official-migration-exclusions"
     },
     "2018sm": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "excluded",
+      "evidence": "official-migration-exclusions"
     },
     "2018sm-fr": {
       "collection": "physical-candidate",
@@ -59,8 +61,8 @@
     },
     "2019sm": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "excluded",
+      "evidence": "official-migration-exclusions"
     },
     "2019sm-fr": {
       "collection": "physical-candidate",
@@ -69,23 +71,23 @@
     },
     "2021swsh": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "excluded",
+      "evidence": "official-migration-exclusions"
     },
     "2022swsh": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "excluded",
+      "evidence": "official-migration-exclusions"
     },
     "2023sv": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "excluded",
+      "evidence": "official-migration-exclusions"
     },
     "2024sv": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "excluded",
+      "evidence": "official-migration-exclusions"
     },
     "30th": {
       "collection": "physical-candidate",
@@ -229,18 +231,18 @@
     },
     "bw1": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "bw10": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "bw11": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "BW1a": {
       "collection": "physical-candidate",
@@ -254,8 +256,8 @@
     },
     "bw2": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "BW2": {
       "collection": "physical-candidate",
@@ -264,8 +266,8 @@
     },
     "bw3": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "BW3a": {
       "collection": "physical-candidate",
@@ -279,8 +281,8 @@
     },
     "bw4": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "BW4": {
       "collection": "physical-candidate",
@@ -289,8 +291,8 @@
     },
     "bw5": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "BW5a": {
       "collection": "physical-candidate",
@@ -304,8 +306,8 @@
     },
     "bw6": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "BW6a": {
       "collection": "physical-candidate",
@@ -319,8 +321,8 @@
     },
     "bw7": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "BW7": {
       "collection": "physical-candidate",
@@ -329,8 +331,8 @@
     },
     "bw8": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "BW8a": {
       "collection": "physical-candidate",
@@ -344,8 +346,8 @@
     },
     "bw9": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "BW9": {
       "collection": "physical-candidate",
@@ -369,8 +371,8 @@
     },
     "col1": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "excluded",
+      "evidence": "official-migration-exclusions"
     },
     "CP1": {
       "collection": "physical-candidate",
@@ -694,23 +696,23 @@
     },
     "hgss1": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "excluded",
+      "evidence": "official-migration-exclusions"
     },
     "hgss2": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "excluded",
+      "evidence": "official-migration-exclusions"
     },
     "hgss3": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "excluded",
+      "evidence": "official-migration-exclusions"
     },
     "hgss4": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "excluded",
+      "evidence": "official-migration-exclusions"
     },
     "hgssp": {
       "collection": "physical-candidate",
@@ -1219,8 +1221,8 @@
     },
     "sm1": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "SM1+": {
       "collection": "physical-candidate",
@@ -1229,8 +1231,8 @@
     },
     "sm10": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "SM10": {
       "collection": "physical-candidate",
@@ -1249,8 +1251,8 @@
     },
     "sm11": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "SM11": {
       "collection": "physical-candidate",
@@ -1259,8 +1261,8 @@
     },
     "sm115": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "SM11a": {
       "collection": "physical-candidate",
@@ -1274,8 +1276,8 @@
     },
     "sm12": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "SM12": {
       "collection": "physical-candidate",
@@ -1304,8 +1306,8 @@
     },
     "sm2": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "sm2+": {
       "collection": "physical-candidate",
@@ -1329,8 +1331,8 @@
     },
     "sm3": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "sm3.5": {
       "collection": "physical-candidate",
@@ -1359,8 +1361,8 @@
     },
     "sm4": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "SM4+": {
       "collection": "physical-candidate",
@@ -1384,8 +1386,8 @@
     },
     "sm5": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "SM5+": {
       "collection": "physical-candidate",
@@ -1409,8 +1411,8 @@
     },
     "sm6": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "SM6": {
       "collection": "physical-candidate",
@@ -1429,8 +1431,8 @@
     },
     "sm7": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "SM7": {
       "collection": "physical-candidate",
@@ -1454,8 +1456,8 @@
     },
     "sm8": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "SM8": {
       "collection": "physical-candidate",
@@ -1474,8 +1476,8 @@
     },
     "sm9": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "SM9": {
       "collection": "physical-candidate",
@@ -1749,13 +1751,13 @@
     },
     "swsh1": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "swsh10": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "swsh10.5": {
       "collection": "physical-candidate",
@@ -1769,8 +1771,8 @@
     },
     "swsh11": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "swsh11tg": {
       "collection": "physical-candidate",
@@ -1779,8 +1781,8 @@
     },
     "swsh12": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "swsh12.5": {
       "collection": "physical-candidate",
@@ -1799,13 +1801,13 @@
     },
     "swsh2": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "swsh3": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "swsh3.5": {
       "collection": "physical-candidate",
@@ -1814,8 +1816,8 @@
     },
     "swsh4": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "swsh4.5": {
       "collection": "physical-candidate",
@@ -1829,28 +1831,28 @@
     },
     "swsh5": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "swsh6": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "swsh7": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "swsh8": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "swsh9": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "swsh9tg": {
       "collection": "physical-candidate",
@@ -1984,18 +1986,18 @@
     },
     "xy0": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "xy1": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "xy10": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "XY10": {
       "collection": "physical-candidate",
@@ -2004,8 +2006,8 @@
     },
     "xy11": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "XY11a": {
       "collection": "physical-candidate",
@@ -2019,8 +2021,8 @@
     },
     "xy12": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "XY1a": {
       "collection": "physical-candidate",
@@ -2034,8 +2036,8 @@
     },
     "xy2": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "XY2": {
       "collection": "physical-candidate",
@@ -2044,8 +2046,8 @@
     },
     "xy3": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "XY3": {
       "collection": "physical-candidate",
@@ -2054,8 +2056,8 @@
     },
     "xy4": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "XY4": {
       "collection": "physical-candidate",
@@ -2064,8 +2066,8 @@
     },
     "xy5": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "XY5a": {
       "collection": "physical-candidate",
@@ -2079,8 +2081,8 @@
     },
     "xy6": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "XY6": {
       "collection": "physical-candidate",
@@ -2089,8 +2091,8 @@
     },
     "xy7": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "XY7": {
       "collection": "physical-candidate",
@@ -2099,8 +2101,8 @@
     },
     "xy8": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "XY8a": {
       "collection": "physical-candidate",
@@ -2114,8 +2116,8 @@
     },
     "xy9": {
       "collection": "physical-candidate",
-      "liveEligibility": "unknown",
-      "evidence": "catalog-classification-pending-review"
+      "liveEligibility": "candidate",
+      "evidence": "official-series-migration-policy; individual digital cards pending verification"
     },
     "XY9": {
       "collection": "physical-candidate",
