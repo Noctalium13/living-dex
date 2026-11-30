@@ -777,7 +777,7 @@
         "fr": {
           "expected": 241,
           "actual": 241,
-          "missingImages": 241,
+          "missingImages": 0,
           "status": "matched"
         }
       }
@@ -8331,7 +8331,7 @@
         "fr": {
           "expected": 225,
           "actual": 220,
-          "missingImages": 32,
+          "missingImages": 28,
           "status": "incomplete"
         },
         "de": {
