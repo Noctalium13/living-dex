@@ -1,0 +1,701 @@
+{
+  "version": 1,
+  "language": "en",
+  "status": "candidate",
+  "count": 77,
+  "entries": [
+    {
+      "primarySet": "base4",
+      "primaryId": "base4-102",
+      "secondarySet": "base4",
+      "secondaryId": "base4-102",
+      "primaryName": "Impostor Professor Oak",
+      "secondaryName": "Imposter Professor Oak",
+      "number": "102"
+    },
+    {
+      "primarySet": "neo4",
+      "primaryId": "neo4-96",
+      "secondarySet": "neo4",
+      "secondaryId": "neo4-96",
+      "primaryName": "Thought Wave Machine (Rocket's Secret Machine)",
+      "secondaryName": "Thought Wave Machine",
+      "number": "96"
+    },
+    {
+      "primarySet": "ex11",
+      "primaryId": "ex11-111",
+      "secondarySet": "ex11",
+      "secondaryId": "ex11-111",
+      "primaryName": "Groudon Star",
+      "secondaryName": "Groudon ★",
+      "number": "111"
+    },
+    {
+      "primarySet": "ex11",
+      "primaryId": "ex11-112",
+      "secondarySet": "ex11",
+      "secondaryId": "ex11-112",
+      "primaryName": "Kyogre Star",
+      "secondaryName": "Kyogre ★",
+      "number": "112"
+    },
+    {
+      "primarySet": "ex11",
+      "primaryId": "ex11-113",
+      "secondarySet": "ex11",
+      "secondaryId": "ex11-113",
+      "primaryName": "Metagross Star",
+      "secondaryName": "Metagross ★",
+      "number": "113"
+    },
+    {
+      "primarySet": "ex13",
+      "primaryId": "ex13-103",
+      "secondarySet": "ex13",
+      "secondaryId": "ex13-103",
+      "primaryName": "Mewtwo Star",
+      "secondaryName": "Mewtwo ★",
+      "number": "103"
+    },
+    {
+      "primarySet": "ex13",
+      "primaryId": "ex13-104",
+      "secondarySet": "ex13",
+      "secondaryId": "ex13-104",
+      "primaryName": "Pikachu Star",
+      "secondaryName": "Pikachu ★",
+      "number": "104"
+    },
+    {
+      "primarySet": "dp1",
+      "primaryId": "dp1-120",
+      "secondarySet": "dp1",
+      "secondaryId": "dp1-120",
+      "primaryName": "Empoleon",
+      "secondaryName": "Empoleon LV.X",
+      "number": "120"
+    },
+    {
+      "primarySet": "dp1",
+      "primaryId": "dp1-121",
+      "secondarySet": "dp1",
+      "secondaryId": "dp1-121",
+      "primaryName": "Infernape",
+      "secondaryName": "Infernape LV.X",
+      "number": "121"
+    },
+    {
+      "primarySet": "dp1",
+      "primaryId": "dp1-122",
+      "secondarySet": "dp1",
+      "secondaryId": "dp1-122",
+      "primaryName": "Torterra",
+      "secondaryName": "Torterra LV.X",
+      "number": "122"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP09",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP09",
+      "primaryName": "Torterra",
+      "secondaryName": "Torterra LV.X",
+      "number": "DP09"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP10",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP10",
+      "primaryName": "Infernape",
+      "secondaryName": "Infernape LV.X",
+      "number": "DP10"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP11",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP11",
+      "primaryName": "Empoleon",
+      "secondaryName": "Empoleon LV.X",
+      "number": "DP11"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP12",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP12",
+      "primaryName": "Lucario",
+      "secondaryName": "Lucario LV.X",
+      "number": "DP12"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP17",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP17",
+      "primaryName": "Dialga",
+      "secondaryName": "Dialga LV.X",
+      "number": "DP17"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP18",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP18",
+      "primaryName": "Palkia",
+      "secondaryName": "Palkia LV.X",
+      "number": "DP18"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP19",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP19",
+      "primaryName": "Darkrai",
+      "secondaryName": "Darkrai LV.X",
+      "number": "DP19"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP28",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP28",
+      "primaryName": "Mewtwo",
+      "secondaryName": "Mewtwo LV.X",
+      "number": "DP28"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP29",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP29",
+      "primaryName": "Rhyperior",
+      "secondaryName": "Rhyperior LV.X",
+      "number": "DP29"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP30",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP30",
+      "primaryName": "Regigigas",
+      "secondaryName": "Regigigas LV.X",
+      "number": "DP30"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP31",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP31",
+      "primaryName": "Heatran",
+      "secondaryName": "Heatran LV.X",
+      "number": "DP31"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP37",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP37",
+      "primaryName": "Dialga",
+      "secondaryName": "Dialga LV.X",
+      "number": "DP37"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP38",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP38",
+      "primaryName": "Giratina",
+      "secondaryName": "Giratina LV.X",
+      "number": "DP38"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP39",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP39",
+      "primaryName": "Shaymin",
+      "secondaryName": "Shaymin LV.X",
+      "number": "DP39"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP45",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP45",
+      "primaryName": "Charizard G",
+      "secondaryName": "Charizard G LV.X",
+      "number": "DP45"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP46",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP46",
+      "primaryName": "Garchomp C",
+      "secondaryName": "Garchomp C LV.X",
+      "number": "DP46"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP47",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP47",
+      "primaryName": "Rayquaza C",
+      "secondaryName": "Rayquaza C LV.X",
+      "number": "DP47"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP53",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP53",
+      "primaryName": "Arceus",
+      "secondaryName": "Arceus LV.X",
+      "number": "DP53"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP56",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP56",
+      "primaryName": "Arceus",
+      "secondaryName": "Arceus LV.X",
+      "number": "DP56"
+    },
+    {
+      "primarySet": "dp2",
+      "primaryId": "dp2-121",
+      "secondarySet": "dp2",
+      "secondaryId": "dp2-121",
+      "primaryName": "Electivire",
+      "secondaryName": "Electivire LV.X",
+      "number": "121"
+    },
+    {
+      "primarySet": "dp2",
+      "primaryId": "dp2-122",
+      "secondarySet": "dp2",
+      "secondaryId": "dp2-122",
+      "primaryName": "Lucario",
+      "secondaryName": "Lucario LV.X",
+      "number": "122"
+    },
+    {
+      "primarySet": "dp2",
+      "primaryId": "dp2-123",
+      "secondarySet": "dp2",
+      "secondaryId": "dp2-123",
+      "primaryName": "Magmortar",
+      "secondaryName": "Magmortar LV.X",
+      "number": "123"
+    },
+    {
+      "primarySet": "dp3",
+      "primaryId": "dp3-131",
+      "secondarySet": "dp3",
+      "secondaryId": "dp3-131",
+      "primaryName": "Gardevoir",
+      "secondaryName": "Gardevoir LV.X",
+      "number": "131"
+    },
+    {
+      "primarySet": "dp3",
+      "primaryId": "dp3-132",
+      "secondarySet": "dp3",
+      "secondaryId": "dp3-132",
+      "primaryName": "Honchkrow",
+      "secondaryName": "Honchkrow LV.X",
+      "number": "132"
+    },
+    {
+      "primarySet": "dp4",
+      "primaryId": "dp4-103",
+      "secondarySet": "dp4",
+      "secondaryId": "dp4-103",
+      "primaryName": "Cresselia",
+      "secondaryName": "Cresselia LV.X",
+      "number": "103"
+    },
+    {
+      "primarySet": "dp4",
+      "primaryId": "dp4-104",
+      "secondarySet": "dp4",
+      "secondaryId": "dp4-104",
+      "primaryName": "Darkrai",
+      "secondaryName": "Darkrai LV.X",
+      "number": "104"
+    },
+    {
+      "primarySet": "dp4",
+      "primaryId": "dp4-105",
+      "secondarySet": "dp4",
+      "secondaryId": "dp4-105",
+      "primaryName": "Dialga",
+      "secondaryName": "Dialga LV.X",
+      "number": "105"
+    },
+    {
+      "primarySet": "dp4",
+      "primaryId": "dp4-106",
+      "secondarySet": "dp4",
+      "secondaryId": "dp4-106",
+      "primaryName": "Palkia",
+      "secondaryName": "Palkia LV.X",
+      "number": "106"
+    },
+    {
+      "primarySet": "dp5",
+      "primaryId": "dp5-97",
+      "secondarySet": "dp5",
+      "secondaryId": "dp5-97",
+      "primaryName": "Garchomp",
+      "secondaryName": "Garchomp LV.X",
+      "number": "97"
+    },
+    {
+      "primarySet": "dp5",
+      "primaryId": "dp5-98",
+      "secondarySet": "dp5",
+      "secondaryId": "dp5-98",
+      "primaryName": "Glaceon",
+      "secondaryName": "Glaceon LV.X",
+      "number": "98"
+    },
+    {
+      "primarySet": "dp5",
+      "primaryId": "dp5-99",
+      "secondarySet": "dp5",
+      "secondaryId": "dp5-99",
+      "primaryName": "Leafeon",
+      "secondaryName": "Leafeon LV.X",
+      "number": "99"
+    },
+    {
+      "primarySet": "dp5",
+      "primaryId": "dp5-100",
+      "secondarySet": "dp5",
+      "secondaryId": "dp5-100",
+      "primaryName": "Porygon-Z",
+      "secondaryName": "Porygon-Z LV.X",
+      "number": "100"
+    },
+    {
+      "primarySet": "dp6",
+      "primaryId": "dp6-140",
+      "secondarySet": "dp6",
+      "secondaryId": "dp6-140",
+      "primaryName": "Azelf",
+      "secondaryName": "Azelf LV.X",
+      "number": "140"
+    },
+    {
+      "primarySet": "dp6",
+      "primaryId": "dp6-141",
+      "secondarySet": "dp6",
+      "secondaryId": "dp6-141",
+      "primaryName": "Gliscor",
+      "secondaryName": "Gliscor LV.X",
+      "number": "141"
+    },
+    {
+      "primarySet": "dp6",
+      "primaryId": "dp6-142",
+      "secondarySet": "dp6",
+      "secondaryId": "dp6-142",
+      "primaryName": "Magnezone",
+      "secondaryName": "Magnezone LV.X",
+      "number": "142"
+    },
+    {
+      "primarySet": "dp6",
+      "primaryId": "dp6-143",
+      "secondarySet": "dp6",
+      "secondaryId": "dp6-143",
+      "primaryName": "Mesprit",
+      "secondaryName": "Mesprit LV.X",
+      "number": "143"
+    },
+    {
+      "primarySet": "dp6",
+      "primaryId": "dp6-144",
+      "secondarySet": "dp6",
+      "secondaryId": "dp6-144",
+      "primaryName": "Mewtwo",
+      "secondaryName": "Mewtwo LV.X",
+      "number": "144"
+    },
+    {
+      "primarySet": "dp6",
+      "primaryId": "dp6-145",
+      "secondarySet": "dp6",
+      "secondaryId": "dp6-145",
+      "primaryName": "Rhyperior",
+      "secondaryName": "Rhyperior LV.X",
+      "number": "145"
+    },
+    {
+      "primarySet": "dp6",
+      "primaryId": "dp6-146",
+      "secondarySet": "dp6",
+      "secondaryId": "dp6-146",
+      "primaryName": "Uxie",
+      "secondaryName": "Uxie LV.X",
+      "number": "146"
+    },
+    {
+      "primarySet": "dp7",
+      "primaryId": "dp7-96",
+      "secondarySet": "dp7",
+      "secondaryId": "dp7-96",
+      "primaryName": "Dusknoir",
+      "secondaryName": "Dusknoir LV.X",
+      "number": "96"
+    },
+    {
+      "primarySet": "dp7",
+      "primaryId": "dp7-97",
+      "secondarySet": "dp7",
+      "secondaryId": "dp7-97",
+      "primaryName": "Heatran",
+      "secondaryName": "Heatran LV.X",
+      "number": "97"
+    },
+    {
+      "primarySet": "dp7",
+      "primaryId": "dp7-98",
+      "secondarySet": "dp7",
+      "secondaryId": "dp7-98",
+      "primaryName": "Machamp",
+      "secondaryName": "Machamp LV.X",
+      "number": "98"
+    },
+    {
+      "primarySet": "dp7",
+      "primaryId": "dp7-99",
+      "secondarySet": "dp7",
+      "secondaryId": "dp7-99",
+      "primaryName": "Raichu",
+      "secondaryName": "Raichu LV.X",
+      "number": "99"
+    },
+    {
+      "primarySet": "dp7",
+      "primaryId": "dp7-100",
+      "secondarySet": "dp7",
+      "secondaryId": "dp7-100",
+      "primaryName": "Regigigas",
+      "secondaryName": "Regigigas LV.X",
+      "number": "100"
+    },
+    {
+      "primarySet": "swsh2",
+      "primaryId": "swsh2-154",
+      "secondarySet": "swsh2",
+      "secondaryId": "swsh2-154",
+      "primaryName": "Boss's Orders (Giovanni)",
+      "secondaryName": "Boss's Orders",
+      "number": "154"
+    },
+    {
+      "primarySet": "swsh2",
+      "primaryId": "swsh2-189",
+      "secondarySet": "swsh2",
+      "secondaryId": "swsh2-189",
+      "primaryName": "Boss's Orders (Giovanni)",
+      "secondaryName": "Boss's Orders",
+      "number": "189"
+    },
+    {
+      "primarySet": "swsh2",
+      "primaryId": "swsh2-200",
+      "secondarySet": "swsh2",
+      "secondaryId": "swsh2-200",
+      "primaryName": "Boss's Orders (Giovanni)",
+      "secondaryName": "Boss's Orders",
+      "number": "200"
+    },
+    {
+      "primarySet": "swsh4.5",
+      "primaryId": "swsh4.5-58",
+      "secondarySet": "swsh45",
+      "secondaryId": "swsh45-58",
+      "primaryName": "Boss's Orders (Lysandre)",
+      "secondaryName": "Boss's Orders",
+      "number": "58"
+    },
+    {
+      "primarySet": "swsh4.5",
+      "primaryId": "swsh4.5-60",
+      "secondarySet": "swsh45",
+      "secondaryId": "swsh45-60",
+      "primaryName": "Professor's Research (Professor Juniper)",
+      "secondaryName": "Professor's Research",
+      "number": "60"
+    },
+    {
+      "primarySet": "sv01",
+      "primaryId": "sv01-189",
+      "secondarySet": "sv1",
+      "secondaryId": "sv1-189",
+      "primaryName": "Professor's Research",
+      "secondaryName": "Professor's Research (Professor Sada)",
+      "number": "189"
+    },
+    {
+      "primarySet": "sv01",
+      "primaryId": "sv01-190",
+      "secondarySet": "sv1",
+      "secondaryId": "sv1-190",
+      "primaryName": "Professor's Research",
+      "secondaryName": "Professor's Research (Professor Turo)",
+      "number": "190"
+    },
+    {
+      "primarySet": "sv01",
+      "primaryId": "sv01-240",
+      "secondarySet": "sv1",
+      "secondaryId": "sv1-240",
+      "primaryName": "Professor's Research",
+      "secondaryName": "Professor's Research (Professor Sada)",
+      "number": "240"
+    },
+    {
+      "primarySet": "sv01",
+      "primaryId": "sv01-241",
+      "secondarySet": "sv1",
+      "secondaryId": "sv1-241",
+      "primaryName": "Professor's Research",
+      "secondaryName": "Professor's Research (Professor Turo)",
+      "number": "241"
+    },
+    {
+      "primarySet": "sv02",
+      "primaryId": "sv02-172",
+      "secondarySet": "sv2",
+      "secondaryId": "sv2-172",
+      "primaryName": "Boss's Orders",
+      "secondaryName": "Boss's Orders (Ghetsis)",
+      "number": "172"
+    },
+    {
+      "primarySet": "sv02",
+      "primaryId": "sv02-248",
+      "secondarySet": "sv2",
+      "secondaryId": "sv2-248",
+      "primaryName": "Boss's Orders",
+      "secondaryName": "Boss's Orders (Ghetsis)",
+      "number": "248"
+    },
+    {
+      "primarySet": "sv02",
+      "primaryId": "sv02-265",
+      "secondarySet": "sv2",
+      "secondaryId": "sv2-265",
+      "primaryName": "Boss's Orders",
+      "secondaryName": "Boss's Orders (Ghetsis)",
+      "number": "265"
+    },
+    {
+      "primarySet": "ecard3",
+      "primaryId": "ecard3-H01",
+      "secondarySet": "ecard3",
+      "secondaryId": "ecard3-H1",
+      "primaryName": "Alakazam",
+      "secondaryName": "Alakazam",
+      "number": "H1"
+    },
+    {
+      "primarySet": "ecard3",
+      "primaryId": "ecard3-H02",
+      "secondarySet": "ecard3",
+      "secondaryId": "ecard3-H2",
+      "primaryName": "Arcanine",
+      "secondaryName": "Arcanine",
+      "number": "H2"
+    },
+    {
+      "primarySet": "ecard3",
+      "primaryId": "ecard3-H03",
+      "secondarySet": "ecard3",
+      "secondaryId": "ecard3-H3",
+      "primaryName": "Articuno",
+      "secondaryName": "Articuno",
+      "number": "H3"
+    },
+    {
+      "primarySet": "ecard3",
+      "primaryId": "ecard3-H04",
+      "secondarySet": "ecard3",
+      "secondaryId": "ecard3-H4",
+      "primaryName": "Beedrill",
+      "secondaryName": "Beedrill",
+      "number": "H4"
+    },
+    {
+      "primarySet": "ecard3",
+      "primaryId": "ecard3-H05",
+      "secondarySet": "ecard3",
+      "secondaryId": "ecard3-H5",
+      "primaryName": "Crobat",
+      "secondaryName": "Crobat",
+      "number": "H5"
+    },
+    {
+      "primarySet": "ecard3",
+      "primaryId": "ecard3-H06",
+      "secondarySet": "ecard3",
+      "secondaryId": "ecard3-H6",
+      "primaryName": "Dewgong",
+      "secondaryName": "Dewgong",
+      "number": "H6"
+    },
+    {
+      "primarySet": "ecard3",
+      "primaryId": "ecard3-H07",
+      "secondarySet": "ecard3",
+      "secondaryId": "ecard3-H7",
+      "primaryName": "Flareon",
+      "secondaryName": "Flareon",
+      "number": "H7"
+    },
+    {
+      "primarySet": "ecard3",
+      "primaryId": "ecard3-H08",
+      "secondarySet": "ecard3",
+      "secondaryId": "ecard3-H8",
+      "primaryName": "Forretress",
+      "secondaryName": "Forretress",
+      "number": "H8"
+    },
+    {
+      "primarySet": "ecard3",
+      "primaryId": "ecard3-H09",
+      "secondarySet": "ecard3",
+      "secondaryId": "ecard3-H9",
+      "primaryName": "Gengar",
+      "secondaryName": "Gengar",
+      "number": "H9"
+    },
+    {
+      "primarySet": "bwp",
+      "primaryId": "bwp-BW04",
+      "secondarySet": "bwp",
+      "secondaryId": "bwp-BW004",
+      "primaryName": "Reshiram",
+      "secondaryName": "Reshiram",
+      "number": "BW004"
+    },
+    {
+      "primarySet": "bwp",
+      "primaryId": "bwp-BW05",
+      "secondarySet": "bwp",
+      "secondaryId": "bwp-BW005",
+      "primaryName": "Zekrom",
+      "secondaryName": "Zekrom",
+      "number": "BW005"
+    }
+  ]
+}
