@@ -1,12 +1,6 @@
 name: TCG card index
 on:
   workflow_dispatch:
-  push:
-    branches: [phase-10]
-    paths:
-      - scripts/build-tcg-card-index.cjs
-      - .github/workflows/tcg-card-index.yml
-      - data/tcg-sets.json
 permissions:
   contents: write
 concurrency:

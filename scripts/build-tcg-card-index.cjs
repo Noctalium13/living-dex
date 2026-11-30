@@ -1,6 +1,7 @@
 const fs=require('node:fs/promises');
 const catalog=require('../data/tcg-sets.json');
 const root='data/tcg-cards';
+const {recoverPocketFrench}=require('./recover-pocket-french.cjs');
 async function fetchSet(id,lang){
  const url='https://api.tcgdex.net/v2/'+lang+'/sets/'+encodeURIComponent(id);
  for(let attempt=0;attempt<3;attempt++){
@@ -23,6 +24,7 @@ async function fetchSet(id,lang){
      languages[lang]={expected,actual:cards.length,missingImages:cards.filter(c=>!c.image).length,status:expected===null?'unverified':expected===cards.length&&rows.length===cards.length?'matched':'incomplete',cards};
     }catch(e){languages[lang]={status:'unavailable',error:e.message,cards:[]};}
    }
+   if(['B1a','B2'].includes(set.id))recoverPocketFrench(set.id,languages,JSON.parse(await fs.readFile('data/tcg-pocket-fr-'+set.id+'-review.json','utf8')));
    const path=root+'/set-'+Buffer.from(set.id,'utf8').toString('hex')+'.json';
    await fs.writeFile(path,JSON.stringify({id:set.id,languages})+'\n');
    return {id:set.id,path,languages:Object.fromEntries(Object.entries(languages).map(([l,{cards,...m}])=>[l,m]))};

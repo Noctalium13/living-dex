@@ -17,6 +17,7 @@ jobs:
       - run: node scripts/test-tcg-sync.cjs
       - run: node scripts/build-tcg-collection-classification.cjs
       - run: git diff --exit-code -- data/tcg-collection-classification.json
+      - run: node scripts/test-pocket-french-recovery.cjs
       - run: node scripts/test-tcg-catalog.cjs
       - run: node scripts/reconcile-tcg-sets.cjs
       - run: node scripts/reconcile-tcg-cards.cjs
