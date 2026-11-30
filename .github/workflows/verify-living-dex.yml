@@ -267,6 +267,7 @@ jobs:
     permissions:
       contents: read
       pages: write
+      actions: read
       id-token: write
     environment:
       name: github-pages
@@ -281,6 +282,20 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           name: github-pages-${{ github.run_attempt }}
+      - name: Attendre la disponibilité de l'artefact Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_NAME: github-pages-${{ github.run_attempt }}
+        run: |
+          for attempt in $(seq 1 24); do
+            if gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" --paginate --jq '.artifacts[] | select(.expired == false) | .name' | grep -Fx "$ARTIFACT_NAME"; then
+              sleep 15
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "Artefact Pages indisponible"
+          exit 1
       - uses: actions/deploy-pages@v4
         id: deployment
         with:
