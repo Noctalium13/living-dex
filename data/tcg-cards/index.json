@@ -2717,10 +2717,12 @@
           "status": "matched"
         },
         "fr": {
-          "expected": 56,
+          "expected": 42,
           "actual": 42,
           "missingImages": 42,
-          "status": "incomplete"
+          "status": "matched",
+          "sourceExpected": 56,
+          "releaseScope": "reviewed-french-checklist"
         },
         "de": {
           "expected": 56,

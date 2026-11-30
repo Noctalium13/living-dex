@@ -18,6 +18,7 @@ const promos=await api.cards('svp','fr');for(const id of ['svp-179','svp-183','s
 for(const [id,count] of [['B1a',103],['B2',234]]){const fr=await api.cards(id,'fr','pocket'),en=await api.cards(id,'en','pocket');assert.equal(fr.cards.length,count);assert.equal(new Set(fr.cards.map(c=>c.id)).size,count);assert(fr.cards.every(c=>en.cards.some(e=>e.id===c.id)&&c.name&&(!c.image||c.imageLanguage==='fr')));}
 const wizards=physical.find(s=>s.id==='basep');assert.equal(wizards.localized.expected,26);assert.equal(wizards.localized.sourceExpected,53);assert.equal((await api.cards('basep','fr')).cards.length,26);
 const {applyFrenchReleaseScope}=require('./apply-french-release-scope.cjs');const fixture={fr:{expected:53,status:'incomplete',cards:(await api.cards('basep','fr')).cards}};applyFrenchReleaseScope('basep',fixture);assert.equal(fixture.fr.expected,26);fixture.fr.cards=fixture.fr.cards.slice(1);fixture.fr.expected=53;applyFrenchReleaseScope('basep',fixture);assert.equal(fixture.fr.expected,53);
+assert.equal(physical.find(s=>s.id==='dpp').localized.expected,42);assert.equal((await api.cards('dpp','fr')).cards.length,42);
 const base=await api.cards('base1','en');assert(base.cards.length>0);
 const k=JSON.stringify(['en','base1',base.cards[0].id]);
 const stats=await api.collectionStats('physical','en',{[k]:3,[JSON.stringify(['fr','base1',base.cards[0].id])]:9,[JSON.stringify(['en','base1','__unknown__'])]:7});
