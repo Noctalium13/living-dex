@@ -252,6 +252,44 @@ jobs:
             console.log('Mobile : sauvegarde, rechargement et choix des jeux OK');
           }finally{await browser.close()}
           JS
+      - name: Tester les genres et collections indépendantes
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {chromium} from 'playwright';
+          const browser=await chromium.launch();
+          try{
+            const page=await browser.newPage();
+            await page.goto('file://'+process.cwd()+'/index.html');
+            await page.waitForSelector('#list .entry');
+            const result=await page.evaluate(()=>{
+              const check=(v,m)=>{if(!v)throw Error(m)};
+              rules={...defaultRules,name:false,ball:false,sex:false,generation:false,form:false,evolution:false,trainer:false,event:false,allGenders:true};
+              genderRates[1]=1;current=1;activeForm=0;
+              data[1]={obt:'captured',sex:'Mâle',level:'12'};
+              check(collectionState(1).status==='partial','Legacy male should be partial');
+              captureGender='Femelle';storeForm({obt:'captured',sex:'Femelle',level:'25'});
+              check(genderRecord(data[1],'Mâle').level==='12','Male overwritten');
+              check(genderRecord(data[1],'Femelle').level==='25','Female missing');
+              check(collectionState(1).complete,'Both genders should complete');
+              captureGender='';saveData();saveRules();
+              const id=crypto.randomUUID();
+              collections[id]={name:'Test secondaire',collection:{captures:{},rules:{...defaultRules},trainers:[]}};
+              switchCollection(id);
+              check(activeCollection===id&&!data[1]&&!rules.allGenders,'Collection isolation');
+              current=4;data[4]={obt:'captured',sex:'Mâle'};saveData();
+              switchCollection(primaryId);
+              check(data[1]?.genderCaptures?.Femelle?.level==='25'&&!data[4]&&rules.allGenders,'Primary restore');
+              switchCollection(id);
+              check(data[4]?.obt==='captured'&&!data[1],'Secondary restore');
+              return id;
+            });
+            await page.reload();
+            await page.waitForSelector('#list .entry');
+            assert.equal(await page.evaluate(id=>{switchCollection(id);return data[4]?.obt},result),'captured');
+            console.log('Genres et isolation locale : OK');
+          }finally{await browser.close()}
+          JS
   acquisition:
     uses: ./.github/workflows/verify-acquisition.yml
   covers:
