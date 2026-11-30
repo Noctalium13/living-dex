@@ -4,7 +4,7 @@
 
 ![Logo officiel](assets/pokespheria-logo.png)
 
-[Ouvrir l'application](https://noctalium13.github.io/living-dex/)
+[Ouvrir l'application](https://noctalium13.github.io/pokespheria/)
 
 ## Modules
 
