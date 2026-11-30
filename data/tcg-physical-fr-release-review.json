@@ -3,9 +3,10 @@
   "summary": {
     "resolvedSets": 2,
     "resolvedGap": 41,
-    "sets": 8,
-    "expectedGap": 245,
-    "candidateNumbers": 42
+    "sets": 7,
+    "expectedGap": 85,
+    "candidateNumbers": 42,
+    "recoveredPartial": 160
   },
   "resolved": [
     {
@@ -24,13 +25,6 @@
     }
   ],
   "entries": [
-    {
-      "id": "jumbo",
-      "expected": 160,
-      "actual": 0,
-      "missing": 160,
-      "candidates": []
-    },
     {
       "id": "np",
       "expected": 40,
@@ -335,6 +329,14 @@
       "actual": 0,
       "missing": 7,
       "candidates": []
+    }
+  ],
+  "partial": [
+    {
+      "id": "jumbo",
+      "actual": 160,
+      "sourceExpected": 160,
+      "exhaustive": false
     }
   ]
 }
