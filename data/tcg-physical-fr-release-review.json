@@ -1,273 +1,29 @@
 {
-  "version": 1,
+  "version": 2,
   "summary": {
-    "sets": 10,
-    "expectedGap": 286,
-    "candidateNumbers": 83
+    "resolvedSets": 2,
+    "resolvedGap": 41,
+    "sets": 8,
+    "expectedGap": 245,
+    "candidateNumbers": 42
   },
-  "entries": [
+  "resolved": [
     {
       "id": "basep",
-      "expected": 53,
+      "sourceExpected": 53,
+      "expected": 26,
       "actual": 26,
-      "missing": 27,
-      "candidates": [
-        {
-          "id": "basep-1",
-          "number": "1",
-          "englishName": "Pikachu",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "basep-7",
-          "number": "7",
-          "englishName": "Jigglypuff",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "basep-10",
-          "number": "10",
-          "englishName": "Meowth",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "basep-11",
-          "number": "11",
-          "englishName": "Eevee",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "basep-12",
-          "number": "12",
-          "englishName": "Mewtwo",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "basep-13",
-          "number": "13",
-          "englishName": "Venusaur",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "basep-15",
-          "number": "15",
-          "englishName": "Cool Porygon",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "basep-16",
-          "number": "16",
-          "englishName": "Computer Error",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "basep-17",
-          "number": "17",
-          "englishName": "Dark Persian",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "basep-18",
-          "number": "18",
-          "englishName": "Team Rocket's Meowth",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "basep-19",
-          "number": "19",
-          "englishName": "Sabrina's Abra",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "basep-27",
-          "number": "27",
-          "englishName": "Pikachu",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "basep-34",
-          "number": "34",
-          "englishName": "Entei",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "basep-40",
-          "number": "40",
-          "englishName": "Pokémon Center",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "basep-41",
-          "number": "41",
-          "englishName": "Lucky Stadium",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "basep-42",
-          "number": "42",
-          "englishName": "Pokémon Tower",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "basep-43",
-          "number": "43",
-          "englishName": "Machamp",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "basep-44",
-          "number": "44",
-          "englishName": "Magmar",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "basep-45",
-          "number": "45",
-          "englishName": "Scyther",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "basep-46",
-          "number": "46",
-          "englishName": "Electabuzz",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "basep-47",
-          "number": "47",
-          "englishName": "Mew",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "basep-48",
-          "number": "48",
-          "englishName": "Articuno",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "basep-49",
-          "number": "49",
-          "englishName": "Snorlax",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "basep-50",
-          "number": "50",
-          "englishName": "Celebi",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "basep-51",
-          "number": "51",
-          "englishName": "Rapidash",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "basep-52",
-          "number": "52",
-          "englishName": "Ho-oh",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "basep-53",
-          "number": "53",
-          "englishName": "Suicune",
-          "status": "requires-french-release-evidence"
-        }
-      ]
+      "removedGap": 27
     },
     {
       "id": "dpp",
-      "expected": 56,
+      "sourceExpected": 56,
+      "expected": 42,
       "actual": 42,
-      "missing": 14,
-      "candidates": [
-        {
-          "id": "dpp-DP04",
-          "number": "DP04",
-          "englishName": "Pachirisu",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "dpp-DP06",
-          "number": "DP06",
-          "englishName": "Buneary",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "dpp-DP13",
-          "number": "DP13",
-          "englishName": "Buizel",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "dpp-DP14",
-          "number": "DP14",
-          "englishName": "Chatot",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "dpp-DP15",
-          "number": "DP15",
-          "englishName": "Shinx",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "dpp-DP41",
-          "number": "DP41",
-          "englishName": "Toxicroak G",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "dpp-DP44",
-          "number": "DP44",
-          "englishName": "Magnezone",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "dpp-DP45",
-          "number": "DP45",
-          "englishName": "Charizard G",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "dpp-DP46",
-          "number": "DP46",
-          "englishName": "Garchomp C",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "dpp-DP47",
-          "number": "DP47",
-          "englishName": "Rayquaza C",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "dpp-DP49",
-          "number": "DP49",
-          "englishName": "Dialga",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "dpp-DP51",
-          "number": "DP51",
-          "englishName": "Cresselia",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "dpp-DP52",
-          "number": "DP52",
-          "englishName": "Darkrai",
-          "status": "requires-french-release-evidence"
-        },
-        {
-          "id": "dpp-DP56",
-          "number": "DP56",
-          "englishName": "Arceus",
-          "status": "requires-french-release-evidence"
-        }
-      ]
-    },
+      "removedGap": 14
+    }
+  ],
+  "entries": [
     {
       "id": "jumbo",
       "expected": 160,
@@ -458,37 +214,37 @@
           "id": "swshp-SWSH074",
           "number": "SWSH074",
           "englishName": "Special Delivery Pikachu",
-          "status": "requires-french-release-evidence"
+          "status": "regional-distribution-evidence"
         },
         {
           "id": "swshp-SWSH075",
           "number": "SWSH075",
           "englishName": "Special Delivery Charizard",
-          "status": "requires-french-release-evidence"
+          "status": "french-print-not-established"
         },
         {
           "id": "swshp-SWSH177",
           "number": "SWSH177",
           "englishName": "Special Delivery Bidoof",
-          "status": "requires-french-release-evidence"
+          "status": "french-print-not-established"
         },
         {
           "id": "swshp-SWSH303",
           "number": "SWSH303",
           "englishName": "Bulbasaur",
-          "status": "requires-french-release-evidence"
+          "status": "french-print-not-established"
         },
         {
           "id": "swshp-SWSH304",
           "number": "SWSH304",
           "englishName": "Arcanine",
-          "status": "requires-french-release-evidence"
+          "status": "french-print-not-established"
         },
         {
           "id": "swshp-SWSH305",
           "number": "SWSH305",
           "englishName": "Greninja",
-          "status": "requires-french-release-evidence"
+          "status": "french-print-not-established"
         }
       ]
     },

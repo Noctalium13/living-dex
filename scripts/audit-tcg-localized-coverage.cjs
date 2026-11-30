@@ -22,9 +22,9 @@ t.rawMissingImages=(t.rawMissingImages||0)+rawMissingImages;
 if(collection){const ct=(collections[collection]??={})[lang]??=((collections[collection])[lang]={cards:0,expected:0,missingImages:0,rawMissingImages:0,unknownExpected:0});ct.cards+=cards.length;ct.missingImages+=missingImages;ct.rawMissingImages+=rawMissingImages;if(typeof v.expected==='number')ct.expected+=v.expected;else ct.unknownExpected++;}
 const expected=typeof v.expected==='number'?v.expected:null;
 t.sets++;t.cards+=cards.length;t.missingImages+=missingImages;if(expected===null)t.unknownExpected++;else{t.expected+=expected;if(expected!==cards.length)t.incompleteSets++;}
-row.languages[lang]={actual:cards.length,expected,missingImages,rawMissingImages,missingImageIds:cards.filter(c=>!c.image||c.imageLanguage!==lang).map(c=>c.id)};
+row.languages[lang]={sourceExpected:v.sourceExpected??expected,releaseScope:v.releaseScope??null,actual:cards.length,expected,missingImages,rawMissingImages,missingImageIds:cards.filter(c=>!c.image||c.imageLanguage!==lang).map(c=>c.id)};
 }
 sets.push(row);
 }
-await fs.writeFile('data/tcg-localized-coverage.json',JSON.stringify({version:2,languages,collections,sets},null,2)+'\n');console.log(JSON.stringify(languages));
+await fs.writeFile('data/tcg-localized-coverage.json',JSON.stringify({version:2,languages,collections,sets},null,2)+'\n');console.log(JSON.stringify({languages,collections}));
 })().catch(e=>{console.error(e);process.exitCode=1});
