@@ -24,8 +24,11 @@ async function fetchSet(id,lang){
      languages[lang]={expected,actual:cards.length,missingImages:cards.filter(c=>!c.image).length,status:expected===null?'unverified':expected===cards.length&&rows.length===cards.length?'matched':'incomplete',cards};
     }catch(e){languages[lang]={status:'unavailable',error:e.message,cards:[]};}
    }
-   if(['B1a','B2'].includes(set.id))recoverPocketFrench(set.id,languages,JSON.parse(await fs.readFile('data/tcg-pocket-fr-'+set.id+'-review.json','utf8')));
    const path=root+'/set-'+Buffer.from(set.id,'utf8').toString('hex')+'.json';
+   if(['B1a','B2'].includes(set.id)){
+    let previous;try{previous=JSON.parse(await fs.readFile(path,'utf8')).languages.fr}catch(e){if(e.code!=='ENOENT')throw e;}
+    recoverPocketFrench(set.id,languages,JSON.parse(await fs.readFile('data/tcg-pocket-fr-'+set.id+'-review.json','utf8')),previous);
+   }
    await fs.writeFile(path,JSON.stringify({id:set.id,languages})+'\n');
    return {id:set.id,path,languages:Object.fromEntries(Object.entries(languages).map(([l,{cards,...m}])=>[l,m]))};
   }));
