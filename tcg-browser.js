@@ -173,7 +173,7 @@ const style=document.createElement('style');style.textContent=`
 #homeMenu nav .home-menu-entry{display:flex;align-items:center;gap:10px;min-height:44px;padding:8px 10px;font-size:14px;line-height:1.25;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:10px;white-space:normal}
 #homeMenu .home-menu-entry::before{content:'';flex:0 0 26px;height:26px;background:var(--menu-icon) center/contain no-repeat}
 #homeMenu .home-menu-entry::after{content:'›';margin-left:auto;font-size:22px;line-height:1}
-#homeMenu nav .home-current{background:#a51d35;color:white}
+#homeMenu nav .home-current[aria-current=page]{background:#a51d35;color:white}
 `;document.head.append(style);
 })();
 
@@ -191,7 +191,7 @@ function install(host,back,dialog){
  const section=group.cloneNode(false);section.append(group.querySelector('h3').cloneNode(true));
  for(const original of group.querySelectorAll('button')){
  const b=original.cloneNode(true);b.removeAttribute('id');b.removeAttribute('aria-current');b.classList.remove('home-current');const route=location.hash.slice(1);const active=({lieux:'exploreOpen',objets:'itemsOpen',physical:'physicalOpen',pocket:'pocketOpen'})[route];if((!dialog&&active&&original.id===active)||(dialog&&original.textContent.trim()==='Cartes Pokémon')){b.setAttribute('aria-current','page');b.classList.add('home-current');}b.onclick=()=>{
- details.open=false;if(dialog?.open)dialog.close();
+ details.open=false;if(original.id==='spheriaAppearanceOpen'){original.click();return;}if(dialog?.open)dialog.close();
  if(original.classList.contains('home-current')){location.hash='dex';return;}
  if(original.id==='spheriaAppearanceOpen'){original.click();return;}
  if(!['exploreOpen','itemsOpen','physicalOpen','pocketOpen'].includes(original.id))goHome();
@@ -233,7 +233,7 @@ const menu=document.querySelector('#homeMenu nav');
 const entries=[['Mon Living Dex','🔴','#dc5265',menu.querySelector('.home-current')],['Cartes Pokémon','🃏','#60a5fa',[...menu.querySelectorAll('button')].find(b=>b.textContent.trim()==='Cartes Pokémon')],['Explorateur de lieux','🗺️','#34d399',document.getElementById('exploreOpen')],['Encyclopédie des objets','🎒','#e8b923',document.getElementById('itemsOpen')],['Jeux et consoles Pokémon','🎮','#a78bfa',document.getElementById('physicalOpen')]];
 for(const [name,icon,color,launcher] of entries){if(!launcher)continue;const b=document.createElement('button');b.type='button';b.style.setProperty('--module-color',color);b.textContent=icon+' '+name;b.onclick=()=>launcher.click();root.querySelector('.spheria-grid').append(b);}
 const settings=document.createElement('button');settings.type='button';settings.textContent='☰ Menu';settings.onclick=()=>{location.hash='dex';document.getElementById('homeMenu').open=true;};root.append(settings);
-function route(){const landing=!location.hash;document.body.classList.toggle('spheria-home',landing);const dex=menu.querySelector('.home-current');const home=document.getElementById('spheriaHomeOpen');if(dex){if(landing)dex.removeAttribute('aria-current');else dex.setAttribute('aria-current','page');}if(home){if(landing)home.setAttribute('aria-current','page');else home.removeAttribute('aria-current');}}
+function route(){const landing=!location.hash;document.body.classList.toggle('spheria-home',landing);const dex=menu.querySelector('.home-current');const home=document.getElementById('spheriaHomeOpen');if(dex){if(location.hash==='#dex')dex.setAttribute('aria-current','page');else dex.removeAttribute('aria-current');}if(home){if(landing)home.setAttribute('aria-current','page');else home.removeAttribute('aria-current');}}
 window.addEventListener('hashchange',route);window.addEventListener('popstate',route);route();
 const style=document.createElement('style');style.textContent=`
 #spheriaLanding{display:none;max-width:760px;margin:auto;padding:24px 16px;min-height:100dvh;color:#fff;background:radial-gradient(ellipse at top,#243d70,#08152f 65%)}
@@ -293,3 +293,15 @@ function url(i){return 'url("data:image/svg+xml,'+encodeURIComponent('<svg xmlns
 for(const b of document.querySelectorAll('#homeMenu nav button,.spheria-grid button')){const i=names.findIndex(n=>b.textContent.includes(n));if(i<0)continue;b.style.setProperty('--menu-icon',url(i));b.style.setProperty('--module-color',colors[i]);if(b.closest('.spheria-grid')){b.textContent=names[i];b.classList.add('spheria-ball-tile')}}
 const st=document.createElement('style');st.textContent='.spheria-ball-tile::before{content:"";display:block;width:52px;height:52px;margin:0 auto 10px;background:var(--menu-icon) center/contain no-repeat}.spheria-ball-tile{min-height:110px}';document.head.append(st);
 })();
+
+/* Shared responsive finishing touches. */
+(()=>{const st=document.createElement('style');st.textContent=`
+#spheriaLanding{box-sizing:border-box}
+.spheria-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.spheria-grid .spheria-ball-tile{padding:14px 8px;line-height:1.35;overflow-wrap:anywhere;font-weight:700}
+.spheria-grid .spheria-ball-tile:last-child:nth-child(odd){grid-column:1/-1;width:calc((100% - 12px)/2);justify-self:center}
+#spheriaLanding>button{min-height:44px;margin:4px;color:#fff;background:#142644;border:1px solid #d4af55;border-radius:12px}
+.module-menu nav button[aria-current=page],#homeMenu nav button[aria-current=page]{border:2px solid var(--module-color,#d4af55);font-weight:700}
+.module-menu nav button:focus-visible,#homeMenu nav button:focus-visible{outline:2px solid var(--module-color,#d4af55);outline-offset:2px}
+@media(min-width:650px){.spheria-grid{grid-template-columns:repeat(5,minmax(0,1fr))}.spheria-grid .spheria-ball-tile:last-child:nth-child(odd){grid-column:auto;width:100%}}
+`;document.head.append(st)})();
