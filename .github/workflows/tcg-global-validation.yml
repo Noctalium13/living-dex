@@ -101,6 +101,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - run: node scripts/audit-tcg-pocket-french-alternative.cjs
       - run: node scripts/audit-tcg-french-card-recovery.cjs
       - run: node scripts/audit-tcg-french-assets.cjs
       - run: node scripts/build-tcg-french-image-candidates.cjs
@@ -109,6 +110,7 @@ jobs:
         with:
           name: tcg-french-asset-evidence
           path: |
+            data/tcg-pocket-french-alternative.json
             data/tcg-french-card-recovery.json
             data/tcg-french-asset-evidence.json
             data/tcg-french-image-candidates.json
