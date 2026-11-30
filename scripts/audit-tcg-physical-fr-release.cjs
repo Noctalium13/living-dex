@@ -12,7 +12,7 @@ if(!(m?.expected>m?.actual))continue;
 const d=JSON.parse(await fs.readFile(s.path,'utf8')),fr=d.languages.fr,en=d.languages.en;
 const norm=x=>String(x??'').trim().toLowerCase().replace(/^0+(?=\d)/,'');
 const known=new Set(fr.cards.map(c=>norm(c.localId)));
-const candidates=(en?.cards||[]).filter(c=>norm(c.localId)&&!known.has(norm(c.localId))).map(c=>({id:c.id,number:c.localId,englishName:c.name,status:evidence.entries.find(e=>e.set===s.id&&e.id===c.id)?.status||'requires-french-release-evidence'}));
+const candidates=(en?.cards||[]).filter(c=>norm(c.localId)&&!known.has(norm(c.localId))).map(c=>({id:c.id,number:c.localId,englishName:c.name,status:(evidence.entries||[]).find(e=>e.set===s.id&&e.id===c.id)?.status||'requires-french-release-evidence'}));
 entries.push({id:s.id,expected:fr.expected,actual:fr.cards.length,missing:fr.expected-fr.cards.length,candidates});
 }
 const summary={recoveredPartial:partial.reduce((n,e)=>n+e.actual,0),resolvedSets:resolved.length,resolvedGap:resolved.reduce((n,e)=>n+e.removedGap,0),sets:entries.length,expectedGap:entries.reduce((n,e)=>n+e.missing,0),candidateNumbers:entries.reduce((n,e)=>n+e.candidates.length,0)};
