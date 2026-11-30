@@ -155,7 +155,7 @@ ball:'<circle cx="12" cy="12" r="10" fill="#fff"/><path d="M2 12a10 10 0 0 1 20 
 person:'<circle cx="12" cy="7" r="4" fill="#facc15"/><path d="M4 22v-4a8 8 0 0 1 16 0v4Z" fill="#facc15"/>',
 rules:'<rect x="5" y="3" width="14" height="19" rx="2" fill="#fbbf24"/><path d="m8 10 2 2 5-5m-7 10h8" stroke="#172033"/>',
 map:'<path d="m2 5 7-3 6 3 7-3v17l-7 3-6-3-7 3Z" fill="#4ade80"/><path d="M9 2v17M15 5v17"/>',
-bag:'<rect x="5" y="5" width="14" height="17" rx="4" fill="#fb923c"/><path d="M9 5V2h6v3M8 14h8v5H8Z"/>',
+bag:'<rect x="5" y="5" width="14" height="17" rx="4" fill="#e8b923"/><path d="M9 5V2h6v3M8 14h8v5H8Z"/>',
 game:'<rect x="5" y="2" width="14" height="20" rx="3" fill="#c4b5fd"/><rect x="8" y="5" width="8" height="7" fill="#334155"/><path d="M8 17h5m-2.5-2.5v5m5-2h1"/>',
 cards:'<rect x="2" y="4" width="14" height="18" rx="2" fill="#60a5fa" transform="rotate(-12 9 13)"/><rect x="9" y="2" width="13" height="19" rx="2" fill="#fff"/><circle cx="15.5" cy="11" r="4" fill="#ef4444"/><path d="M12 11h7"/>',
 globe:'<circle cx="12" cy="12" r="10" fill="#38bdf8"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20M4 7h16M4 17h16"/>',
@@ -229,7 +229,7 @@ const root=document.createElement('section');root.id='spheriaLanding';root.setAt
 root.innerHTML='<div class="spheria-hero"><h1>PokéSpheria</h1><p>Votre univers Pokémon.</p><small>By Noctalium13</small></div><div class="spheria-grid"></div>';
 document.body.prepend(root);
 const menu=document.querySelector('#homeMenu nav');
-const entries=[['Mon Living Dex','🔴','#dc5265',menu.querySelector('.home-current')],['Cartes Pokémon','🃏','#60a5fa',[...menu.querySelectorAll('button')].find(b=>b.textContent.trim()==='Cartes Pokémon')],['Explorateur de lieux','🗺️','#34d399',document.getElementById('exploreOpen')],['Encyclopédie des objets','🎒','#fb923c',document.getElementById('itemsOpen')],['Jeux et consoles Pokémon','🎮','#a78bfa',document.getElementById('physicalOpen')]];
+const entries=[['Mon Living Dex','🔴','#dc5265',menu.querySelector('.home-current')],['Cartes Pokémon','🃏','#60a5fa',[...menu.querySelectorAll('button')].find(b=>b.textContent.trim()==='Cartes Pokémon')],['Explorateur de lieux','🗺️','#34d399',document.getElementById('exploreOpen')],['Encyclopédie des objets','🎒','#e8b923',document.getElementById('itemsOpen')],['Jeux et consoles Pokémon','🎮','#a78bfa',document.getElementById('physicalOpen')]];
 for(const [name,icon,color,launcher] of entries){if(!launcher)continue;const b=document.createElement('button');b.type='button';b.style.setProperty('--module-color',color);b.textContent=icon+' '+name;b.onclick=()=>launcher.click();root.querySelector('.spheria-grid').append(b);}
 const settings=document.createElement('button');settings.type='button';settings.textContent='☰ Menu';settings.onclick=()=>{location.hash='dex';document.getElementById('homeMenu').open=true;};root.append(settings);
 function route(){const landing=!location.hash;document.body.classList.toggle('spheria-home',landing);const dex=menu.querySelector('.home-current');const home=document.getElementById('spheriaHomeOpen');if(dex){if(landing)dex.removeAttribute('aria-current');else dex.setAttribute('aria-current','page');}if(home){if(landing)home.setAttribute('aria-current','page');else home.removeAttribute('aria-current');}}
@@ -239,7 +239,7 @@ const style=document.createElement('style');style.textContent=`
 body.spheria-home #spheriaLanding{display:block}
 body.spheria-home #homeHeader,body.spheria-home>main,body.spheria-home>footer{display:none!important}
 .spheria-hero{text-align:center;padding:36px 0;color:#e8c66c}.spheria-hero h1{font-size:clamp(32px,8vw,52px)}.spheria-hero p{color:#fff}.spheria-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:20px 0}.spheria-grid button{min-height:100px;background:#142644;color:white;border:2px solid var(--module-color);border-radius:16px}
-#exploreDialog{--accent:#34d399}#itemsDialog{--accent:#fb923c}#physicalDialog{--accent:#a78bfa}.tcg-view,#pocketDialog{--accent:#60a5fa}.tcg-head{border-bottom:3px solid var(--accent)}
+#exploreDialog{--accent:#34d399}#itemsDialog{--accent:#e8b923}#physicalDialog{--accent:#a78bfa}.tcg-view,#pocketDialog{--accent:#60a5fa}.tcg-head{border-bottom:3px solid var(--accent)}
 `;document.head.append(style);
 })();
 
@@ -247,7 +247,7 @@ body.spheria-home #homeHeader,body.spheria-home>main,body.spheria-home>footer{di
 (()=>{
 const style=document.createElement('style');style.textContent=`
 #exploreDialog{--accent:#34d399;--module-tint:#34d399}
-#itemsDialog{--accent:#fb923c;--module-tint:#fb923c}
+#itemsDialog{--accent:#e8b923;--module-tint:#e8b923}
 #physicalDialog{--accent:#a78bfa;--module-tint:#a78bfa}
 #pocketDialog,.tcg-view{--accent:#60a5fa;--module-tint:#60a5fa}
 .modulePage:not([hidden]),.tcg-view{background-image:linear-gradient(155deg,color-mix(in srgb,var(--module-tint) 9%,transparent),transparent 260px)}
@@ -257,5 +257,28 @@ const style=document.createElement('style');style.textContent=`
 .tcg-view .tcg-track span{background:var(--module-tint)}
 .spheria-grid button:focus-visible,.module-menu summary:focus-visible{outline:3px solid #d4af55;outline-offset:3px}
 .spheria-grid button{box-shadow:inset 0 0 24px color-mix(in srgb,var(--module-color) 12%,transparent)}
+`;document.head.append(style);
+})();
+
+/* Global appearance preference, independent of collection storage. */
+(()=>{
+const key='pokespheria.appearance';const media=matchMedia('(prefers-color-scheme: dark)');let mode='system';try{const saved=localStorage.getItem(key);if(['light','dark','system'].includes(saved))mode=saved}catch{}
+function apply(){const dark=mode==='dark'||(mode==='system'&&media.matches);document.documentElement.dataset.spheriaTheme=dark?'dark':'light';}
+const dialog=document.createElement('dialog');dialog.id='spheriaAppearance';dialog.innerHTML='<h2>Apparence</h2><p>Choisir le thème de tous les modules.</p>';for(const [value,label] of [['light','☀ Mode clair'],['dark','☾ Mode sombre'],['system','Suivre le système']]){const row=document.createElement('label');const input=document.createElement('input');input.type='radio';input.name='spheria-theme';input.value=value;input.checked=mode===value;input.onchange=()=>{mode=value;try{localStorage.setItem(key,mode)}catch{}apply()};row.append(input,document.createTextNode(label));dialog.append(row)}const close=document.createElement('button');close.textContent='Fermer';close.onclick=()=>dialog.close();dialog.append(close);document.body.append(dialog);
+const button=document.createElement('button');button.type='button';button.id='spheriaAppearanceOpen';button.className='secondary home-menu-entry';button.textContent='Apparence';button.onclick=()=>dialog.showModal();const groups=document.querySelectorAll('#homeMenu .home-menu-group');groups[groups.length-1]?.append(button);
+const home=document.getElementById('spheriaLanding');if(home){const b=document.createElement('button');b.textContent='Apparence';b.onclick=()=>dialog.showModal();home.append(b)}
+media.addEventListener('change',apply);apply();
+const style=document.createElement('style');style.textContent=`
+:root[data-spheria-theme=light]{color-scheme:light;--bg:#f5f5f5;--card:#fff;--ink:#171717;--muted:#525252;--line:#dedede;--soft:#eee;--dex-art:#eee;--dex-secondary:#eee;--dex-secondary-ink:#222;--green:#147d4b;--amber:#855600;--red:#b42318}
+:root[data-spheria-theme=dark]{color-scheme:dark;--bg:#111;--card:#222;--ink:#fafafa;--muted:#bbb;--line:#414141;--soft:#303030;--dex-art:#292929;--dex-secondary:#303030;--dex-secondary-ink:#fff}
+#homeHeader{background:#b92336!important;color:white}
+#exploreDialog{--accent:#52834b;--module-tint:#52834b;--blue:#416d3b}
+#itemsDialog{--accent:#e8b923;--module-tint:#e8b923;--blue:#9a7000}
+#physicalDialog{--accent:#843dbb;--module-tint:#843dbb;--blue:#843dbb}
+#pocketDialog,.tcg-view{--accent:#2563eb;--module-tint:#2563eb;--blue:#2563eb}
+#exploreDialog .exploreHeader,.modulePage>h2,.tcg-head{background:var(--blue);color:white}
+#spheriaAppearance{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:20px;width:min(90vw,400px)}
+#spheriaAppearance label{display:flex;align-items:center;gap:12px;padding:12px 0}
+#spheriaAppearance input{accent-color:#b92336;width:20px;height:20px}
 `;document.head.append(style);
 })();
