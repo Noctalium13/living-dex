@@ -1,0 +1,22 @@
+name: TCG catalog integration tests
+on:
+  workflow_dispatch:
+  push:
+    branches: [phase-10]
+    paths:
+      - tcg-catalog.js
+      - tcg-browser.js
+      - index.html
+      - scripts/test-tcg-catalog.cjs
+      - .github/workflows/tcg-catalog-tests.yml
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --check tcg-catalog.js
+      - run: node --check tcg-browser.js
+      - run: node scripts/test-tcg-catalog.cjs
