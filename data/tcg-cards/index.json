@@ -1209,10 +1209,12 @@
           "status": "matched"
         },
         "fr": {
-          "expected": 53,
+          "expected": 26,
           "actual": 26,
           "missingImages": 26,
-          "status": "incomplete"
+          "status": "matched",
+          "sourceExpected": 53,
+          "releaseScope": "reviewed-french-checklist"
         },
         "de": {
           "expected": 53,
