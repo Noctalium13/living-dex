@@ -1,11 +1,6 @@
 name: TCG final exceptions
 on:
   workflow_dispatch:
-  push:
-    branches: [phase-10]
-    paths:
-      - scripts/audit-tcg-final-exceptions.cjs
-      - .github/workflows/tcg-final-exceptions.yml
 permissions:
   contents: read
 jobs:

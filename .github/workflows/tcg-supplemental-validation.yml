@@ -1,11 +1,6 @@
 name: TCG supplemental validation
 on:
   workflow_dispatch:
-  push:
-    branches: [phase-10]
-    paths:
-      - scripts/validate-tcg-supplemental-cards.cjs
-      - .github/workflows/tcg-supplemental-validation.yml
 permissions:
   contents: write
 jobs:

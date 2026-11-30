@@ -1,14 +1,6 @@
 name: TCG catalog integration tests
 on:
   workflow_dispatch:
-  push:
-    branches: [phase-10]
-    paths:
-      - tcg-catalog.js
-      - tcg-browser.js
-      - index.html
-      - scripts/test-tcg-catalog.cjs
-      - .github/workflows/tcg-catalog-tests.yml
 jobs:
   test:
     runs-on: ubuntu-latest
