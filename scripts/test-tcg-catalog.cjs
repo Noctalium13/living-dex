@@ -12,6 +12,7 @@ const sets=await api.sets('physical',lang);const s=sets.find(x=>x.localized?.act
 const d=await api.cards(s.id,lang);assert.equal(d.cards.length,s.localized.actual);
 for(const c of d.cards){assert.equal(c.collection,'physical');if(c.image){assert.equal(c.imageLanguage,lang);assert.equal(new URL(c.image).protocol,'https:');}}
 }
+const pocketA4=await api.cards('A4','fr','pocket');assert.equal(pocketA4.cards.length,241);assert(pocketA4.cards.every(c=>c.imageLanguage==='fr'&&c.image?.startsWith('https://assets.tcgdex.net/fr/tcgp/A4/')));
 const base=await api.cards('base1','en');assert(base.cards.length>0);
 const k=JSON.stringify(['en','base1',base.cards[0].id]);
 const stats=await api.collectionStats('physical','en',{[k]:3,[JSON.stringify(['fr','base1',base.cards[0].id])]:9,[JSON.stringify(['en','base1','__unknown__'])]:7});
