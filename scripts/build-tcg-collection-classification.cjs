@@ -9,8 +9,8 @@ const kind=pocket.has(s.id)?'pocket':/^(?:[AB][0-9]|P-)/.test(s.id)?'review':'ph
 entries[s.id]={collection:kind,liveEligibility:kind==='pocket'?'excluded':'unknown',evidence:kind==='pocket'?'explicit-pocket-set-list':'catalog-classification-pending-review'};
 if(kind==='physical-candidate'){
 const name=s.localized.en?.name||'';
-if(/McDonald/i.test(name)||/^(?:hgss|col)(?:[0-9]|$)/i.test(s.id)){entries[s.id].liveEligibility='excluded';entries[s.id].evidence='official-migration-exclusions';}
-else if(/^(?:bw|xy|sm|swsh)[0-9]+$/i.test(s.id)&&s.localized.en){entries[s.id].liveEligibility='candidate';entries[s.id].evidence='official-series-migration-policy; individual digital cards pending verification';}
+if(/McDonald/i.test(name)||/^(?:hgss|col|base|neo|gym|ecard|dp|pl|ex|pop)(?:[0-9]|p$)/i.test(s.id)){entries[s.id].liveEligibility='excluded';entries[s.id].evidence='official-migration-exclusions';}
+else if(/^(?:(?:bw|xy|sm|swsh|sv|me)[0-9]+(?:\.[0-9]+)?(?:tg|gg|sv|b|w)?|bwp|xyp|smp|swshp|svp|mep|sma|cel25|cel25cc|det1|dc1|dv1|g1|xya|rc|30th|30th-c)$/i.test(s.id)&&s.localized.en){entries[s.id].liveEligibility='candidate';entries[s.id].evidence='international-series candidate; individual digital cards pending verification';}
 }
 summary[kind==='pocket'?'pocket':kind==='review'?'review':'physicalCandidates']++;
 }
