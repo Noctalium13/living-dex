@@ -1,0 +1,628 @@
+{
+  "version": 1,
+  "language": "fr",
+  "set": "B1a",
+  "source": "https://github.com/flibustier/pokemon-tcg-pocket-database",
+  "sourceCount": 103,
+  "matchedEnglishNumbers": 103,
+  "candidates": [
+    {
+      "number": 1,
+      "name": "Bulbizarre",
+      "sourceImage": "cPK_10_013070_00_FUSHIGIDANE_C.webp",
+      "primaryId": "B1a-001"
+    },
+    {
+      "number": 2,
+      "name": "Herbizarre",
+      "sourceImage": "cPK_10_013080_00_FUSHIGISOU_U.webp",
+      "primaryId": "B1a-002"
+    },
+    {
+      "number": 3,
+      "name": "Florizarre",
+      "sourceImage": "cPK_10_013090_00_FUSHIGIBANA_R.webp",
+      "primaryId": "B1a-003"
+    },
+    {
+      "number": 4,
+      "name": "Méga-Florizarre-ex",
+      "sourceImage": "cPK_10_013100_00_MEGAFUSHIGIBANAex_RR.webp",
+      "primaryId": "B1a-004"
+    },
+    {
+      "number": 5,
+      "name": "Mimigal",
+      "sourceImage": "cPK_10_013110_00_ITOMARU_C.webp",
+      "primaryId": "B1a-005"
+    },
+    {
+      "number": 6,
+      "name": "Migalos",
+      "sourceImage": "cPK_10_013120_00_ARIADOS_U.webp",
+      "primaryId": "B1a-006"
+    },
+    {
+      "number": 7,
+      "name": "Tournegrin",
+      "sourceImage": "cPK_10_013130_00_HIMANUTS_C.webp",
+      "primaryId": "B1a-007"
+    },
+    {
+      "number": 8,
+      "name": "Héliatronc",
+      "sourceImage": "cPK_10_013140_00_KIMAWARI_U.webp",
+      "primaryId": "B1a-008"
+    },
+    {
+      "number": 9,
+      "name": "Cheniti",
+      "sourceImage": "cPK_10_013150_00_MINOMUCCHI_C.webp",
+      "primaryId": "B1a-009"
+    },
+    {
+      "number": 10,
+      "name": "Papilord",
+      "sourceImage": "cPK_10_013160_00_GAMALE_C.webp",
+      "primaryId": "B1a-010"
+    },
+    {
+      "number": 11,
+      "name": "Salamèche",
+      "sourceImage": "cPK_10_013170_00_HITOKAGE_C.webp",
+      "primaryId": "B1a-011"
+    },
+    {
+      "number": 12,
+      "name": "Reptincel",
+      "sourceImage": "cPK_10_012980_00_LIZARDO_U.webp",
+      "primaryId": "B1a-012"
+    },
+    {
+      "number": 13,
+      "name": "Dracaufeu",
+      "sourceImage": "cPK_10_013180_00_LIZARDON_R.webp",
+      "primaryId": "B1a-013"
+    },
+    {
+      "number": 14,
+      "name": "Méga-Dracaufeu Y-ex",
+      "sourceImage": "cPK_10_013190_00_MEGALIZARDONYex_RR.webp",
+      "primaryId": "B1a-014"
+    },
+    {
+      "number": 15,
+      "name": "Malosse",
+      "sourceImage": "cPK_10_013200_00_DELVIL_C.webp",
+      "primaryId": "B1a-015"
+    },
+    {
+      "number": 16,
+      "name": "Démolosse",
+      "sourceImage": "cPK_10_013210_00_HELLGAR_C.webp",
+      "primaryId": "B1a-016"
+    },
+    {
+      "number": 17,
+      "name": "Carapuce",
+      "sourceImage": "cPK_10_013220_00_ZENIGAME_C.webp",
+      "primaryId": "B1a-017"
+    },
+    {
+      "number": 18,
+      "name": "Carabaffe",
+      "sourceImage": "cPK_10_013230_00_KAMEIL_U.webp",
+      "primaryId": "B1a-018"
+    },
+    {
+      "number": 19,
+      "name": "Tortank",
+      "sourceImage": "cPK_10_013240_00_KAMEX_R.webp",
+      "primaryId": "B1a-019"
+    },
+    {
+      "number": 20,
+      "name": "Méga-Tortank-ex",
+      "sourceImage": "cPK_10_013250_00_MEGAKAMEXex_RR.webp",
+      "primaryId": "B1a-020"
+    },
+    {
+      "number": 21,
+      "name": "Bargantua",
+      "sourceImage": "cPK_10_013260_00_BASSRAOAKASUJINOSUGATA_C.webp",
+      "primaryId": "B1a-021"
+    },
+    {
+      "number": 22,
+      "name": "Flingouste",
+      "sourceImage": "cPK_10_013270_00_UDEPPOU_C.webp",
+      "primaryId": "B1a-022"
+    },
+    {
+      "number": 23,
+      "name": "Gamblast",
+      "sourceImage": "cPK_10_013280_00_BLOSTER_U.webp",
+      "primaryId": "B1a-023"
+    },
+    {
+      "number": 24,
+      "name": "Magnéti",
+      "sourceImage": "cPK_10_013290_00_COIL_C.webp",
+      "primaryId": "B1a-024"
+    },
+    {
+      "number": 25,
+      "name": "Magnéton",
+      "sourceImage": "cPK_10_013300_00_RARECOIL_U.webp",
+      "primaryId": "B1a-025"
+    },
+    {
+      "number": 26,
+      "name": "Magnézone",
+      "sourceImage": "cPK_10_013310_00_JIBACOIL_R.webp",
+      "primaryId": "B1a-026"
+    },
+    {
+      "number": 27,
+      "name": "Emolga",
+      "sourceImage": "cPK_10_013320_00_EMOLGA_C.webp",
+      "primaryId": "B1a-027"
+    },
+    {
+      "number": 28,
+      "name": "Galvaran",
+      "sourceImage": "cPK_10_013330_00_ERIKITERU_C.webp",
+      "primaryId": "B1a-028"
+    },
+    {
+      "number": 29,
+      "name": "Iguolta",
+      "sourceImage": "cPK_10_013030_00_ELEZARD_U.webp",
+      "primaryId": "B1a-029"
+    },
+    {
+      "number": 30,
+      "name": "Feuforêve",
+      "sourceImage": "cPK_10_013340_00_MUMA_C.webp",
+      "primaryId": "B1a-030"
+    },
+    {
+      "number": 31,
+      "name": "Magirêve",
+      "sourceImage": "cPK_10_013350_00_MUMARGI_U.webp",
+      "primaryId": "B1a-031"
+    },
+    {
+      "number": 32,
+      "name": "Nucléos",
+      "sourceImage": "cPK_10_013360_00_UNIRAN_C.webp",
+      "primaryId": "B1a-032"
+    },
+    {
+      "number": 33,
+      "name": "Méios",
+      "sourceImage": "cPK_10_013370_00_DOUBLAN_C.webp",
+      "primaryId": "B1a-033"
+    },
+    {
+      "number": 34,
+      "name": "Symbios",
+      "sourceImage": "cPK_10_013380_00_LANCULUS_R.webp",
+      "primaryId": "B1a-034"
+    },
+    {
+      "number": 35,
+      "name": "Fluvetin",
+      "sourceImage": "cPK_10_013390_00_SHUSHUPU_C.webp",
+      "primaryId": "B1a-035"
+    },
+    {
+      "number": 36,
+      "name": "Cocotine",
+      "sourceImage": "cPK_10_013400_00_FREFUWAN_C.webp",
+      "primaryId": "B1a-036"
+    },
+    {
+      "number": 37,
+      "name": "Xerneas",
+      "sourceImage": "cPK_10_013410_00_XERNEAS_R.webp",
+      "primaryId": "B1a-037"
+    },
+    {
+      "number": 38,
+      "name": "Onix",
+      "sourceImage": "cPK_10_013420_00_IWARK_C.webp",
+      "primaryId": "B1a-038"
+    },
+    {
+      "number": 39,
+      "name": "Makuhita",
+      "sourceImage": "cPK_10_013430_00_MAKUNOSHITA_C.webp",
+      "primaryId": "B1a-039"
+    },
+    {
+      "number": 40,
+      "name": "Hariyama",
+      "sourceImage": "cPK_10_013440_00_HARITEYAMA_U.webp",
+      "primaryId": "B1a-040"
+    },
+    {
+      "number": 41,
+      "name": "Tarinor",
+      "sourceImage": "cPK_10_013450_00_NOSEPASS_C.webp",
+      "primaryId": "B1a-041"
+    },
+    {
+      "number": 42,
+      "name": "Méga-Lockpin-ex",
+      "sourceImage": "cPK_10_013460_00_MEGAMIMILOPex_RR.webp",
+      "primaryId": "B1a-042"
+    },
+    {
+      "number": 43,
+      "name": "Kungfouine",
+      "sourceImage": "cPK_10_013470_00_KOJOFU_C.webp",
+      "primaryId": "B1a-043"
+    },
+    {
+      "number": 44,
+      "name": "Shaofouine",
+      "sourceImage": "cPK_10_013480_00_KOJONDO_C.webp",
+      "primaryId": "B1a-044"
+    },
+    {
+      "number": 45,
+      "name": "Tadmorv",
+      "sourceImage": "cPK_10_013490_00_BETBETER_C.webp",
+      "primaryId": "B1a-045"
+    },
+    {
+      "number": 46,
+      "name": "Grotadmorv",
+      "sourceImage": "cPK_10_013500_00_BETBETON_C.webp",
+      "primaryId": "B1a-046"
+    },
+    {
+      "number": 47,
+      "name": "Chacripan",
+      "sourceImage": "cPK_10_013510_00_CHORONEKO_C.webp",
+      "primaryId": "B1a-047"
+    },
+    {
+      "number": 48,
+      "name": "Léopardus",
+      "sourceImage": "cPK_10_013520_00_LEPARDAS_U.webp",
+      "primaryId": "B1a-048"
+    },
+    {
+      "number": 49,
+      "name": "Miamiasme",
+      "sourceImage": "cPK_10_013530_00_YABUKURON_C.webp",
+      "primaryId": "B1a-049"
+    },
+    {
+      "number": 50,
+      "name": "Miasmax",
+      "sourceImage": "cPK_10_013540_00_DUSTDAS_U.webp",
+      "primaryId": "B1a-050"
+    },
+    {
+      "number": 51,
+      "name": "Steelix",
+      "sourceImage": "cPK_10_013550_00_HAGANEIL_U.webp",
+      "primaryId": "B1a-051"
+    },
+    {
+      "number": 52,
+      "name": "Méga-Steelix-ex",
+      "sourceImage": "cPK_10_013560_00_MEGAHAGANEILex_RR.webp",
+      "primaryId": "B1a-052"
+    },
+    {
+      "number": 53,
+      "name": "Tarinorme",
+      "sourceImage": "cPK_10_013570_00_DAINOSE_U.webp",
+      "primaryId": "B1a-053"
+    },
+    {
+      "number": 54,
+      "name": "Genesect",
+      "sourceImage": "cPK_10_013010_00_GENESECT_R.webp",
+      "primaryId": "B1a-054"
+    },
+    {
+      "number": 55,
+      "name": "Métamorph",
+      "sourceImage": "cPK_10_013060_00_METAMON_U.webp",
+      "primaryId": "B1a-055"
+    },
+    {
+      "number": 56,
+      "name": "Porygon",
+      "sourceImage": "cPK_10_013580_00_PORYGON_C.webp",
+      "primaryId": "B1a-056"
+    },
+    {
+      "number": 57,
+      "name": "Porygon2",
+      "sourceImage": "cPK_10_013590_00_PORYGON2_U.webp",
+      "primaryId": "B1a-057"
+    },
+    {
+      "number": 58,
+      "name": "Porygon-Z",
+      "sourceImage": "cPK_10_013600_00_PORYGON-Z_R.webp",
+      "primaryId": "B1a-058"
+    },
+    {
+      "number": 59,
+      "name": "Étourmi",
+      "sourceImage": "cPK_10_013610_00_MUKKURU_C.webp",
+      "primaryId": "B1a-059"
+    },
+    {
+      "number": 60,
+      "name": "Étourvol",
+      "sourceImage": "cPK_10_013620_00_MUKUBIRD_C.webp",
+      "primaryId": "B1a-060"
+    },
+    {
+      "number": 61,
+      "name": "Étouraptor",
+      "sourceImage": "cPK_10_013630_00_MUKUHAWK_U.webp",
+      "primaryId": "B1a-061"
+    },
+    {
+      "number": 62,
+      "name": "Laporeille",
+      "sourceImage": "cPK_10_013040_00_MIMIROL_C.webp",
+      "primaryId": "B1a-062"
+    },
+    {
+      "number": 63,
+      "name": "Lockpin",
+      "sourceImage": "cPK_10_013640_00_MIMILOP_U.webp",
+      "primaryId": "B1a-063"
+    },
+    {
+      "number": 64,
+      "name": "Frison",
+      "sourceImage": "cPK_10_013650_00_BUFFRON_U.webp",
+      "primaryId": "B1a-064"
+    },
+    {
+      "number": 65,
+      "name": "Couafarel",
+      "sourceImage": "cPK_10_013660_00_TRIMMIENKABUKICUT_U.webp",
+      "primaryId": "B1a-065"
+    },
+    {
+      "number": 66,
+      "name": "Sac de Lem",
+      "sourceImage": "cTR_10_001010_00_CITRONNORYUKKU_U.webp",
+      "primaryId": "B1a-066"
+    },
+    {
+      "number": 67,
+      "name": "Extrait de Croissance",
+      "sourceImage": "cTR_10_001020_00_SOUJYUKUEKISU_U.webp",
+      "primaryId": "B1a-067"
+    },
+    {
+      "number": 68,
+      "name": "Lem",
+      "sourceImage": "cTR_10_001030_00_CITRON_U.webp",
+      "primaryId": "B1a-068"
+    },
+    {
+      "number": 69,
+      "name": "Serena",
+      "sourceImage": "cTR_10_001040_00_SERENA_U.webp",
+      "primaryId": "B1a-069"
+    },
+    {
+      "number": 70,
+      "name": "Migalos",
+      "sourceImage": "cPK_20_013120_00_ARIADOS_AR.webp",
+      "primaryId": "B1a-070"
+    },
+    {
+      "number": 71,
+      "name": "Héliatronc",
+      "sourceImage": "cPK_20_013140_00_KIMAWARI_AR.webp",
+      "primaryId": "B1a-071"
+    },
+    {
+      "number": 72,
+      "name": "Symbios",
+      "sourceImage": "cPK_20_013380_00_LANCULUS_AR.webp",
+      "primaryId": "B1a-072"
+    },
+    {
+      "number": 73,
+      "name": "Xerneas",
+      "sourceImage": "cPK_20_013410_00_XERNEAS_AR.webp",
+      "primaryId": "B1a-073"
+    },
+    {
+      "number": 74,
+      "name": "Miamiasme",
+      "sourceImage": "cPK_20_013530_00_YABUKURON_AR.webp",
+      "primaryId": "B1a-074"
+    },
+    {
+      "number": 75,
+      "name": "Laporeille",
+      "sourceImage": "cPK_20_013040_00_MIMIROL_AR.webp",
+      "primaryId": "B1a-075"
+    },
+    {
+      "number": 76,
+      "name": "Méga-Florizarre-ex",
+      "sourceImage": "cPK_20_013100_00_MEGAFUSHIGIBANAex_SR.webp",
+      "primaryId": "B1a-076"
+    },
+    {
+      "number": 77,
+      "name": "Méga-Dracaufeu Y-ex",
+      "sourceImage": "cPK_20_013190_00_MEGALIZARDONYex_SR.webp",
+      "primaryId": "B1a-077"
+    },
+    {
+      "number": 78,
+      "name": "Méga-Tortank-ex",
+      "sourceImage": "cPK_20_013250_00_MEGAKAMEXex_SR.webp",
+      "primaryId": "B1a-078"
+    },
+    {
+      "number": 79,
+      "name": "Méga-Lockpin-ex",
+      "sourceImage": "cPK_20_013460_00_MEGAMIMILOPex_SR.webp",
+      "primaryId": "B1a-079"
+    },
+    {
+      "number": 80,
+      "name": "Méga-Steelix-ex",
+      "sourceImage": "cPK_20_013560_00_MEGAHAGANEILex_SR.webp",
+      "primaryId": "B1a-080"
+    },
+    {
+      "number": 81,
+      "name": "Lem",
+      "sourceImage": "cTR_20_001030_00_CITRON_SR.webp",
+      "primaryId": "B1a-081"
+    },
+    {
+      "number": 82,
+      "name": "Serena",
+      "sourceImage": "cTR_20_001040_00_SERENA_SR.webp",
+      "primaryId": "B1a-082"
+    },
+    {
+      "number": 83,
+      "name": "Méga-Florizarre-ex",
+      "sourceImage": "cPK_20_013100_01_MEGAFUSHIGIBANAex_SAR.webp",
+      "primaryId": "B1a-083"
+    },
+    {
+      "number": 84,
+      "name": "Méga-Tortank-ex",
+      "sourceImage": "cPK_20_013250_01_MEGAKAMEXex_SAR.webp",
+      "primaryId": "B1a-084"
+    },
+    {
+      "number": 85,
+      "name": "Méga-Lockpin-ex",
+      "sourceImage": "cPK_20_013460_01_MEGAMIMILOPex_SAR.webp",
+      "primaryId": "B1a-085"
+    },
+    {
+      "number": 86,
+      "name": "Méga-Steelix-ex",
+      "sourceImage": "cPK_20_013560_01_MEGAHAGANEILex_SAR.webp",
+      "primaryId": "B1a-086"
+    },
+    {
+      "number": 87,
+      "name": "Méga-Dracaufeu Y-ex",
+      "sourceImage": "cPK_20_013190_01_MEGALIZARDONYex_IM.webp",
+      "primaryId": "B1a-087"
+    },
+    {
+      "number": 88,
+      "name": "Mystherbe",
+      "sourceImage": "cPK_20_008570_00_NAZONOKUSA_S.webp",
+      "primaryId": "B1a-088"
+    },
+    {
+      "number": 89,
+      "name": "Ortide",
+      "sourceImage": "cPK_20_008580_00_KUSAIHANA_S.webp",
+      "primaryId": "B1a-089"
+    },
+    {
+      "number": 90,
+      "name": "Rafflesia",
+      "sourceImage": "cPK_20_000130_00_RUFFRESIA_S.webp",
+      "primaryId": "B1a-090"
+    },
+    {
+      "number": 91,
+      "name": "Dracaufeu",
+      "sourceImage": "cPK_20_013180_00_LIZARDON_S.webp",
+      "primaryId": "B1a-091"
+    },
+    {
+      "number": 92,
+      "name": "Kokiyas",
+      "sourceImage": "cPK_20_006230_00_SHELLDER_S.webp",
+      "primaryId": "B1a-092"
+    },
+    {
+      "number": 93,
+      "name": "Crustabri",
+      "sourceImage": "cPK_20_006240_00_PARSHEN_S.webp",
+      "primaryId": "B1a-093"
+    },
+    {
+      "number": 94,
+      "name": "Sabelette",
+      "sourceImage": "cPK_20_012040_00_SAND_S.webp",
+      "primaryId": "B1a-094"
+    },
+    {
+      "number": 95,
+      "name": "Sablaireau",
+      "sourceImage": "cPK_20_012050_00_SANDPAN_S.webp",
+      "primaryId": "B1a-095"
+    },
+    {
+      "number": 96,
+      "name": "Type:0",
+      "sourceImage": "cPK_20_007940_00_TYPENULL_S.webp",
+      "primaryId": "B1a-096"
+    },
+    {
+      "number": 97,
+      "name": "Silvallié",
+      "sourceImage": "cPK_20_007950_01_SILVADY_S.webp",
+      "primaryId": "B1a-097"
+    },
+    {
+      "number": 98,
+      "name": "Mouscoto-ex",
+      "sourceImage": "cPK_20_007480_03_MASSIVOONex_SSR.webp",
+      "primaryId": "B1a-098"
+    },
+    {
+      "number": 99,
+      "name": "Lunala-ex",
+      "sourceImage": "cPK_20_006680_04_LUNALAex_SSR.webp",
+      "primaryId": "B1a-099"
+    },
+    {
+      "number": 100,
+      "name": "Engloutyran-ex",
+      "sourceImage": "cPK_20_007800_02_AKUZIKINGex_SSR.webp",
+      "primaryId": "B1a-100"
+    },
+    {
+      "number": 101,
+      "name": "Solgaleo-ex",
+      "sourceImage": "cPK_20_007030_04_SOLGALEOex_SSR.webp",
+      "primaryId": "B1a-101"
+    },
+    {
+      "number": 102,
+      "name": "Exagide",
+      "sourceImage": "cPK_20_012540_00_GILLGARDBLADEFORME_UR.webp",
+      "primaryId": "B1a-102"
+    },
+    {
+      "number": 103,
+      "name": "Extrait de Croissance",
+      "sourceImage": "cTR_20_001020_00_SOUJYUKUEKISU_UR.webp",
+      "primaryId": "B1a-103"
+    }
+  ]
+}
