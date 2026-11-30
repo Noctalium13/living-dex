@@ -133,3 +133,34 @@ if(pocket)pocket.hidden=true;
 chooser.append(head,body);document.body.append(chooser);menu.append(entry);entry.onclick=()=>chooser.showModal();
 }
 })();
+
+/* Categorised home navigation; preserve existing button handlers and translated labels. */
+(()=>{
+const menu=document.querySelector('#homeMenu nav');if(!menu)return;
+const cards=[...menu.children].find(e=>e.tagName==='BUTTON'&&e.textContent.trim()==='Cartes Pokémon');
+const ns='http://www.w3.org/2000/svg';
+const paths={
+ball:'<circle cx="12" cy="12" r="10" fill="#fff"/><path d="M2 12a10 10 0 0 1 20 0Z" fill="#ef4444"/><path d="M2 12h20"/><circle cx="12" cy="12" r="3" fill="#fff"/>',
+person:'<circle cx="12" cy="7" r="4" fill="#facc15"/><path d="M4 22v-4a8 8 0 0 1 16 0v4Z" fill="#facc15"/>',
+rules:'<rect x="5" y="3" width="14" height="19" rx="2" fill="#fbbf24"/><path d="m8 10 2 2 5-5m-7 10h8" stroke="#172033"/>',
+map:'<path d="m2 5 7-3 6 3 7-3v17l-7 3-6-3-7 3Z" fill="#4ade80"/><path d="M9 2v17M15 5v17"/>',
+bag:'<rect x="5" y="5" width="14" height="17" rx="4" fill="#fb923c"/><path d="M9 5V2h6v3M8 14h8v5H8Z"/>',
+game:'<rect x="5" y="2" width="14" height="20" rx="3" fill="#c4b5fd"/><rect x="8" y="5" width="8" height="7" fill="#334155"/><path d="M8 17h5m-2.5-2.5v5m5-2h1"/>',
+cards:'<rect x="2" y="4" width="14" height="18" rx="2" fill="#60a5fa" transform="rotate(-12 9 13)"/><rect x="9" y="2" width="13" height="19" rx="2" fill="#fff"/><circle cx="15.5" cy="11" r="4" fill="#ef4444"/><path d="M12 11h7"/>',
+globe:'<circle cx="12" cy="12" r="10" fill="#38bdf8"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20M4 7h16M4 17h16"/>',
+cloud:'<path d="M6 20a5 5 0 0 1-1-10 7 7 0 0 1 13-2 6 6 0 0 1 0 12Z" fill="#38bdf8"/><path d="m8 14 4-4 4 4m-4-4v8"/>'
+};
+function icon(key){const svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('aria-hidden','true');svg.setAttribute('fill','none');svg.setAttribute('stroke','#172033');svg.setAttribute('stroke-width','1.5');svg.innerHTML=paths[key];return svg;}
+const home=document.createElement('button');home.type='button';home.className='secondary home-current';home.textContent='Mon Living Dex';home.setAttribute('aria-current','page');home.onclick=()=>document.getElementById('homeMenu').open=false;
+const groups=[['Collection & Suivi','#38bdf8',[[home,'ball'],['trainerOpen','person'],['showRules','rules']]],['Exploration & Encyclopédies','#4ade80',[['exploreOpen','map'],['itemsOpen','bag']]],['Jeux & Cartes','#a78bfa',[['physicalOpen','game'],[cards,'cards']]],['Paramètres & Données','#facc15',[['languageOpen','globe'],['cloudOpen','cloud']]]];
+for(const [title,color,entries] of groups){const section=document.createElement('section');section.className='home-menu-group';section.style.setProperty('--group-accent',color);const h=document.createElement('h3');h.textContent=title;section.append(h);for(const [ref,key] of entries){const b=typeof ref==='string'?document.getElementById(ref):ref;if(!b)continue;b.classList.add('home-menu-entry');b.style.setProperty('--menu-icon','url("data:image/svg+xml,'+encodeURIComponent(new XMLSerializer().serializeToString(icon(key)))+'")');section.append(b);}menu.append(section);}
+const style=document.createElement('style');style.textContent=`
+#homeMenu nav{max-height:min(72dvh,680px);overflow-y:auto;overscroll-behavior:contain;gap:8px;padding:10px}
+#homeMenu .home-menu-group{display:grid;gap:4px;min-width:0}
+#homeMenu .home-menu-group h3{font-size:13px;margin:5px 0 2px;padding:0 3px 5px;color:var(--group-accent);border-bottom:2px solid var(--group-accent);text-align:left}
+#homeMenu nav .home-menu-entry{display:flex;align-items:center;gap:10px;min-height:44px;padding:8px 10px;font-size:14px;line-height:1.25;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:10px;white-space:normal}
+#homeMenu .home-menu-entry::before{content:'';flex:0 0 26px;height:26px;background:var(--menu-icon) center/contain no-repeat}
+#homeMenu .home-menu-entry::after{content:'›';margin-left:auto;font-size:22px;line-height:1}
+#homeMenu nav .home-current{background:#a51d35;color:white}
+`;document.head.append(style);
+})();
