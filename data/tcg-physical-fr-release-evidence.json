@@ -9,8 +9,14 @@
       "name": "Pikachu",
       "source": "https://www.pokecardex.com/forums/viewtopic.php?t=18866",
       "level": "community-release-guide",
-      "status": "review-required",
-      "image": null
+      "status": "outside-corroborated-french-checklist",
+      "image": null,
+      "sources": [
+        "https://www.pokepedia.fr/Promo_Wizards",
+        "https://pokecards-collector.ayfri.com/france/sets/wizards-black-star-promos",
+        "https://pokedropthat.com/collections/basep"
+      ],
+      "note": "Not in corroborated 26-card French checklist; not an integration candidate."
     },
     {
       "set": "basep",
@@ -19,8 +25,14 @@
       "name": "Rondoudou",
       "source": "https://www.pokecardex.com/forums/viewtopic.php?t=18866",
       "level": "community-release-guide",
-      "status": "review-required",
-      "image": null
+      "status": "outside-corroborated-french-checklist",
+      "image": null,
+      "sources": [
+        "https://www.pokepedia.fr/Promo_Wizards",
+        "https://pokecards-collector.ayfri.com/france/sets/wizards-black-star-promos",
+        "https://pokedropthat.com/collections/basep"
+      ],
+      "note": "Not in corroborated 26-card French checklist; not an integration candidate."
     },
     {
       "set": "swshp",
@@ -96,6 +108,391 @@
       "status": "french-print-not-established",
       "releaseSource": "https://bulbapedia.bulbagarden.net/wiki/Special_Delivery_Bidoof_(SWSH_Promo_177)",
       "note": "US and Canada promotion; translated listings do not establish French printing."
+    },
+    {
+      "set": "basep",
+      "id": "basep-10",
+      "number": "10",
+      "name": "Meowth",
+      "image": null,
+      "status": "outside-corroborated-french-checklist",
+      "sources": [
+        "https://www.pokepedia.fr/Promo_Wizards",
+        "https://pokecards-collector.ayfri.com/france/sets/wizards-black-star-promos",
+        "https://pokedropthat.com/collections/basep"
+      ],
+      "note": "Not in corroborated 26-card French checklist; not an integration candidate."
+    },
+    {
+      "set": "basep",
+      "id": "basep-11",
+      "number": "11",
+      "name": "Eevee",
+      "image": null,
+      "status": "outside-corroborated-french-checklist",
+      "sources": [
+        "https://www.pokepedia.fr/Promo_Wizards",
+        "https://pokecards-collector.ayfri.com/france/sets/wizards-black-star-promos",
+        "https://pokedropthat.com/collections/basep"
+      ],
+      "note": "Not in corroborated 26-card French checklist; not an integration candidate."
+    },
+    {
+      "set": "basep",
+      "id": "basep-12",
+      "number": "12",
+      "name": "Mewtwo",
+      "image": null,
+      "status": "outside-corroborated-french-checklist",
+      "sources": [
+        "https://www.pokepedia.fr/Promo_Wizards",
+        "https://pokecards-collector.ayfri.com/france/sets/wizards-black-star-promos",
+        "https://pokedropthat.com/collections/basep"
+      ],
+      "note": "Not in corroborated 26-card French checklist; not an integration candidate."
+    },
+    {
+      "set": "basep",
+      "id": "basep-13",
+      "number": "13",
+      "name": "Venusaur",
+      "image": null,
+      "status": "outside-corroborated-french-checklist",
+      "sources": [
+        "https://www.pokepedia.fr/Promo_Wizards",
+        "https://pokecards-collector.ayfri.com/france/sets/wizards-black-star-promos",
+        "https://pokedropthat.com/collections/basep"
+      ],
+      "note": "Not in corroborated 26-card French checklist; not an integration candidate."
+    },
+    {
+      "set": "basep",
+      "id": "basep-15",
+      "number": "15",
+      "name": "Cool Porygon",
+      "image": null,
+      "status": "outside-corroborated-french-checklist",
+      "sources": [
+        "https://www.pokepedia.fr/Promo_Wizards",
+        "https://pokecards-collector.ayfri.com/france/sets/wizards-black-star-promos",
+        "https://pokedropthat.com/collections/basep"
+      ],
+      "note": "Not in corroborated 26-card French checklist; not an integration candidate."
+    },
+    {
+      "set": "basep",
+      "id": "basep-16",
+      "number": "16",
+      "name": "Computer Error",
+      "image": null,
+      "status": "outside-corroborated-french-checklist",
+      "sources": [
+        "https://www.pokepedia.fr/Promo_Wizards",
+        "https://pokecards-collector.ayfri.com/france/sets/wizards-black-star-promos",
+        "https://pokedropthat.com/collections/basep"
+      ],
+      "note": "Not in corroborated 26-card French checklist; not an integration candidate."
+    },
+    {
+      "set": "basep",
+      "id": "basep-17",
+      "number": "17",
+      "name": "Dark Persian",
+      "image": null,
+      "status": "outside-corroborated-french-checklist",
+      "sources": [
+        "https://www.pokepedia.fr/Promo_Wizards",
+        "https://pokecards-collector.ayfri.com/france/sets/wizards-black-star-promos",
+        "https://pokedropthat.com/collections/basep"
+      ],
+      "note": "Not in corroborated 26-card French checklist; not an integration candidate."
+    },
+    {
+      "set": "basep",
+      "id": "basep-18",
+      "number": "18",
+      "name": "Team Rocket's Meowth",
+      "image": null,
+      "status": "outside-corroborated-french-checklist",
+      "sources": [
+        "https://www.pokepedia.fr/Promo_Wizards",
+        "https://pokecards-collector.ayfri.com/france/sets/wizards-black-star-promos",
+        "https://pokedropthat.com/collections/basep"
+      ],
+      "note": "Not in corroborated 26-card French checklist; not an integration candidate."
+    },
+    {
+      "set": "basep",
+      "id": "basep-19",
+      "number": "19",
+      "name": "Sabrina's Abra",
+      "image": null,
+      "status": "outside-corroborated-french-checklist",
+      "sources": [
+        "https://www.pokepedia.fr/Promo_Wizards",
+        "https://pokecards-collector.ayfri.com/france/sets/wizards-black-star-promos",
+        "https://pokedropthat.com/collections/basep"
+      ],
+      "note": "Not in corroborated 26-card French checklist; not an integration candidate."
+    },
+    {
+      "set": "basep",
+      "id": "basep-27",
+      "number": "27",
+      "name": "Pikachu",
+      "image": null,
+      "status": "outside-corroborated-french-checklist",
+      "sources": [
+        "https://www.pokepedia.fr/Promo_Wizards",
+        "https://pokecards-collector.ayfri.com/france/sets/wizards-black-star-promos",
+        "https://pokedropthat.com/collections/basep"
+      ],
+      "note": "Not in corroborated 26-card French checklist; not an integration candidate."
+    },
+    {
+      "set": "basep",
+      "id": "basep-34",
+      "number": "34",
+      "name": "Entei",
+      "image": null,
+      "status": "outside-corroborated-french-checklist",
+      "sources": [
+        "https://www.pokepedia.fr/Promo_Wizards",
+        "https://pokecards-collector.ayfri.com/france/sets/wizards-black-star-promos",
+        "https://pokedropthat.com/collections/basep"
+      ],
+      "note": "Not in corroborated 26-card French checklist; not an integration candidate."
+    },
+    {
+      "set": "basep",
+      "id": "basep-40",
+      "number": "40",
+      "name": "Pokémon Center",
+      "image": null,
+      "status": "outside-corroborated-french-checklist",
+      "sources": [
+        "https://www.pokepedia.fr/Promo_Wizards",
+        "https://pokecards-collector.ayfri.com/france/sets/wizards-black-star-promos",
+        "https://pokedropthat.com/collections/basep"
+      ],
+      "note": "Not in corroborated 26-card French checklist; not an integration candidate."
+    },
+    {
+      "set": "basep",
+      "id": "basep-41",
+      "number": "41",
+      "name": "Lucky Stadium",
+      "image": null,
+      "status": "outside-corroborated-french-checklist",
+      "sources": [
+        "https://www.pokepedia.fr/Promo_Wizards",
+        "https://pokecards-collector.ayfri.com/france/sets/wizards-black-star-promos",
+        "https://pokedropthat.com/collections/basep"
+      ],
+      "note": "Not in corroborated 26-card French checklist; not an integration candidate."
+    },
+    {
+      "set": "basep",
+      "id": "basep-42",
+      "number": "42",
+      "name": "Pokémon Tower",
+      "image": null,
+      "status": "outside-corroborated-french-checklist",
+      "sources": [
+        "https://www.pokepedia.fr/Promo_Wizards",
+        "https://pokecards-collector.ayfri.com/france/sets/wizards-black-star-promos",
+        "https://pokedropthat.com/collections/basep"
+      ],
+      "note": "Not in corroborated 26-card French checklist; not an integration candidate."
+    },
+    {
+      "set": "basep",
+      "id": "basep-43",
+      "number": "43",
+      "name": "Machamp",
+      "image": null,
+      "status": "outside-corroborated-french-checklist",
+      "sources": [
+        "https://www.pokepedia.fr/Promo_Wizards",
+        "https://pokecards-collector.ayfri.com/france/sets/wizards-black-star-promos",
+        "https://pokedropthat.com/collections/basep"
+      ],
+      "note": "Not in corroborated 26-card French checklist; not an integration candidate."
+    },
+    {
+      "set": "basep",
+      "id": "basep-44",
+      "number": "44",
+      "name": "Magmar",
+      "image": null,
+      "status": "outside-corroborated-french-checklist",
+      "sources": [
+        "https://www.pokepedia.fr/Promo_Wizards",
+        "https://pokecards-collector.ayfri.com/france/sets/wizards-black-star-promos",
+        "https://pokedropthat.com/collections/basep"
+      ],
+      "note": "Not in corroborated 26-card French checklist; not an integration candidate."
+    },
+    {
+      "set": "basep",
+      "id": "basep-45",
+      "number": "45",
+      "name": "Scyther",
+      "image": null,
+      "status": "outside-corroborated-french-checklist",
+      "sources": [
+        "https://www.pokepedia.fr/Promo_Wizards",
+        "https://pokecards-collector.ayfri.com/france/sets/wizards-black-star-promos",
+        "https://pokedropthat.com/collections/basep"
+      ],
+      "note": "Not in corroborated 26-card French checklist; not an integration candidate."
+    },
+    {
+      "set": "basep",
+      "id": "basep-46",
+      "number": "46",
+      "name": "Electabuzz",
+      "image": null,
+      "status": "outside-corroborated-french-checklist",
+      "sources": [
+        "https://www.pokepedia.fr/Promo_Wizards",
+        "https://pokecards-collector.ayfri.com/france/sets/wizards-black-star-promos",
+        "https://pokedropthat.com/collections/basep"
+      ],
+      "note": "Not in corroborated 26-card French checklist; not an integration candidate."
+    },
+    {
+      "set": "basep",
+      "id": "basep-47",
+      "number": "47",
+      "name": "Mew",
+      "image": null,
+      "status": "outside-corroborated-french-checklist",
+      "sources": [
+        "https://www.pokepedia.fr/Promo_Wizards",
+        "https://pokecards-collector.ayfri.com/france/sets/wizards-black-star-promos",
+        "https://pokedropthat.com/collections/basep"
+      ],
+      "note": "Not in corroborated 26-card French checklist; not an integration candidate."
+    },
+    {
+      "set": "basep",
+      "id": "basep-48",
+      "number": "48",
+      "name": "Articuno",
+      "image": null,
+      "status": "outside-corroborated-french-checklist",
+      "sources": [
+        "https://www.pokepedia.fr/Promo_Wizards",
+        "https://pokecards-collector.ayfri.com/france/sets/wizards-black-star-promos",
+        "https://pokedropthat.com/collections/basep"
+      ],
+      "note": "Not in corroborated 26-card French checklist; not an integration candidate."
+    },
+    {
+      "set": "basep",
+      "id": "basep-49",
+      "number": "49",
+      "name": "Snorlax",
+      "image": null,
+      "status": "outside-corroborated-french-checklist",
+      "sources": [
+        "https://www.pokepedia.fr/Promo_Wizards",
+        "https://pokecards-collector.ayfri.com/france/sets/wizards-black-star-promos",
+        "https://pokedropthat.com/collections/basep"
+      ],
+      "note": "Not in corroborated 26-card French checklist; not an integration candidate."
+    },
+    {
+      "set": "basep",
+      "id": "basep-50",
+      "number": "50",
+      "name": "Celebi",
+      "image": null,
+      "status": "outside-corroborated-french-checklist",
+      "sources": [
+        "https://www.pokepedia.fr/Promo_Wizards",
+        "https://pokecards-collector.ayfri.com/france/sets/wizards-black-star-promos",
+        "https://pokedropthat.com/collections/basep"
+      ],
+      "note": "Not in corroborated 26-card French checklist; not an integration candidate."
+    },
+    {
+      "set": "basep",
+      "id": "basep-51",
+      "number": "51",
+      "name": "Rapidash",
+      "image": null,
+      "status": "outside-corroborated-french-checklist",
+      "sources": [
+        "https://www.pokepedia.fr/Promo_Wizards",
+        "https://pokecards-collector.ayfri.com/france/sets/wizards-black-star-promos",
+        "https://pokedropthat.com/collections/basep"
+      ],
+      "note": "Not in corroborated 26-card French checklist; not an integration candidate."
+    },
+    {
+      "set": "basep",
+      "id": "basep-52",
+      "number": "52",
+      "name": "Ho-oh",
+      "image": null,
+      "status": "outside-corroborated-french-checklist",
+      "sources": [
+        "https://www.pokepedia.fr/Promo_Wizards",
+        "https://pokecards-collector.ayfri.com/france/sets/wizards-black-star-promos",
+        "https://pokedropthat.com/collections/basep"
+      ],
+      "note": "Not in corroborated 26-card French checklist; not an integration candidate."
+    },
+    {
+      "set": "basep",
+      "id": "basep-53",
+      "number": "53",
+      "name": "Suicune",
+      "image": null,
+      "status": "outside-corroborated-french-checklist",
+      "sources": [
+        "https://www.pokepedia.fr/Promo_Wizards",
+        "https://pokecards-collector.ayfri.com/france/sets/wizards-black-star-promos",
+        "https://pokedropthat.com/collections/basep"
+      ],
+      "note": "Not in corroborated 26-card French checklist; not an integration candidate."
     }
-  ]
+  ],
+  "setReviews": {
+    "basep": {
+      "internationalExpected": 53,
+      "frenchChecklist": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        14,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "frenchActual": 26,
+      "status": "checklist-matched"
+    }
+  }
 }
