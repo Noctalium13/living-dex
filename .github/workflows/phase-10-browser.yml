@@ -1,6 +1,11 @@
 name: Phase 10 browser validation
 on:
   workflow_dispatch:
+    inputs:
+      cloud:
+        description: Run real Supabase integration using dedicated test accounts
+        type: boolean
+        default: false
 permissions:
   contents: read
 jobs:
@@ -25,3 +30,21 @@ jobs:
       - run: node scripts/test-phase-10-browser.cjs
         env:
           PREVIEW_URL: http://127.0.0.1:8765
+  cloud:
+    if: inputs.cloud
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save --package-lock=false @supabase/supabase-js@2
+      - run: node scripts/test-tcg-supabase-real.cjs
+        env:
+          TCG_TEST_URL: ${{ secrets.TCG_TEST_URL }}
+          TCG_TEST_ANON_KEY: ${{ secrets.TCG_TEST_ANON_KEY }}
+          TCG_TEST_EMAIL_A: ${{ secrets.TCG_TEST_EMAIL_A }}
+          TCG_TEST_PASSWORD_A: ${{ secrets.TCG_TEST_PASSWORD_A }}
+          TCG_TEST_EMAIL_B: ${{ secrets.TCG_TEST_EMAIL_B }}
+          TCG_TEST_PASSWORD_B: ${{ secrets.TCG_TEST_PASSWORD_B }}
