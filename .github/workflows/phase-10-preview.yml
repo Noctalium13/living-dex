@@ -1,0 +1,26 @@
+name: Phase 10 preview package
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/test-tcg-catalog.cjs
+      - run: node scripts/test-tcg-sync.cjs
+      - name: Package static preview
+        run: |
+          mkdir -p preview
+          git archive HEAD | tar -x -C preview
+          rm -rf preview/.github preview/supabase preview/scripts
+          printf '%s\n' 'Serve this directory over HTTP on a separate origin. Do not open index.html via file://. Use a disposable account for cloud tests.' > preview/PREVIEW.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: living-dex-phase-10-preview
+          path: preview/
+          retention-days: 7
