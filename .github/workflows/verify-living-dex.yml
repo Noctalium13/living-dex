@@ -34,6 +34,7 @@ jobs:
           page.on('pageerror',e=>errors.push(e.message));
           await page.goto('file://'+process.cwd()+'/index.html');
           await page.waitForSelector('#spheriaLanding .spheria-ball-tile');
+          await page.waitForFunction(()=>{const img=document.querySelector('.spheria-official-logo');return img?.complete && img.naturalWidth>0});
           await page.locator('#spheriaLanding button').filter({hasText:'Apparence'}).click();
           for(const mode of ['light','dark','system']){
             await page.locator('#spheriaAppearance input[value="'+mode+'"]').check();
@@ -331,6 +332,19 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
+      - name: Générer les icônes officielles PokéSpheria
+        run: |
+          python3 -m pip install --user --break-system-packages Pillow
+          python3 - <<'PY'
+          from PIL import Image
+          with Image.open('assets/pokespheria-logo.png') as source:
+              assert source.width == source.height, 'Le logo doit être carré'
+              for size in (192, 512):
+                  path = f'icon-{size}.png'
+                  source.convert('RGBA').resize((size, size), Image.Resampling.LANCZOS).save(path)
+                  with Image.open(path) as icon:
+                      assert icon.size == (size, size)
+          PY
       - uses: actions/configure-pages@v5
       - uses: actions/jekyll-build-pages@v1
         with:
