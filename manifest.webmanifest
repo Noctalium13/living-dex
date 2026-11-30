@@ -1,11 +1,11 @@
 {
-  "name": "Mon Living Dex",
-  "short_name": "Living Dex",
+  "name": "PokéSpheria",
+  "short_name": "PokéSpheria",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#f4f6fb",
-  "theme_color": "#172554",
-  "description": "Suivi local de ton Living Dex Pokémon",
+  "theme_color": "#08152f",
+  "description": "Votre univers Pokémon. — By Noctalium13",
   "id": "./",
   "scope": "./",
   "icons": [
