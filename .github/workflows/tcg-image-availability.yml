@@ -1,12 +1,6 @@
 name: TCG image availability
 on:
   workflow_dispatch:
-  push:
-    branches: [phase-10]
-    paths:
-      - scripts/check-tcg-image-overlay.cjs
-      - .github/workflows/tcg-image-availability.yml
-      - data/tcg-image-overlay.json
 permissions:
   contents: read
 jobs:

@@ -1,11 +1,6 @@
 name: TCG supplemental variants
 on:
   workflow_dispatch:
-  push:
-    branches: [phase-10]
-    paths:
-      - scripts/audit-tcg-supplemental-variants.cjs
-      - .github/workflows/tcg-supplemental-variants.yml
 permissions:
   contents: write
 jobs:

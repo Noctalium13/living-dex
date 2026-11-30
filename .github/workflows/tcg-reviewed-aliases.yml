@@ -1,12 +1,6 @@
 name: TCG reviewed aliases
 on:
   workflow_dispatch:
-  push:
-    branches: [phase-10]
-    paths:
-      - .github/workflows/tcg-reviewed-aliases.yml
-      - scripts/validate-tcg-reviewed-aliases.cjs
-      - data/tcg-reviewed-aliases.json
 permissions:
   contents: write
 jobs:

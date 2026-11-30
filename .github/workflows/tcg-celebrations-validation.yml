@@ -1,12 +1,6 @@
 name: TCG Celebrations validation
 on:
   workflow_dispatch:
-  push:
-    branches: [phase-10]
-    paths:
-      - .github/workflows/tcg-celebrations-validation.yml
-      - scripts/validate-tcg-celebrations.cjs
-      - data/tcg-celebrations-alias-candidates.json
 permissions:
   contents: write
 jobs:
