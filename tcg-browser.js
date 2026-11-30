@@ -162,8 +162,9 @@ globe:'<circle cx="12" cy="12" r="10" fill="#38bdf8"/><ellipse cx="12" cy="12" r
 cloud:'<path d="M6 20a5 5 0 0 1-1-10 7 7 0 0 1 13-2 6 6 0 0 1 0 12Z" fill="#38bdf8"/><path d="m8 14 4-4 4 4m-4-4v8"/>'
 };
 function icon(key){const svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('aria-hidden','true');svg.setAttribute('fill','none');svg.setAttribute('stroke','#172033');svg.setAttribute('stroke-width','1.5');svg.innerHTML=paths[key];return svg;}
-const home=document.createElement('button');home.type='button';home.className='secondary home-current';home.textContent='Mon Living Dex';home.setAttribute('aria-current','page');home.onclick=()=>document.getElementById('homeMenu').open=false;
-const groups=[['Collection & Suivi','#38bdf8',[[home,'ball'],['trainerOpen','person'],['showRules','rules']]],['Exploration & Encyclopédies','#4ade80',[['exploreOpen','map'],['itemsOpen','bag']]],['Jeux & Cartes','#a78bfa',[['physicalOpen','game'],[cards,'cards']]],['Paramètres & Données','#facc15',[['languageOpen','globe'],['cloudOpen','cloud']]]];
+const home=document.createElement('button');home.type='button';home.className='secondary home-current';home.textContent='Mon Living Dex';home.setAttribute('aria-current','page');home.onclick=()=>{location.hash='dex';document.getElementById('homeMenu').open=false;};
+const landing=document.createElement('button');landing.type='button';landing.className='secondary';landing.id='spheriaHomeOpen';landing.textContent='Accueil PokéSpheria';landing.onclick=()=>{location.hash='';};
+const groups=[['PokéSpheria','#d4af55',[[landing,'ball']]],['Collection & Suivi','#38bdf8',[[home,'ball'],['trainerOpen','person'],['showRules','rules']]],['Exploration & Encyclopédies','#4ade80',[['exploreOpen','map'],['itemsOpen','bag']]],['Jeux & Cartes','#a78bfa',[['physicalOpen','game'],[cards,'cards']]],['Paramètres & Données','#facc15',[['languageOpen','globe'],['cloudOpen','cloud']]]];
 for(const [title,color,entries] of groups){const section=document.createElement('section');section.className='home-menu-group';section.style.setProperty('--group-accent',color);const h=document.createElement('h3');h.textContent=title;section.append(h);for(const [ref,key] of entries){const b=typeof ref==='string'?document.getElementById(ref):ref;if(!b)continue;b.classList.add('home-menu-entry');b.style.setProperty('--menu-icon','url("data:image/svg+xml,'+encodeURIComponent(new XMLSerializer().serializeToString(icon(key)))+'")');section.append(b);}menu.append(section);}
 const style=document.createElement('style');style.textContent=`
 #homeMenu nav{max-height:min(72dvh,680px);overflow-y:auto;overscroll-behavior:contain;gap:8px;padding:10px}
@@ -191,7 +192,7 @@ function install(host,back,dialog){
  for(const original of group.querySelectorAll('button')){
  const b=original.cloneNode(true);b.removeAttribute('id');b.removeAttribute('aria-current');b.classList.remove('home-current');b.onclick=()=>{
  details.open=false;if(dialog?.open)dialog.close();
- if(original.classList.contains('home-current')){goHome();return;}
+ if(original.classList.contains('home-current')){location.hash='dex';return;}
  if(!['exploreOpen','itemsOpen','physicalOpen','pocketOpen'].includes(original.id))goHome();
  original.click();
  };section.append(b);
@@ -219,5 +220,25 @@ const style=document.createElement('style');style.textContent=`
 .module-menu nav button{display:flex;align-items:center;gap:8px;text-align:left;width:100%;min-height:44px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;font-size:14px}
 .module-menu nav button::before{content:'';flex:0 0 24px;height:24px;background:var(--menu-icon) center/contain no-repeat}
 .tcg-head{overflow:visible}.tcg-head .module-menu{z-index:6}
+`;document.head.append(style);
+})();
+
+/* PokéSpheria landing: existing launchers remain the single source of navigation. */
+(()=>{
+const root=document.createElement('section');root.id='spheriaLanding';root.setAttribute('aria-label','Accueil PokéSpheria');
+root.innerHTML='<div class="spheria-hero"><h1>PokéSpheria</h1><p>Votre univers Pokémon.</p><small>By Noctalium13</small></div><div class="spheria-grid"></div>';
+document.body.prepend(root);
+const menu=document.querySelector('#homeMenu nav');
+const entries=[['Mon Living Dex','🔴','#dc5265',menu.querySelector('.home-current')],['Cartes Pokémon','🃏','#60a5fa',[...menu.querySelectorAll('button')].find(b=>b.textContent.trim()==='Cartes Pokémon')],['Explorateur de lieux','🗺️','#34d399',document.getElementById('exploreOpen')],['Encyclopédie des objets','🎒','#fb923c',document.getElementById('itemsOpen')],['Jeux et consoles Pokémon','🎮','#a78bfa',document.getElementById('physicalOpen')]];
+for(const [name,icon,color,launcher] of entries){if(!launcher)continue;const b=document.createElement('button');b.type='button';b.style.setProperty('--module-color',color);b.textContent=icon+' '+name;b.onclick=()=>launcher.click();root.querySelector('.spheria-grid').append(b);}
+const settings=document.createElement('button');settings.type='button';settings.textContent='☰ Menu';settings.onclick=()=>{location.hash='dex';document.getElementById('homeMenu').open=true;};root.append(settings);
+function route(){document.body.classList.toggle('spheria-home',!location.hash);}
+window.addEventListener('hashchange',route);window.addEventListener('popstate',route);route();
+const style=document.createElement('style');style.textContent=`
+#spheriaLanding{display:none;max-width:760px;margin:auto;padding:24px 16px;min-height:100dvh;color:#fff;background:radial-gradient(ellipse at top,#243d70,#08152f 65%)}
+body.spheria-home #spheriaLanding{display:block}
+body.spheria-home #homeHeader,body.spheria-home>main,body.spheria-home>footer{display:none!important}
+.spheria-hero{text-align:center;padding:36px 0;color:#e8c66c}.spheria-hero h1{font-size:clamp(32px,8vw,52px)}.spheria-hero p{color:#fff}.spheria-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:20px 0}.spheria-grid button{min-height:100px;background:#142644;color:white;border:2px solid var(--module-color);border-radius:16px}
+#exploreDialog{--accent:#34d399}#itemsDialog{--accent:#fb923c}#physicalDialog{--accent:#a78bfa}.tcg-view,#pocketDialog{--accent:#60a5fa}.tcg-head{border-bottom:3px solid var(--accent)}
 `;document.head.append(style);
 })();
