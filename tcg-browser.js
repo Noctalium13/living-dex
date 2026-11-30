@@ -21,30 +21,35 @@ exportBtn.onclick=()=>{if(storageError||!validCollection(owned)){backupNotice.te
 importBtn.onclick=()=>file.click();
 const cloudSave=make('button','Sauvegarder en ligne'),cloudLoad=make('button','Restaurer depuis le cloud');
 backupBar.append(cloudSave,cloudLoad);
-let cloudBusy=false;
-async function cloudAction(restore){
-if(cloudBusy)return;cloudBusy=true;cloudSave.disabled=cloudLoad.disabled=true;
+let cloudBusy=false,cloudTimer;
+const autoKey=storageKey+'.autoAccount',dirtyKey=storageKey+'.pending';
+const auto=make('input');auto.type='checkbox';const autoLabel=make('label',' Synchronisation automatique');autoLabel.prepend(auto);backupBar.append(autoLabel);auto.checked=!!localStorage.getItem(autoKey);
+function queueSync(){localStorage.setItem(dirtyKey,'1');clearTimeout(cloudTimer);if(auto.checked&&navigator.onLine)cloudTimer=setTimeout(()=>cloudAction(false,true),1200);}
+auto.onchange=async()=>{if(!auto.checked){localStorage.removeItem(autoKey);return;}try{const client=globalThis.LivingDexCloudClient;const {data}=await client.auth.getUser();if(!data?.user)throw Error('Connexion requise');localStorage.setItem(autoKey,data.user.id);queueSync();}catch(e){auto.checked=false;backupNotice.textContent=e.message;}};
+window.addEventListener('online',()=>{if(auto.checked&&localStorage.getItem(dirtyKey))queueSync();});
+async function cloudAction(restore,automatic=false){
+if(cloudBusy){if(automatic)cloudTimer=setTimeout(()=>cloudAction(false,true),1500);return;}cloudBusy=true;cloudSave.disabled=cloudLoad.disabled=true;
 try{
 const client=globalThis.LivingDexCloudClient;if(!client||!globalThis.LivingDexTCGSync)throw Error('Service en ligne indisponible');
 const {data,error}=await client.auth.getUser();if(error||!data?.user)throw Error('Connexion au compte requise');
-const uid=data.user.id,revisionKey=storageKey+'.cloudRevision.'+uid,remote=await LivingDexTCGSync.pull(client,uid,collection);
+const uid=data.user.id;if(automatic&&localStorage.getItem(autoKey)!==uid)throw Error('Synchronisation suspendue : compte différent');const revisionKey=storageKey+'.cloudRevision.'+uid,remote=await LivingDexTCGSync.pull(client,uid,collection);
 if(remote&&!validCollection(remote.collection))throw Error('Sauvegarde distante invalide');
 if(restore){
 if(!remote)throw Error('Aucune sauvegarde distante');
 if(!confirm('Remplacer la collection locale '+label+' par la sauvegarde distante ?'))return;
-localStorage.setItem(storageKey,JSON.stringify(remote.collection));owned=remote.collection;localStorage.setItem(revisionKey,remote.revision);storageError=false;detail.hidden=true;render();refreshGlobal();backupNotice.textContent='Collection restaurée.';
+localStorage.setItem(storageKey,JSON.stringify(remote.collection));owned=remote.collection;localStorage.setItem(revisionKey,remote.revision);localStorage.removeItem(dirtyKey);storageError=false;detail.hidden=true;render();refreshGlobal();backupNotice.textContent='Collection restaurée.';
 }else{
 if(storageError||!validCollection(owned))throw Error('Sauvegarde locale invalide');
 if(remote&&localStorage.getItem(revisionKey)!==remote.revision&&JSON.stringify(remote.collection)!==JSON.stringify(owned))throw Error('Collections différentes : exportez les deux sauvegardes avant résolution. Aucun écrasement effectué.');
-const result=await LivingDexTCGSync.push(client,uid,collection,owned,remote?.revision??null);
+const snapshot=JSON.stringify(owned);const result=await LivingDexTCGSync.push(client,uid,collection,JSON.parse(snapshot),remote?.revision??null);
 if(result.conflict)throw Error('Conflit détecté : aucune donnée écrasée');
-localStorage.setItem(revisionKey,result.revision);backupNotice.textContent='Sauvegarde en ligne réussie.';
+localStorage.setItem(revisionKey,result.revision);if(JSON.stringify(owned)===snapshot)localStorage.removeItem(dirtyKey);else queueSync();backupNotice.textContent='Sauvegarde en ligne réussie.';
 }
 }catch(e){backupNotice.textContent=e.message;}finally{cloudBusy=false;cloudSave.disabled=cloudLoad.disabled=false;}
 }
 cloudSave.onclick=()=>cloudAction(false);cloudLoad.onclick=()=>cloudAction(true);
 
-file.onchange=async()=>{try{const f=file.files[0];if(!f)return;if(f.size>20*1024*1024)throw Error('Fichier trop volumineux');const data=JSON.parse(await f.text());if(data.version!==1||data.module!==moduleName||!validCollection(data.collection))throw Error('Sauvegarde incompatible');if(!confirm('Remplacer uniquement la collection '+label+' par cette sauvegarde ?'))return;localStorage.setItem(storageKey,JSON.stringify(data.collection));owned=data.collection;storageError=false;detail.hidden=true;render();refreshGlobal();backupNotice.textContent='Collection importée.';}catch(e){backupNotice.textContent='Import refusé : '+e.message;}finally{file.value='';}};
+file.onchange=async()=>{try{const f=file.files[0];if(!f)return;if(f.size>20*1024*1024)throw Error('Fichier trop volumineux');const data=JSON.parse(await f.text());if(data.version!==1||data.module!==moduleName||!validCollection(data.collection))throw Error('Sauvegarde incompatible');if(!confirm('Remplacer uniquement la collection '+label+' par cette sauvegarde ?'))return;localStorage.setItem(storageKey,JSON.stringify(data.collection));owned=data.collection;storageError=false;queueSync();detail.hidden=true;render();refreshGlobal();backupNotice.textContent='Collection importée.';}catch(e){backupNotice.textContent='Import refusé : '+e.message;}finally{file.value='';}};
 const key=c=>JSON.stringify([lang.value,set.value,c.id]);
 const quantity=c=>owned[key(c)]||0;
 const filter=make('select');for(const [v,n] of [['all','Toutes les cartes'],['owned','Obtenues'],['missing','Non obtenues']])filter.add(new Option(n,v));dialog.insertBefore(filter,status);filter.onchange=()=>render();
@@ -56,13 +61,13 @@ const normalize=v=>String(v??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'')
 const detail=make('section');detail.hidden=true;dialog.insertBefore(detail,grid);
 function showDetail(c){detail.replaceChildren();detail.hidden=false;const back=make('button','Fermer la fiche');back.onclick=()=>{detail.hidden=true;};detail.append(back,make('h3',c.name),make('p','Numéro : '+c.localId),make('p','Langue : '+lang.options[lang.selectedIndex].text));if(c.image){const img=make('img');img.src=c.image;img.alt=c.name;img.style.cssText='max-width:220px;width:100%';detail.append(img);}
 const label=make('label','Quantité possédée '),input=make('input');input.type='number';input.min='0';input.max='999999';input.step='1';input.value=String(quantity(c));label.append(input);const save=make('button','Enregistrer'),notice=make('p');save.disabled=storageError||unverified;if(unverified)notice.textContent='Disponibilité numérique non confirmée : saisie désactivée.'; if(storageError)notice.textContent='Sauvegarde inaccessible ou invalide : modification bloquée.';
-save.onclick=()=>{const n=Number(input.value);if(input.value===''||!Number.isSafeInteger(n)||n<0||n>999999){notice.textContent='Quantité invalide';return;}const next={...owned};if(n)next[key(c)]=n;else delete next[key(c)];try{localStorage.setItem(storageKey,JSON.stringify(next));owned=next;notice.textContent='Enregistré';render();refreshGlobal();}catch{notice.textContent='Échec de la sauvegarde';}};detail.append(label,save,notice);detail.scrollIntoView({block:'nearest'});}
+save.onclick=()=>{const n=Number(input.value);if(input.value===''||!Number.isSafeInteger(n)||n<0||n>999999){notice.textContent='Quantité invalide';return;}const next={...owned};if(n)next[key(c)]=n;else delete next[key(c)];try{localStorage.setItem(storageKey,JSON.stringify(next));owned=next;queueSync();notice.textContent='Enregistré';render();refreshGlobal();}catch{notice.textContent='Échec de la sauvegarde';}};detail.append(label,save,notice);detail.scrollIntoView({block:'nearest'});}
 
 function renderCandidates(q){candidateSection.replaceChildren();if(!candidates.length)return;candidateSection.append(make('h3','Variantes supplémentaires à vérifier ('+candidates.length+')'),make('p','Non incluses dans les compteurs ni dans la collection principale.'));for(const c of candidates.filter(c=>normalize(c.name).includes(q)||normalize(c.localId).includes(q))){const item=make('p',String(c.name||c.id)+' · '+String(c.localId||c.id));candidateSection.append(item);}}
 function render(){const q=normalize(search.value.trim());const found=cards.filter(c=>(normalize(c.name).includes(q)||normalize(c.localId).includes(q))&&(filter.value==='all'||(filter.value==='owned'?quantity(c)>0:quantity(c)===0)));const obtained=cards.filter(c=>quantity(c)>0).length;const total=cards.reduce((n,c)=>n+quantity(c),0);summary.textContent=unverified?'Catalogue indicatif — exclu des statistiques Live':obtained+' / '+cards.length+' cartes différentes obtenues · '+(cards.length-obtained)+' manquantes · '+total+' exemplaires · '+(cards.length?Math.round(obtained/cards.length*100):0)+' %';grid.replaceChildren();renderCandidates(q);status.textContent=(unverified?'Disponibilité non confirmée · ':'')+found.length+' / '+cards.length+' cartes référencées · '+cards.filter(c=>quantity(c)>0).length+' obtenues';for(const c of found){const tile=make('button');tile.type='button';tile.className='secondary';tile.onclick=()=>showDetail(c);if(c.image){const img=make('img');img.src=c.image;img.alt=c.name;img.loading='lazy';img.style.width='100%';img.onerror=()=>img.remove();tile.append(img);}tile.append(make('strong',c.name),make('p',String(c.localId)),make('p',unverified?'À vérifier':quantity(c)>0?'Obtenu × '+quantity(c):'Non obtenu'));grid.append(tile);}}
 async function loadCards(){const t=++token;detail.hidden=true;summary.textContent='';cards=[];candidates=[];candidateSection.replaceChildren();grid.replaceChildren();status.textContent='Chargement…';if(!set.value){status.textContent=live?'Aucune extension Live vérifiée pour cette langue. Le catalogue physique ne sera pas utilisé comme substitut.':'Aucune extension';return;}try{const d=await LivingDexTCGCatalog.cards(set.value,lang.value,collection,live);if(t!==token)return;unverified=live&&d.liveEligibility!=='verified';cards=d.cards;candidates=d.candidates||[];render();}catch(e){if(t===token)status.textContent='Chargement impossible : '+e.message;}}
 async function loadSets(){refreshGlobal();const t=++token;detail.hidden=true;summary.textContent='';set.replaceChildren();grid.replaceChildren();cards=[];candidates=[];candidateSection.replaceChildren();status.textContent='Chargement…';try{const [list,cat]=await Promise.all([LivingDexTCGCatalog.sets(collection,lang.value,live),fetch('data/tcg-sets.json').then(r=>{if(!r.ok)throw Error('Catalogue');return r.json()})]);if(t!==token)return;const names=new Map(cat.sets.map(s=>[s.id,s.localized[lang.value]?.name]));for(const s of list.filter(s=>s.localized))set.add(new Option((names.get(s.id)||s.id)+(live&&s.liveEligibility!=='verified'?' — à vérifier':''),s.id));await loadCards();}catch(e){if(t===token)status.textContent='Chargement impossible : '+e.message;}}
-button.onclick=()=>{dialog.showModal();loadSets();};lang.onchange=loadSets;set.onchange=loadCards;search.oninput=render;
+button.onclick=()=>{dialog.showModal();loadSets();if(auto.checked&&localStorage.getItem(dirtyKey))queueSync();};lang.onchange=loadSets;set.onchange=loadCards;search.oninput=render;
 }
 mount('physical');
 mount('live');
