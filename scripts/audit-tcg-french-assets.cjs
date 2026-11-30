@@ -1,7 +1,8 @@
 const fs=require('node:fs/promises');
 const index=require('../data/tcg-cards/index.json');
 const catalog=require('../data/tcg-sets.json');
-const pocket=new Set(['B1a','B2']);
+const classification=require('../data/tcg-collection-classification.json');
+const pocket=new Set(Object.entries(classification.entries).filter(([,v])=>v.collection==='pocket').map(([id])=>id));
 async function check(url){try{const r=await fetch(url,{headers:{Range:'bytes=0-31'},signal:AbortSignal.timeout(12000),redirect:'error'});const type=r.headers.get('content-type')||'';await r.body?.cancel();return r.ok&&type.startsWith('image/')?'available':[404,410].includes(r.status)?'missing':'unverified';}catch{return 'unverified';}}
 (async()=>{
 const gaps=[],probes=[],excluded=[];
