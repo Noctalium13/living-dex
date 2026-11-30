@@ -1,0 +1,3718 @@
+{
+  "version": 1,
+  "language": "en",
+  "status": "collision-checked-not-visual-certified",
+  "count": 498,
+  "entries": [
+    {
+      "primarySet": "base2",
+      "primaryId": "base2-57",
+      "secondarySet": "base2",
+      "secondaryId": "base2-57",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "basep",
+      "primaryId": "basep-24",
+      "secondarySet": "basep",
+      "secondaryId": "basep-24",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "base4",
+      "primaryId": "base4-82",
+      "secondarySet": "base4",
+      "secondaryId": "base4-82",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "base4",
+      "primaryId": "base4-83",
+      "secondarySet": "base4",
+      "secondaryId": "base4-83",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "ex6",
+      "primaryId": "ex6-70",
+      "secondarySet": "ex6",
+      "secondaryId": "ex6-70",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "ex6",
+      "primaryId": "ex6-71",
+      "secondarySet": "ex6",
+      "secondaryId": "ex6-71",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "ex6",
+      "primaryId": "ex6-91",
+      "secondarySet": "ex6",
+      "secondaryId": "ex6-91",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "ex6",
+      "primaryId": "ex6-96",
+      "secondarySet": "ex6",
+      "secondaryId": "ex6-96",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "ex7",
+      "primaryId": "ex7-107",
+      "secondarySet": "ex7",
+      "secondaryId": "ex7-107",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "ex7",
+      "primaryId": "ex7-108",
+      "secondarySet": "ex7",
+      "secondaryId": "ex7-108",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "ex7",
+      "primaryId": "ex7-109",
+      "secondarySet": "ex7",
+      "secondaryId": "ex7-109",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "ex8",
+      "primaryId": "ex8-105",
+      "secondarySet": "ex8",
+      "secondaryId": "ex8-105",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "ex8",
+      "primaryId": "ex8-106",
+      "secondarySet": "ex8",
+      "secondaryId": "ex8-106",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "ex8",
+      "primaryId": "ex8-107",
+      "secondarySet": "ex8",
+      "secondaryId": "ex8-107",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "ex12",
+      "primaryId": "ex12-90",
+      "secondarySet": "ex12",
+      "secondaryId": "ex12-90",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "ex12",
+      "primaryId": "ex12-91",
+      "secondarySet": "ex12",
+      "secondaryId": "ex12-91",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "ex12",
+      "primaryId": "ex12-92",
+      "secondarySet": "ex12",
+      "secondaryId": "ex12-92",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "ex13",
+      "primaryId": "ex13-102",
+      "secondarySet": "ex13",
+      "secondaryId": "ex13-102",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "ex14",
+      "primaryId": "ex14-99",
+      "secondarySet": "ex14",
+      "secondaryId": "ex14-99",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "ex14",
+      "primaryId": "ex14-100",
+      "secondarySet": "ex14",
+      "secondaryId": "ex14-100",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "ex15",
+      "primaryId": "ex15-56",
+      "secondarySet": "ex15",
+      "secondaryId": "ex15-56",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "ex15",
+      "primaryId": "ex15-57",
+      "secondarySet": "ex15",
+      "secondaryId": "ex15-57",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "ex15",
+      "primaryId": "ex15-100",
+      "secondarySet": "ex15",
+      "secondaryId": "ex15-100",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "ex15",
+      "primaryId": "ex15-101",
+      "secondarySet": "ex15",
+      "secondaryId": "ex15-101",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "ex16",
+      "primaryId": "ex16-100",
+      "secondarySet": "ex16",
+      "secondaryId": "ex16-100",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "ex16",
+      "primaryId": "ex16-101",
+      "secondarySet": "ex16",
+      "secondaryId": "ex16-101",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "ex16",
+      "primaryId": "ex16-102",
+      "secondarySet": "ex16",
+      "secondaryId": "ex16-102",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "dp1",
+      "primaryId": "dp1-65",
+      "secondarySet": "dp1",
+      "secondaryId": "dp1-65",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "dp1",
+      "primaryId": "dp1-66",
+      "secondarySet": "dp1",
+      "secondaryId": "dp1-66",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "dp1",
+      "primaryId": "dp1-67",
+      "secondarySet": "dp1",
+      "secondaryId": "dp1-67",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "dp1",
+      "primaryId": "dp1-68",
+      "secondarySet": "dp1",
+      "secondaryId": "dp1-68",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "dp2",
+      "primaryId": "dp2-37",
+      "secondarySet": "dp2",
+      "secondaryId": "dp2-37",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "dp2",
+      "primaryId": "dp2-65",
+      "secondarySet": "dp2",
+      "secondaryId": "dp2-65",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "dp2",
+      "primaryId": "dp2-66",
+      "secondarySet": "dp2",
+      "secondaryId": "dp2-66",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "dp2",
+      "primaryId": "dp2-67",
+      "secondarySet": "dp2",
+      "secondaryId": "dp2-67",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "dp2",
+      "primaryId": "dp2-91",
+      "secondarySet": "dp2",
+      "secondaryId": "dp2-91",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "dp3",
+      "primaryId": "dp3-39",
+      "secondarySet": "dp3",
+      "secondaryId": "dp3-39",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "dp3",
+      "primaryId": "dp3-68",
+      "secondarySet": "dp3",
+      "secondaryId": "dp3-68",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "dp3",
+      "primaryId": "dp3-69",
+      "secondarySet": "dp3",
+      "secondaryId": "dp3-69",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "dp3",
+      "primaryId": "dp3-70",
+      "secondarySet": "dp3",
+      "secondaryId": "dp3-70",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "dp3",
+      "primaryId": "dp3-71",
+      "secondarySet": "dp3",
+      "secondaryId": "dp3-71",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "dp3",
+      "primaryId": "dp3-72",
+      "secondarySet": "dp3",
+      "secondaryId": "dp3-72",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "dp3",
+      "primaryId": "dp3-97",
+      "secondarySet": "dp3",
+      "secondaryId": "dp3-97",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "dp4",
+      "primaryId": "dp4-29",
+      "secondarySet": "dp4",
+      "secondaryId": "dp4-29",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "dp4",
+      "primaryId": "dp4-56",
+      "secondarySet": "dp4",
+      "secondaryId": "dp4-56",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "dp4",
+      "primaryId": "dp4-57",
+      "secondarySet": "dp4",
+      "secondaryId": "dp4-57",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "dp4",
+      "primaryId": "dp4-91",
+      "secondarySet": "dp4",
+      "secondaryId": "dp4-91",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "dp5",
+      "primaryId": "dp5-33",
+      "secondarySet": "dp5",
+      "secondaryId": "dp5-33",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "dp5",
+      "primaryId": "dp5-49",
+      "secondarySet": "dp5",
+      "secondaryId": "dp5-49",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "dp6",
+      "primaryId": "dp6-42",
+      "secondarySet": "dp6",
+      "secondaryId": "dp6-42",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "dp6",
+      "primaryId": "dp6-76",
+      "secondarySet": "dp6",
+      "secondaryId": "dp6-76",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "dp6",
+      "primaryId": "dp6-77",
+      "secondarySet": "dp6",
+      "secondaryId": "dp6-77",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "dp6",
+      "primaryId": "dp6-78",
+      "secondarySet": "dp6",
+      "secondaryId": "dp6-78",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "dp6",
+      "primaryId": "dp6-79",
+      "secondarySet": "dp6",
+      "secondaryId": "dp6-79",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "dp6",
+      "primaryId": "dp6-80",
+      "secondarySet": "dp6",
+      "secondaryId": "dp6-80",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "dp6",
+      "primaryId": "dp6-81",
+      "secondarySet": "dp6",
+      "secondaryId": "dp6-81",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "dp6",
+      "primaryId": "dp6-82",
+      "secondarySet": "dp6",
+      "secondaryId": "dp6-82",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "bw6",
+      "primaryId": "bw6-117",
+      "secondarySet": "bw6",
+      "secondaryId": "bw6-117",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "bw6",
+      "primaryId": "bw6-118",
+      "secondarySet": "bw6",
+      "secondaryId": "bw6-118",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "bw9",
+      "primaryId": "bw9-40",
+      "secondarySet": "bw9",
+      "secondaryId": "bw9-40",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "bw9",
+      "primaryId": "bw9-43",
+      "secondarySet": "bw9",
+      "secondaryId": "bw9-43",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY07",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY07",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY08",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY08",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY09",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY09",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY17",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY17",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY18",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY18",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY19",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY19",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY20",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY20",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY25",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY25",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY28",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY28",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY29",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY29",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY30",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY30",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY34",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY34",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY35",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY35",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY41",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY41",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY42",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY42",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY43",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY43",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY44",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY44",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY45",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY45",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY53",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY53",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY54",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY54",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY55",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY55",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY61",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY61",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY62",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY62",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY63",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY63",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY66",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY66",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY69",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY69",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY70",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY70",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY71",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY71",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY72",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY72",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY73",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY73",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY84",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY84",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY85",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY85",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY86",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY86",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY87",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY87",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY97",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY97",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY98",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY98",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY102",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY102",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY103",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY103",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY104",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY104",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY106",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY106",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY107",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY107",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY108",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY108",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY121",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY121",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY122",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY122",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY123",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY123",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY124",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY124",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY125",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY125",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY126",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY126",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY133",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY133",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY148",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY148",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY149",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY149",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY150",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY150",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY151",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY151",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY153",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY153",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY157",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY157",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY170",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY170",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xyp",
+      "primaryId": "xyp-XY173",
+      "secondarySet": "xyp",
+      "secondaryId": "xyp-XY173",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy1",
+      "primaryId": "xy1-1",
+      "secondarySet": "xy1",
+      "secondaryId": "xy1-1",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy1",
+      "primaryId": "xy1-2",
+      "secondarySet": "xy1",
+      "secondaryId": "xy1-2",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy1",
+      "primaryId": "xy1-29",
+      "secondarySet": "xy1",
+      "secondaryId": "xy1-29",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy1",
+      "primaryId": "xy1-30",
+      "secondarySet": "xy1",
+      "secondaryId": "xy1-30",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy1",
+      "primaryId": "xy1-46",
+      "secondarySet": "xy1",
+      "secondaryId": "xy1-46",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy1",
+      "primaryId": "xy1-79",
+      "secondarySet": "xy1",
+      "secondaryId": "xy1-79",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy1",
+      "primaryId": "xy1-80",
+      "secondarySet": "xy1",
+      "secondaryId": "xy1-80",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy1",
+      "primaryId": "xy1-97",
+      "secondarySet": "xy1",
+      "secondaryId": "xy1-97",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy1",
+      "primaryId": "xy1-141",
+      "secondarySet": "xy1",
+      "secondaryId": "xy1-141",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy1",
+      "primaryId": "xy1-142",
+      "secondarySet": "xy1",
+      "secondaryId": "xy1-142",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy1",
+      "primaryId": "xy1-143",
+      "secondarySet": "xy1",
+      "secondaryId": "xy1-143",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy1",
+      "primaryId": "xy1-144",
+      "secondarySet": "xy1",
+      "secondaryId": "xy1-144",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy1",
+      "primaryId": "xy1-145",
+      "secondarySet": "xy1",
+      "secondaryId": "xy1-145",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy1",
+      "primaryId": "xy1-146",
+      "secondarySet": "xy1",
+      "secondaryId": "xy1-146",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy2",
+      "primaryId": "xy2-11",
+      "secondarySet": "xy2",
+      "secondaryId": "xy2-11",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy2",
+      "primaryId": "xy2-12",
+      "secondarySet": "xy2",
+      "secondaryId": "xy2-12",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy2",
+      "primaryId": "xy2-13",
+      "secondarySet": "xy2",
+      "secondaryId": "xy2-13",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy2",
+      "primaryId": "xy2-35",
+      "secondarySet": "xy2",
+      "secondaryId": "xy2-35",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy2",
+      "primaryId": "xy2-41",
+      "secondarySet": "xy2",
+      "secondaryId": "xy2-41",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy2",
+      "primaryId": "xy2-69",
+      "secondarySet": "xy2",
+      "secondaryId": "xy2-69",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy2",
+      "primaryId": "xy2-78",
+      "secondarySet": "xy2",
+      "secondaryId": "xy2-78",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy2",
+      "primaryId": "xy2-79",
+      "secondarySet": "xy2",
+      "secondaryId": "xy2-79",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy2",
+      "primaryId": "xy2-100",
+      "secondarySet": "xy2",
+      "secondaryId": "xy2-100",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy2",
+      "primaryId": "xy2-101",
+      "secondarySet": "xy2",
+      "secondaryId": "xy2-101",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy2",
+      "primaryId": "xy2-102",
+      "secondarySet": "xy2",
+      "secondaryId": "xy2-102",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy2",
+      "primaryId": "xy2-103",
+      "secondarySet": "xy2",
+      "secondaryId": "xy2-103",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy2",
+      "primaryId": "xy2-107",
+      "secondarySet": "xy2",
+      "secondaryId": "xy2-107",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy2",
+      "primaryId": "xy2-108",
+      "secondarySet": "xy2",
+      "secondaryId": "xy2-108",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy2",
+      "primaryId": "xy2-109",
+      "secondarySet": "xy2",
+      "secondaryId": "xy2-109",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy3",
+      "primaryId": "xy3-4",
+      "secondarySet": "xy3",
+      "secondaryId": "xy3-4",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy3",
+      "primaryId": "xy3-5",
+      "secondarySet": "xy3",
+      "secondaryId": "xy3-5",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy3",
+      "primaryId": "xy3-20",
+      "secondarySet": "xy3",
+      "secondaryId": "xy3-20",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy3",
+      "primaryId": "xy3-54",
+      "secondarySet": "xy3",
+      "secondaryId": "xy3-54",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy3",
+      "primaryId": "xy3-55",
+      "secondarySet": "xy3",
+      "secondaryId": "xy3-55",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy3",
+      "primaryId": "xy3-55a",
+      "secondarySet": "xy3",
+      "secondaryId": "xy3-55a",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy3",
+      "primaryId": "xy3-64",
+      "secondarySet": "xy3",
+      "secondaryId": "xy3-64",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy3",
+      "primaryId": "xy3-74",
+      "secondarySet": "xy3",
+      "secondaryId": "xy3-74",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy3",
+      "primaryId": "xy3-105",
+      "secondarySet": "xy3",
+      "secondaryId": "xy3-105",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy3",
+      "primaryId": "xy3-106",
+      "secondarySet": "xy3",
+      "secondaryId": "xy3-106",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy3",
+      "primaryId": "xy3-107",
+      "secondarySet": "xy3",
+      "secondaryId": "xy3-107",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy3",
+      "primaryId": "xy3-108",
+      "secondarySet": "xy3",
+      "secondaryId": "xy3-108",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy3",
+      "primaryId": "xy3-112",
+      "secondarySet": "xy3",
+      "secondaryId": "xy3-112",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy3",
+      "primaryId": "xy3-113",
+      "secondarySet": "xy3",
+      "secondaryId": "xy3-113",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy4",
+      "primaryId": "xy4-23",
+      "secondarySet": "xy4",
+      "secondaryId": "xy4-23",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy4",
+      "primaryId": "xy4-24",
+      "secondarySet": "xy4",
+      "secondaryId": "xy4-24",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy4",
+      "primaryId": "xy4-24a",
+      "secondarySet": "xy4",
+      "secondaryId": "xy4-24a",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy4",
+      "primaryId": "xy4-34",
+      "secondarySet": "xy4",
+      "secondaryId": "xy4-34",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy4",
+      "primaryId": "xy4-35",
+      "secondarySet": "xy4",
+      "secondaryId": "xy4-35",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy4",
+      "primaryId": "xy4-58",
+      "secondarySet": "xy4",
+      "secondaryId": "xy4-58",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy4",
+      "primaryId": "xy4-62",
+      "secondarySet": "xy4",
+      "secondaryId": "xy4-62",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy4",
+      "primaryId": "xy4-65",
+      "secondarySet": "xy4",
+      "secondaryId": "xy4-65",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy4",
+      "primaryId": "xy4-65a",
+      "secondarySet": "xy4",
+      "secondaryId": "xy4-65a",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy4",
+      "primaryId": "xy4-67",
+      "secondarySet": "xy4",
+      "secondaryId": "xy4-67",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy4",
+      "primaryId": "xy4-113",
+      "secondarySet": "xy4",
+      "secondaryId": "xy4-113",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy4",
+      "primaryId": "xy4-114",
+      "secondarySet": "xy4",
+      "secondaryId": "xy4-114",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy4",
+      "primaryId": "xy4-115",
+      "secondarySet": "xy4",
+      "secondaryId": "xy4-115",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy4",
+      "primaryId": "xy4-116",
+      "secondarySet": "xy4",
+      "secondaryId": "xy4-116",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy4",
+      "primaryId": "xy4-120",
+      "secondarySet": "xy4",
+      "secondaryId": "xy4-120",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy4",
+      "primaryId": "xy4-121",
+      "secondarySet": "xy4",
+      "secondaryId": "xy4-121",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy4",
+      "primaryId": "xy4-122",
+      "secondarySet": "xy4",
+      "secondaryId": "xy4-122",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy5",
+      "primaryId": "xy5-19",
+      "secondarySet": "xy5",
+      "secondaryId": "xy5-19",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy5",
+      "primaryId": "xy5-29",
+      "secondarySet": "xy5",
+      "secondaryId": "xy5-29",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy5",
+      "primaryId": "xy5-38",
+      "secondarySet": "xy5",
+      "secondaryId": "xy5-38",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy5",
+      "primaryId": "xy5-54",
+      "secondarySet": "xy5",
+      "secondaryId": "xy5-54",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy5",
+      "primaryId": "xy5-55",
+      "secondarySet": "xy5",
+      "secondaryId": "xy5-55",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy5",
+      "primaryId": "xy5-66",
+      "secondarySet": "xy5",
+      "secondaryId": "xy5-66",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy5",
+      "primaryId": "xy5-85",
+      "secondarySet": "xy5",
+      "secondaryId": "xy5-85",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy5",
+      "primaryId": "xy5-86",
+      "secondarySet": "xy5",
+      "secondaryId": "xy5-86",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy5",
+      "primaryId": "xy5-91",
+      "secondarySet": "xy5",
+      "secondaryId": "xy5-91",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy5",
+      "primaryId": "xy5-93",
+      "secondarySet": "xy5",
+      "secondaryId": "xy5-93",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy5",
+      "primaryId": "xy5-94",
+      "secondarySet": "xy5",
+      "secondaryId": "xy5-94",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy5",
+      "primaryId": "xy5-105",
+      "secondarySet": "xy5",
+      "secondaryId": "xy5-105",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy5",
+      "primaryId": "xy5-106",
+      "secondarySet": "xy5",
+      "secondaryId": "xy5-106",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy5",
+      "primaryId": "xy5-145",
+      "secondarySet": "xy5",
+      "secondaryId": "xy5-145",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy5",
+      "primaryId": "xy5-146",
+      "secondarySet": "xy5",
+      "secondaryId": "xy5-146",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy5",
+      "primaryId": "xy5-147",
+      "secondarySet": "xy5",
+      "secondaryId": "xy5-147",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy5",
+      "primaryId": "xy5-148",
+      "secondarySet": "xy5",
+      "secondaryId": "xy5-148",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy5",
+      "primaryId": "xy5-149",
+      "secondarySet": "xy5",
+      "secondaryId": "xy5-149",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy5",
+      "primaryId": "xy5-150",
+      "secondarySet": "xy5",
+      "secondaryId": "xy5-150",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy5",
+      "primaryId": "xy5-151",
+      "secondarySet": "xy5",
+      "secondaryId": "xy5-151",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy5",
+      "primaryId": "xy5-152",
+      "secondarySet": "xy5",
+      "secondaryId": "xy5-152",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy5",
+      "primaryId": "xy5-153",
+      "secondarySet": "xy5",
+      "secondaryId": "xy5-153",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy5",
+      "primaryId": "xy5-154",
+      "secondarySet": "xy5",
+      "secondaryId": "xy5-154",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy5",
+      "primaryId": "xy5-155",
+      "secondarySet": "xy5",
+      "secondaryId": "xy5-155",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy5",
+      "primaryId": "xy5-156",
+      "secondarySet": "xy5",
+      "secondaryId": "xy5-156",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "dc1",
+      "primaryId": "dc1-6",
+      "secondarySet": "dc1",
+      "secondaryId": "dc1-6",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "dc1",
+      "primaryId": "dc1-15",
+      "secondarySet": "dc1",
+      "secondaryId": "dc1-15",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy6",
+      "primaryId": "xy6-26",
+      "secondarySet": "xy6",
+      "secondaryId": "xy6-26",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy6",
+      "primaryId": "xy6-34",
+      "secondarySet": "xy6",
+      "secondaryId": "xy6-34",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy6",
+      "primaryId": "xy6-35",
+      "secondarySet": "xy6",
+      "secondaryId": "xy6-35",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy6",
+      "primaryId": "xy6-58",
+      "secondarySet": "xy6",
+      "secondaryId": "xy6-58",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy6",
+      "primaryId": "xy6-59",
+      "secondarySet": "xy6",
+      "secondaryId": "xy6-59",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy6",
+      "primaryId": "xy6-60",
+      "secondarySet": "xy6",
+      "secondaryId": "xy6-60",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy6",
+      "primaryId": "xy6-61",
+      "secondarySet": "xy6",
+      "secondaryId": "xy6-61",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy6",
+      "primaryId": "xy6-62",
+      "secondarySet": "xy6",
+      "secondaryId": "xy6-62",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy6",
+      "primaryId": "xy6-75",
+      "secondarySet": "xy6",
+      "secondaryId": "xy6-75",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy6",
+      "primaryId": "xy6-76",
+      "secondarySet": "xy6",
+      "secondaryId": "xy6-76",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy6",
+      "primaryId": "xy6-77",
+      "secondarySet": "xy6",
+      "secondaryId": "xy6-77",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy6",
+      "primaryId": "xy6-77a",
+      "secondarySet": "xy6",
+      "secondaryId": "xy6-77a",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy6",
+      "primaryId": "xy6-98",
+      "secondarySet": "xy6",
+      "secondaryId": "xy6-98",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy6",
+      "primaryId": "xy6-99",
+      "secondarySet": "xy6",
+      "secondaryId": "xy6-99",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy6",
+      "primaryId": "xy6-100",
+      "secondarySet": "xy6",
+      "secondaryId": "xy6-100",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy6",
+      "primaryId": "xy6-101",
+      "secondarySet": "xy6",
+      "secondaryId": "xy6-101",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy6",
+      "primaryId": "xy6-102",
+      "secondarySet": "xy6",
+      "secondaryId": "xy6-102",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy6",
+      "primaryId": "xy6-103",
+      "secondarySet": "xy6",
+      "secondaryId": "xy6-103",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy6",
+      "primaryId": "xy6-104",
+      "secondarySet": "xy6",
+      "secondaryId": "xy6-104",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy6",
+      "primaryId": "xy6-105",
+      "secondarySet": "xy6",
+      "secondaryId": "xy6-105",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy6",
+      "primaryId": "xy6-106",
+      "secondarySet": "xy6",
+      "secondaryId": "xy6-106",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy8",
+      "primaryId": "xy8-21",
+      "secondarySet": "xy8",
+      "secondaryId": "xy8-21",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy8",
+      "primaryId": "xy8-22",
+      "secondarySet": "xy8",
+      "secondaryId": "xy8-22",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy8",
+      "primaryId": "xy8-34",
+      "secondarySet": "xy8",
+      "secondaryId": "xy8-34",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy8",
+      "primaryId": "xy8-35",
+      "secondarySet": "xy8",
+      "secondaryId": "xy8-35",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy8",
+      "primaryId": "xy8-61",
+      "secondarySet": "xy8",
+      "secondaryId": "xy8-61",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy8",
+      "primaryId": "xy8-62",
+      "secondarySet": "xy8",
+      "secondaryId": "xy8-62",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy8",
+      "primaryId": "xy8-63",
+      "secondarySet": "xy8",
+      "secondaryId": "xy8-63",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy8",
+      "primaryId": "xy8-64",
+      "secondarySet": "xy8",
+      "secondaryId": "xy8-64",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy8",
+      "primaryId": "xy8-153",
+      "secondarySet": "xy8",
+      "secondaryId": "xy8-153",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy8",
+      "primaryId": "xy8-154",
+      "secondarySet": "xy8",
+      "secondaryId": "xy8-154",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy8",
+      "primaryId": "xy8-155",
+      "secondarySet": "xy8",
+      "secondaryId": "xy8-155",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy8",
+      "primaryId": "xy8-156",
+      "secondarySet": "xy8",
+      "secondaryId": "xy8-156",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy8",
+      "primaryId": "xy8-157",
+      "secondarySet": "xy8",
+      "secondaryId": "xy8-157",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy8",
+      "primaryId": "xy8-158",
+      "secondarySet": "xy8",
+      "secondaryId": "xy8-158",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy8",
+      "primaryId": "xy8-159",
+      "secondarySet": "xy8",
+      "secondaryId": "xy8-159",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy8",
+      "primaryId": "xy8-160",
+      "secondarySet": "xy8",
+      "secondaryId": "xy8-160",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy8",
+      "primaryId": "xy8-163",
+      "secondarySet": "xy8",
+      "secondaryId": "xy8-163",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy8",
+      "primaryId": "xy8-164",
+      "secondarySet": "xy8",
+      "secondaryId": "xy8-164",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy9",
+      "primaryId": "xy9-14",
+      "secondarySet": "xy9",
+      "secondaryId": "xy9-14",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy9",
+      "primaryId": "xy9-26",
+      "secondarySet": "xy9",
+      "secondaryId": "xy9-26",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy9",
+      "primaryId": "xy9-27",
+      "secondarySet": "xy9",
+      "secondaryId": "xy9-27",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy9",
+      "primaryId": "xy9-31",
+      "secondarySet": "xy9",
+      "secondaryId": "xy9-31",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy9",
+      "primaryId": "xy9-32",
+      "secondarySet": "xy9",
+      "secondaryId": "xy9-32",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy9",
+      "primaryId": "xy9-52",
+      "secondarySet": "xy9",
+      "secondaryId": "xy9-52",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy9",
+      "primaryId": "xy9-74",
+      "secondarySet": "xy9",
+      "secondaryId": "xy9-74",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy9",
+      "primaryId": "xy9-76",
+      "secondarySet": "xy9",
+      "secondaryId": "xy9-76",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy9",
+      "primaryId": "xy9-77",
+      "secondarySet": "xy9",
+      "secondaryId": "xy9-77",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy9",
+      "primaryId": "xy9-83",
+      "secondarySet": "xy9",
+      "secondaryId": "xy9-83",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy9",
+      "primaryId": "xy9-92",
+      "secondarySet": "xy9",
+      "secondaryId": "xy9-92",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy9",
+      "primaryId": "xy9-114",
+      "secondarySet": "xy9",
+      "secondaryId": "xy9-114",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy9",
+      "primaryId": "xy9-115",
+      "secondarySet": "xy9",
+      "secondaryId": "xy9-115",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy9",
+      "primaryId": "xy9-116",
+      "secondarySet": "xy9",
+      "secondaryId": "xy9-116",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy9",
+      "primaryId": "xy9-117",
+      "secondarySet": "xy9",
+      "secondaryId": "xy9-117",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy9",
+      "primaryId": "xy9-118",
+      "secondarySet": "xy9",
+      "secondaryId": "xy9-118",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy9",
+      "primaryId": "xy9-119",
+      "secondarySet": "xy9",
+      "secondaryId": "xy9-119",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy9",
+      "primaryId": "xy9-120",
+      "secondarySet": "xy9",
+      "secondaryId": "xy9-120",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy9",
+      "primaryId": "xy9-121",
+      "secondarySet": "xy9",
+      "secondaryId": "xy9-121",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy9",
+      "primaryId": "xy9-123",
+      "secondarySet": "xy9",
+      "secondaryId": "xy9-123",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "g1",
+      "primaryId": "g1-1",
+      "secondarySet": "g1",
+      "secondaryId": "g1-1",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "g1",
+      "primaryId": "g1-2",
+      "secondarySet": "g1",
+      "secondaryId": "g1-2",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "g1",
+      "primaryId": "g1-10",
+      "secondarySet": "g1",
+      "secondaryId": "g1-10",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "g1",
+      "primaryId": "g1-11",
+      "secondarySet": "g1",
+      "secondaryId": "g1-11",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "g1",
+      "primaryId": "g1-12",
+      "secondarySet": "g1",
+      "secondaryId": "g1-12",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "g1",
+      "primaryId": "g1-13",
+      "secondarySet": "g1",
+      "secondaryId": "g1-13",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "g1",
+      "primaryId": "g1-17",
+      "secondarySet": "g1",
+      "secondaryId": "g1-17",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "g1",
+      "primaryId": "g1-18",
+      "secondarySet": "g1",
+      "secondaryId": "g1-18",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "g1",
+      "primaryId": "g1-24",
+      "secondarySet": "g1",
+      "secondaryId": "g1-24",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "g1",
+      "primaryId": "g1-28",
+      "secondarySet": "g1",
+      "secondaryId": "g1-28",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "g1",
+      "primaryId": "g1-37",
+      "secondarySet": "g1",
+      "secondaryId": "g1-37",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "g1",
+      "primaryId": "g1-46",
+      "secondarySet": "g1",
+      "secondaryId": "g1-46",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "g1",
+      "primaryId": "g1-RC6",
+      "secondarySet": "g1",
+      "secondaryId": "g1-RC6",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "g1",
+      "primaryId": "g1-RC21",
+      "secondarySet": "g1",
+      "secondaryId": "g1-RC21",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "g1",
+      "primaryId": "g1-RC28",
+      "secondarySet": "g1",
+      "secondaryId": "g1-RC28",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "g1",
+      "primaryId": "g1-RC30",
+      "secondarySet": "g1",
+      "secondaryId": "g1-RC30",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "g1",
+      "primaryId": "g1-RC31",
+      "secondarySet": "g1",
+      "secondaryId": "g1-RC31",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "g1",
+      "primaryId": "g1-RC32",
+      "secondarySet": "g1",
+      "secondaryId": "g1-RC32",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy10",
+      "primaryId": "xy10-20",
+      "secondarySet": "xy10",
+      "secondaryId": "xy10-20",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy10",
+      "primaryId": "xy10-25",
+      "secondarySet": "xy10",
+      "secondaryId": "xy10-25",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy10",
+      "primaryId": "xy10-26",
+      "secondarySet": "xy10",
+      "secondaryId": "xy10-26",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy10",
+      "primaryId": "xy10-43",
+      "secondarySet": "xy10",
+      "secondaryId": "xy10-43",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy10",
+      "primaryId": "xy10-43a",
+      "secondarySet": "xy10",
+      "secondaryId": "xy10-43a",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy10",
+      "primaryId": "xy10-54",
+      "secondarySet": "xy10",
+      "secondaryId": "xy10-54",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy10",
+      "primaryId": "xy10-54a",
+      "secondarySet": "xy10",
+      "secondaryId": "xy10-54a",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy10",
+      "primaryId": "xy10-55",
+      "secondarySet": "xy10",
+      "secondaryId": "xy10-55",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy10",
+      "primaryId": "xy10-64",
+      "secondarySet": "xy10",
+      "secondaryId": "xy10-64",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy10",
+      "primaryId": "xy10-69",
+      "secondarySet": "xy10",
+      "secondaryId": "xy10-69",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy10",
+      "primaryId": "xy10-72",
+      "secondarySet": "xy10",
+      "secondaryId": "xy10-72",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy10",
+      "primaryId": "xy10-73",
+      "secondarySet": "xy10",
+      "secondaryId": "xy10-73",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy10",
+      "primaryId": "xy10-83",
+      "secondarySet": "xy10",
+      "secondaryId": "xy10-83",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy10",
+      "primaryId": "xy10-84",
+      "secondarySet": "xy10",
+      "secondaryId": "xy10-84",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy10",
+      "primaryId": "xy10-85",
+      "secondarySet": "xy10",
+      "secondaryId": "xy10-85",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy10",
+      "primaryId": "xy10-116",
+      "secondarySet": "xy10",
+      "secondaryId": "xy10-116",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy10",
+      "primaryId": "xy10-117",
+      "secondarySet": "xy10",
+      "secondaryId": "xy10-117",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy10",
+      "primaryId": "xy10-118",
+      "secondarySet": "xy10",
+      "secondaryId": "xy10-118",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy10",
+      "primaryId": "xy10-119",
+      "secondarySet": "xy10",
+      "secondaryId": "xy10-119",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy10",
+      "primaryId": "xy10-120",
+      "secondarySet": "xy10",
+      "secondaryId": "xy10-120",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy10",
+      "primaryId": "xy10-121",
+      "secondarySet": "xy10",
+      "secondaryId": "xy10-121",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy10",
+      "primaryId": "xy10-122",
+      "secondarySet": "xy10",
+      "secondaryId": "xy10-122",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy10",
+      "primaryId": "xy10-123",
+      "secondarySet": "xy10",
+      "secondaryId": "xy10-123",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy10",
+      "primaryId": "xy10-125",
+      "secondarySet": "xy10",
+      "secondaryId": "xy10-125",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy11",
+      "primaryId": "xy11-26",
+      "secondarySet": "xy11",
+      "secondaryId": "xy11-26",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy11",
+      "primaryId": "xy11-43",
+      "secondarySet": "xy11",
+      "secondaryId": "xy11-43",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy11",
+      "primaryId": "xy11-67",
+      "secondarySet": "xy11",
+      "secondaryId": "xy11-67",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy11",
+      "primaryId": "xy11-68",
+      "secondarySet": "xy11",
+      "secondaryId": "xy11-68",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy11",
+      "primaryId": "xy11-75",
+      "secondarySet": "xy11",
+      "secondaryId": "xy11-75",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy11",
+      "primaryId": "xy11-78",
+      "secondarySet": "xy11",
+      "secondaryId": "xy11-78",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy11",
+      "primaryId": "xy11-79",
+      "secondarySet": "xy11",
+      "secondaryId": "xy11-79",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy11",
+      "primaryId": "xy11-107",
+      "secondarySet": "xy11",
+      "secondaryId": "xy11-107",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy11",
+      "primaryId": "xy11-108",
+      "secondarySet": "xy11",
+      "secondaryId": "xy11-108",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy11",
+      "primaryId": "xy11-109",
+      "secondarySet": "xy11",
+      "secondaryId": "xy11-109",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy11",
+      "primaryId": "xy11-110",
+      "secondarySet": "xy11",
+      "secondaryId": "xy11-110",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy11",
+      "primaryId": "xy11-111",
+      "secondarySet": "xy11",
+      "secondaryId": "xy11-111",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy11",
+      "primaryId": "xy11-112",
+      "secondarySet": "xy11",
+      "secondaryId": "xy11-112",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy11",
+      "primaryId": "xy11-115",
+      "secondarySet": "xy11",
+      "secondaryId": "xy11-115",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy11",
+      "primaryId": "xy11-116",
+      "secondarySet": "xy11",
+      "secondaryId": "xy11-116",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy12",
+      "primaryId": "xy12-1",
+      "secondarySet": "xy12",
+      "secondaryId": "xy12-1",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy12",
+      "primaryId": "xy12-2",
+      "secondarySet": "xy12",
+      "secondaryId": "xy12-2",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy12",
+      "primaryId": "xy12-12",
+      "secondarySet": "xy12",
+      "secondaryId": "xy12-12",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy12",
+      "primaryId": "xy12-13",
+      "secondarySet": "xy12",
+      "secondaryId": "xy12-13",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy12",
+      "primaryId": "xy12-21",
+      "secondarySet": "xy12",
+      "secondaryId": "xy12-21",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy12",
+      "primaryId": "xy12-22",
+      "secondarySet": "xy12",
+      "secondaryId": "xy12-22",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy12",
+      "primaryId": "xy12-26",
+      "secondarySet": "xy12",
+      "secondaryId": "xy12-26",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy12",
+      "primaryId": "xy12-27",
+      "secondarySet": "xy12",
+      "secondaryId": "xy12-27",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy12",
+      "primaryId": "xy12-43",
+      "secondarySet": "xy12",
+      "secondaryId": "xy12-43",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy12",
+      "primaryId": "xy12-52",
+      "secondarySet": "xy12",
+      "secondaryId": "xy12-52",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy12",
+      "primaryId": "xy12-64",
+      "secondarySet": "xy12",
+      "secondaryId": "xy12-64",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy12",
+      "primaryId": "xy12-65",
+      "secondarySet": "xy12",
+      "secondaryId": "xy12-65",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy12",
+      "primaryId": "xy12-72",
+      "secondarySet": "xy12",
+      "secondaryId": "xy12-72",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy12",
+      "primaryId": "xy12-100",
+      "secondarySet": "xy12",
+      "secondaryId": "xy12-100",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy12",
+      "primaryId": "xy12-101",
+      "secondarySet": "xy12",
+      "secondaryId": "xy12-101",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy12",
+      "primaryId": "xy12-102",
+      "secondarySet": "xy12",
+      "secondaryId": "xy12-102",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy12",
+      "primaryId": "xy12-103",
+      "secondarySet": "xy12",
+      "secondaryId": "xy12-103",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy12",
+      "primaryId": "xy12-104",
+      "secondarySet": "xy12",
+      "secondaryId": "xy12-104",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy12",
+      "primaryId": "xy12-105",
+      "secondarySet": "xy12",
+      "secondaryId": "xy12-105",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "xy12",
+      "primaryId": "xy12-106",
+      "secondarySet": "xy12",
+      "secondaryId": "xy12-106",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-1",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-1",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-12",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-12",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-20",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-20",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-35",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-35",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-57",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-57",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-61",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-61",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-82",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-82",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-107",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-107",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-109",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-109",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-120",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-120",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-130",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-130",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-140",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-140",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-149",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-149",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-163",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-163",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-191",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-191",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-192",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-192",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-193",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-193",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-194",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-194",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-195",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-195",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-196",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-196",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-197",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-197",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-198",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-198",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-199",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-199",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-200",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-200",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-201",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-201",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-202",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-202",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-203",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-203",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-204",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-204",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-205",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-205",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-206",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-206",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-207",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-207",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-208",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-208",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-215",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-215",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-216",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-216",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-217",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-217",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-218",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-218",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-219",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-219",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-220",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-220",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-221",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-221",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-222",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-222",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-223",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-223",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-224",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-224",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-225",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-225",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-226",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-226",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-227",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-227",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm10",
+      "primaryId": "sm10-228",
+      "secondarySet": "sm10",
+      "secondaryId": "sm10-228",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm115",
+      "primaryId": "sm115-6",
+      "secondarySet": "sm115",
+      "secondaryId": "sm115-6",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm115",
+      "primaryId": "sm115-9",
+      "secondarySet": "sm115",
+      "secondaryId": "sm115-9",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm115",
+      "primaryId": "sm115-14",
+      "secondarySet": "sm115",
+      "secondaryId": "sm115-14",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm115",
+      "primaryId": "sm115-16",
+      "secondarySet": "sm115",
+      "secondaryId": "sm115-16",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm115",
+      "primaryId": "sm115-20",
+      "secondarySet": "sm115",
+      "secondaryId": "sm115-20",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm115",
+      "primaryId": "sm115-31",
+      "secondarySet": "sm115",
+      "secondaryId": "sm115-31",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm115",
+      "primaryId": "sm115-36",
+      "secondarySet": "sm115",
+      "secondaryId": "sm115-36",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm115",
+      "primaryId": "sm115-42",
+      "secondarySet": "sm115",
+      "secondaryId": "sm115-42",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm115",
+      "primaryId": "sm115-44",
+      "secondarySet": "sm115",
+      "secondaryId": "sm115-44",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm115",
+      "primaryId": "sm115-66",
+      "secondarySet": "sm115",
+      "secondaryId": "sm115-66",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sm115",
+      "primaryId": "sm115-69",
+      "secondarySet": "sm115",
+      "secondaryId": "sm115-69",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sv03.5",
+      "primaryId": "sv03.5-029",
+      "secondarySet": "sv3pt5",
+      "secondaryId": "sv3pt5-29",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sv03.5",
+      "primaryId": "sv03.5-032",
+      "secondarySet": "sv3pt5",
+      "secondaryId": "sv3pt5-32",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "30th",
+      "primaryId": "30th-087",
+      "secondarySet": "me55",
+      "secondaryId": "me55-87",
+      "evidence": "normalized-name-and-collector-number"
+    },
+    {
+      "primarySet": "sv10.5b",
+      "primaryId": "sv10.5b-060",
+      "secondarySet": "zsv10pt5",
+      "secondaryId": "zsv10pt5-60",
+      "language": "en",
+      "evidence": "normalized-name-and-number"
+    },
+    {
+      "primarySet": "base4",
+      "primaryId": "base4-102",
+      "secondarySet": "base4",
+      "secondaryId": "base4-102",
+      "primaryName": "Impostor Professor Oak",
+      "secondaryName": "Imposter Professor Oak",
+      "number": "102"
+    },
+    {
+      "primarySet": "neo4",
+      "primaryId": "neo4-96",
+      "secondarySet": "neo4",
+      "secondaryId": "neo4-96",
+      "primaryName": "Thought Wave Machine (Rocket's Secret Machine)",
+      "secondaryName": "Thought Wave Machine",
+      "number": "96"
+    },
+    {
+      "primarySet": "ex11",
+      "primaryId": "ex11-111",
+      "secondarySet": "ex11",
+      "secondaryId": "ex11-111",
+      "primaryName": "Groudon Star",
+      "secondaryName": "Groudon ★",
+      "number": "111"
+    },
+    {
+      "primarySet": "ex11",
+      "primaryId": "ex11-112",
+      "secondarySet": "ex11",
+      "secondaryId": "ex11-112",
+      "primaryName": "Kyogre Star",
+      "secondaryName": "Kyogre ★",
+      "number": "112"
+    },
+    {
+      "primarySet": "ex11",
+      "primaryId": "ex11-113",
+      "secondarySet": "ex11",
+      "secondaryId": "ex11-113",
+      "primaryName": "Metagross Star",
+      "secondaryName": "Metagross ★",
+      "number": "113"
+    },
+    {
+      "primarySet": "ex13",
+      "primaryId": "ex13-103",
+      "secondarySet": "ex13",
+      "secondaryId": "ex13-103",
+      "primaryName": "Mewtwo Star",
+      "secondaryName": "Mewtwo ★",
+      "number": "103"
+    },
+    {
+      "primarySet": "ex13",
+      "primaryId": "ex13-104",
+      "secondarySet": "ex13",
+      "secondaryId": "ex13-104",
+      "primaryName": "Pikachu Star",
+      "secondaryName": "Pikachu ★",
+      "number": "104"
+    },
+    {
+      "primarySet": "dp1",
+      "primaryId": "dp1-120",
+      "secondarySet": "dp1",
+      "secondaryId": "dp1-120",
+      "primaryName": "Empoleon",
+      "secondaryName": "Empoleon LV.X",
+      "number": "120"
+    },
+    {
+      "primarySet": "dp1",
+      "primaryId": "dp1-121",
+      "secondarySet": "dp1",
+      "secondaryId": "dp1-121",
+      "primaryName": "Infernape",
+      "secondaryName": "Infernape LV.X",
+      "number": "121"
+    },
+    {
+      "primarySet": "dp1",
+      "primaryId": "dp1-122",
+      "secondarySet": "dp1",
+      "secondaryId": "dp1-122",
+      "primaryName": "Torterra",
+      "secondaryName": "Torterra LV.X",
+      "number": "122"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP09",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP09",
+      "primaryName": "Torterra",
+      "secondaryName": "Torterra LV.X",
+      "number": "DP09"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP10",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP10",
+      "primaryName": "Infernape",
+      "secondaryName": "Infernape LV.X",
+      "number": "DP10"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP11",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP11",
+      "primaryName": "Empoleon",
+      "secondaryName": "Empoleon LV.X",
+      "number": "DP11"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP12",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP12",
+      "primaryName": "Lucario",
+      "secondaryName": "Lucario LV.X",
+      "number": "DP12"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP17",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP17",
+      "primaryName": "Dialga",
+      "secondaryName": "Dialga LV.X",
+      "number": "DP17"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP18",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP18",
+      "primaryName": "Palkia",
+      "secondaryName": "Palkia LV.X",
+      "number": "DP18"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP19",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP19",
+      "primaryName": "Darkrai",
+      "secondaryName": "Darkrai LV.X",
+      "number": "DP19"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP28",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP28",
+      "primaryName": "Mewtwo",
+      "secondaryName": "Mewtwo LV.X",
+      "number": "DP28"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP29",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP29",
+      "primaryName": "Rhyperior",
+      "secondaryName": "Rhyperior LV.X",
+      "number": "DP29"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP30",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP30",
+      "primaryName": "Regigigas",
+      "secondaryName": "Regigigas LV.X",
+      "number": "DP30"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP31",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP31",
+      "primaryName": "Heatran",
+      "secondaryName": "Heatran LV.X",
+      "number": "DP31"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP37",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP37",
+      "primaryName": "Dialga",
+      "secondaryName": "Dialga LV.X",
+      "number": "DP37"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP38",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP38",
+      "primaryName": "Giratina",
+      "secondaryName": "Giratina LV.X",
+      "number": "DP38"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP39",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP39",
+      "primaryName": "Shaymin",
+      "secondaryName": "Shaymin LV.X",
+      "number": "DP39"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP45",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP45",
+      "primaryName": "Charizard G",
+      "secondaryName": "Charizard G LV.X",
+      "number": "DP45"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP46",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP46",
+      "primaryName": "Garchomp C",
+      "secondaryName": "Garchomp C LV.X",
+      "number": "DP46"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP47",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP47",
+      "primaryName": "Rayquaza C",
+      "secondaryName": "Rayquaza C LV.X",
+      "number": "DP47"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP53",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP53",
+      "primaryName": "Arceus",
+      "secondaryName": "Arceus LV.X",
+      "number": "DP53"
+    },
+    {
+      "primarySet": "dpp",
+      "primaryId": "dpp-DP56",
+      "secondarySet": "dpp",
+      "secondaryId": "dpp-DP56",
+      "primaryName": "Arceus",
+      "secondaryName": "Arceus LV.X",
+      "number": "DP56"
+    },
+    {
+      "primarySet": "dp2",
+      "primaryId": "dp2-121",
+      "secondarySet": "dp2",
+      "secondaryId": "dp2-121",
+      "primaryName": "Electivire",
+      "secondaryName": "Electivire LV.X",
+      "number": "121"
+    },
+    {
+      "primarySet": "dp2",
+      "primaryId": "dp2-122",
+      "secondarySet": "dp2",
+      "secondaryId": "dp2-122",
+      "primaryName": "Lucario",
+      "secondaryName": "Lucario LV.X",
+      "number": "122"
+    },
+    {
+      "primarySet": "dp2",
+      "primaryId": "dp2-123",
+      "secondarySet": "dp2",
+      "secondaryId": "dp2-123",
+      "primaryName": "Magmortar",
+      "secondaryName": "Magmortar LV.X",
+      "number": "123"
+    },
+    {
+      "primarySet": "dp3",
+      "primaryId": "dp3-131",
+      "secondarySet": "dp3",
+      "secondaryId": "dp3-131",
+      "primaryName": "Gardevoir",
+      "secondaryName": "Gardevoir LV.X",
+      "number": "131"
+    },
+    {
+      "primarySet": "dp3",
+      "primaryId": "dp3-132",
+      "secondarySet": "dp3",
+      "secondaryId": "dp3-132",
+      "primaryName": "Honchkrow",
+      "secondaryName": "Honchkrow LV.X",
+      "number": "132"
+    },
+    {
+      "primarySet": "dp4",
+      "primaryId": "dp4-103",
+      "secondarySet": "dp4",
+      "secondaryId": "dp4-103",
+      "primaryName": "Cresselia",
+      "secondaryName": "Cresselia LV.X",
+      "number": "103"
+    },
+    {
+      "primarySet": "dp4",
+      "primaryId": "dp4-104",
+      "secondarySet": "dp4",
+      "secondaryId": "dp4-104",
+      "primaryName": "Darkrai",
+      "secondaryName": "Darkrai LV.X",
+      "number": "104"
+    },
+    {
+      "primarySet": "dp4",
+      "primaryId": "dp4-105",
+      "secondarySet": "dp4",
+      "secondaryId": "dp4-105",
+      "primaryName": "Dialga",
+      "secondaryName": "Dialga LV.X",
+      "number": "105"
+    },
+    {
+      "primarySet": "dp4",
+      "primaryId": "dp4-106",
+      "secondarySet": "dp4",
+      "secondaryId": "dp4-106",
+      "primaryName": "Palkia",
+      "secondaryName": "Palkia LV.X",
+      "number": "106"
+    },
+    {
+      "primarySet": "dp5",
+      "primaryId": "dp5-97",
+      "secondarySet": "dp5",
+      "secondaryId": "dp5-97",
+      "primaryName": "Garchomp",
+      "secondaryName": "Garchomp LV.X",
+      "number": "97"
+    },
+    {
+      "primarySet": "dp5",
+      "primaryId": "dp5-98",
+      "secondarySet": "dp5",
+      "secondaryId": "dp5-98",
+      "primaryName": "Glaceon",
+      "secondaryName": "Glaceon LV.X",
+      "number": "98"
+    },
+    {
+      "primarySet": "dp5",
+      "primaryId": "dp5-99",
+      "secondarySet": "dp5",
+      "secondaryId": "dp5-99",
+      "primaryName": "Leafeon",
+      "secondaryName": "Leafeon LV.X",
+      "number": "99"
+    },
+    {
+      "primarySet": "dp5",
+      "primaryId": "dp5-100",
+      "secondarySet": "dp5",
+      "secondaryId": "dp5-100",
+      "primaryName": "Porygon-Z",
+      "secondaryName": "Porygon-Z LV.X",
+      "number": "100"
+    },
+    {
+      "primarySet": "dp6",
+      "primaryId": "dp6-140",
+      "secondarySet": "dp6",
+      "secondaryId": "dp6-140",
+      "primaryName": "Azelf",
+      "secondaryName": "Azelf LV.X",
+      "number": "140"
+    },
+    {
+      "primarySet": "dp6",
+      "primaryId": "dp6-141",
+      "secondarySet": "dp6",
+      "secondaryId": "dp6-141",
+      "primaryName": "Gliscor",
+      "secondaryName": "Gliscor LV.X",
+      "number": "141"
+    },
+    {
+      "primarySet": "dp6",
+      "primaryId": "dp6-142",
+      "secondarySet": "dp6",
+      "secondaryId": "dp6-142",
+      "primaryName": "Magnezone",
+      "secondaryName": "Magnezone LV.X",
+      "number": "142"
+    },
+    {
+      "primarySet": "dp6",
+      "primaryId": "dp6-143",
+      "secondarySet": "dp6",
+      "secondaryId": "dp6-143",
+      "primaryName": "Mesprit",
+      "secondaryName": "Mesprit LV.X",
+      "number": "143"
+    },
+    {
+      "primarySet": "dp6",
+      "primaryId": "dp6-144",
+      "secondarySet": "dp6",
+      "secondaryId": "dp6-144",
+      "primaryName": "Mewtwo",
+      "secondaryName": "Mewtwo LV.X",
+      "number": "144"
+    },
+    {
+      "primarySet": "dp6",
+      "primaryId": "dp6-145",
+      "secondarySet": "dp6",
+      "secondaryId": "dp6-145",
+      "primaryName": "Rhyperior",
+      "secondaryName": "Rhyperior LV.X",
+      "number": "145"
+    },
+    {
+      "primarySet": "dp6",
+      "primaryId": "dp6-146",
+      "secondarySet": "dp6",
+      "secondaryId": "dp6-146",
+      "primaryName": "Uxie",
+      "secondaryName": "Uxie LV.X",
+      "number": "146"
+    },
+    {
+      "primarySet": "dp7",
+      "primaryId": "dp7-96",
+      "secondarySet": "dp7",
+      "secondaryId": "dp7-96",
+      "primaryName": "Dusknoir",
+      "secondaryName": "Dusknoir LV.X",
+      "number": "96"
+    },
+    {
+      "primarySet": "dp7",
+      "primaryId": "dp7-97",
+      "secondarySet": "dp7",
+      "secondaryId": "dp7-97",
+      "primaryName": "Heatran",
+      "secondaryName": "Heatran LV.X",
+      "number": "97"
+    },
+    {
+      "primarySet": "dp7",
+      "primaryId": "dp7-98",
+      "secondarySet": "dp7",
+      "secondaryId": "dp7-98",
+      "primaryName": "Machamp",
+      "secondaryName": "Machamp LV.X",
+      "number": "98"
+    },
+    {
+      "primarySet": "dp7",
+      "primaryId": "dp7-99",
+      "secondarySet": "dp7",
+      "secondaryId": "dp7-99",
+      "primaryName": "Raichu",
+      "secondaryName": "Raichu LV.X",
+      "number": "99"
+    },
+    {
+      "primarySet": "dp7",
+      "primaryId": "dp7-100",
+      "secondarySet": "dp7",
+      "secondaryId": "dp7-100",
+      "primaryName": "Regigigas",
+      "secondaryName": "Regigigas LV.X",
+      "number": "100"
+    },
+    {
+      "primarySet": "swsh2",
+      "primaryId": "swsh2-154",
+      "secondarySet": "swsh2",
+      "secondaryId": "swsh2-154",
+      "primaryName": "Boss's Orders (Giovanni)",
+      "secondaryName": "Boss's Orders",
+      "number": "154"
+    },
+    {
+      "primarySet": "swsh2",
+      "primaryId": "swsh2-189",
+      "secondarySet": "swsh2",
+      "secondaryId": "swsh2-189",
+      "primaryName": "Boss's Orders (Giovanni)",
+      "secondaryName": "Boss's Orders",
+      "number": "189"
+    },
+    {
+      "primarySet": "swsh2",
+      "primaryId": "swsh2-200",
+      "secondarySet": "swsh2",
+      "secondaryId": "swsh2-200",
+      "primaryName": "Boss's Orders (Giovanni)",
+      "secondaryName": "Boss's Orders",
+      "number": "200"
+    },
+    {
+      "primarySet": "swsh4.5",
+      "primaryId": "swsh4.5-58",
+      "secondarySet": "swsh45",
+      "secondaryId": "swsh45-58",
+      "primaryName": "Boss's Orders (Lysandre)",
+      "secondaryName": "Boss's Orders",
+      "number": "58"
+    },
+    {
+      "primarySet": "swsh4.5",
+      "primaryId": "swsh4.5-60",
+      "secondarySet": "swsh45",
+      "secondaryId": "swsh45-60",
+      "primaryName": "Professor's Research (Professor Juniper)",
+      "secondaryName": "Professor's Research",
+      "number": "60"
+    },
+    {
+      "primarySet": "sv01",
+      "primaryId": "sv01-189",
+      "secondarySet": "sv1",
+      "secondaryId": "sv1-189",
+      "primaryName": "Professor's Research",
+      "secondaryName": "Professor's Research (Professor Sada)",
+      "number": "189"
+    },
+    {
+      "primarySet": "sv01",
+      "primaryId": "sv01-190",
+      "secondarySet": "sv1",
+      "secondaryId": "sv1-190",
+      "primaryName": "Professor's Research",
+      "secondaryName": "Professor's Research (Professor Turo)",
+      "number": "190"
+    },
+    {
+      "primarySet": "sv01",
+      "primaryId": "sv01-240",
+      "secondarySet": "sv1",
+      "secondaryId": "sv1-240",
+      "primaryName": "Professor's Research",
+      "secondaryName": "Professor's Research (Professor Sada)",
+      "number": "240"
+    },
+    {
+      "primarySet": "sv01",
+      "primaryId": "sv01-241",
+      "secondarySet": "sv1",
+      "secondaryId": "sv1-241",
+      "primaryName": "Professor's Research",
+      "secondaryName": "Professor's Research (Professor Turo)",
+      "number": "241"
+    },
+    {
+      "primarySet": "sv02",
+      "primaryId": "sv02-172",
+      "secondarySet": "sv2",
+      "secondaryId": "sv2-172",
+      "primaryName": "Boss's Orders",
+      "secondaryName": "Boss's Orders (Ghetsis)",
+      "number": "172"
+    },
+    {
+      "primarySet": "sv02",
+      "primaryId": "sv02-248",
+      "secondarySet": "sv2",
+      "secondaryId": "sv2-248",
+      "primaryName": "Boss's Orders",
+      "secondaryName": "Boss's Orders (Ghetsis)",
+      "number": "248"
+    },
+    {
+      "primarySet": "sv02",
+      "primaryId": "sv02-265",
+      "secondarySet": "sv2",
+      "secondaryId": "sv2-265",
+      "primaryName": "Boss's Orders",
+      "secondaryName": "Boss's Orders (Ghetsis)",
+      "number": "265"
+    },
+    {
+      "primarySet": "ecard3",
+      "primaryId": "ecard3-H01",
+      "secondarySet": "ecard3",
+      "secondaryId": "ecard3-H1",
+      "primaryName": "Alakazam",
+      "secondaryName": "Alakazam",
+      "number": "H1"
+    },
+    {
+      "primarySet": "ecard3",
+      "primaryId": "ecard3-H02",
+      "secondarySet": "ecard3",
+      "secondaryId": "ecard3-H2",
+      "primaryName": "Arcanine",
+      "secondaryName": "Arcanine",
+      "number": "H2"
+    },
+    {
+      "primarySet": "ecard3",
+      "primaryId": "ecard3-H03",
+      "secondarySet": "ecard3",
+      "secondaryId": "ecard3-H3",
+      "primaryName": "Articuno",
+      "secondaryName": "Articuno",
+      "number": "H3"
+    },
+    {
+      "primarySet": "ecard3",
+      "primaryId": "ecard3-H04",
+      "secondarySet": "ecard3",
+      "secondaryId": "ecard3-H4",
+      "primaryName": "Beedrill",
+      "secondaryName": "Beedrill",
+      "number": "H4"
+    },
+    {
+      "primarySet": "ecard3",
+      "primaryId": "ecard3-H05",
+      "secondarySet": "ecard3",
+      "secondaryId": "ecard3-H5",
+      "primaryName": "Crobat",
+      "secondaryName": "Crobat",
+      "number": "H5"
+    },
+    {
+      "primarySet": "ecard3",
+      "primaryId": "ecard3-H06",
+      "secondarySet": "ecard3",
+      "secondaryId": "ecard3-H6",
+      "primaryName": "Dewgong",
+      "secondaryName": "Dewgong",
+      "number": "H6"
+    },
+    {
+      "primarySet": "ecard3",
+      "primaryId": "ecard3-H07",
+      "secondarySet": "ecard3",
+      "secondaryId": "ecard3-H7",
+      "primaryName": "Flareon",
+      "secondaryName": "Flareon",
+      "number": "H7"
+    },
+    {
+      "primarySet": "ecard3",
+      "primaryId": "ecard3-H08",
+      "secondarySet": "ecard3",
+      "secondaryId": "ecard3-H8",
+      "primaryName": "Forretress",
+      "secondaryName": "Forretress",
+      "number": "H8"
+    },
+    {
+      "primarySet": "ecard3",
+      "primaryId": "ecard3-H09",
+      "secondarySet": "ecard3",
+      "secondaryId": "ecard3-H9",
+      "primaryName": "Gengar",
+      "secondaryName": "Gengar",
+      "number": "H9"
+    },
+    {
+      "primarySet": "bwp",
+      "primaryId": "bwp-BW04",
+      "secondarySet": "bwp",
+      "secondaryId": "bwp-BW004",
+      "primaryName": "Reshiram",
+      "secondaryName": "Reshiram",
+      "number": "BW004"
+    },
+    {
+      "primarySet": "bwp",
+      "primaryId": "bwp-BW05",
+      "secondarySet": "bwp",
+      "secondaryId": "bwp-BW005",
+      "primaryName": "Zekrom",
+      "secondaryName": "Zekrom",
+      "number": "BW005"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC003",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-15_A1",
+      "name": "Venusaur",
+      "primaryNumber": "CC003",
+      "secondaryNumber": "15"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC006",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-15_A2",
+      "name": "Here Comes Team Rocket!",
+      "primaryNumber": "CC006",
+      "secondaryNumber": "15"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC007",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-15_A3",
+      "name": "Rocket's Zapdos",
+      "primaryNumber": "CC007",
+      "secondaryNumber": "15"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC016",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-15_A4",
+      "name": "Claydol",
+      "primaryNumber": "CC016",
+      "secondaryNumber": "15"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC001",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-2_A",
+      "name": "Blastoise",
+      "primaryNumber": "CC001",
+      "secondaryNumber": "2"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC002",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-4_A",
+      "name": "Charizard",
+      "primaryNumber": "CC002",
+      "secondaryNumber": "4"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC004",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-73_A",
+      "name": "Imposter Professor Oak",
+      "primaryNumber": "CC004",
+      "secondaryNumber": "73"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC005",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-8_A",
+      "name": "Dark Gyarados",
+      "primaryNumber": "CC005",
+      "secondaryNumber": "8"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC008",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-24_A",
+      "name": "_____'s Pikachu",
+      "primaryNumber": "CC008",
+      "secondaryNumber": "24"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC009",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-20_A",
+      "name": "Cleffa",
+      "primaryNumber": "CC009",
+      "secondaryNumber": "20"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC010",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-66_A",
+      "name": "Shining Magikarp",
+      "primaryNumber": "CC010",
+      "secondaryNumber": "66"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC011",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-9_A",
+      "name": "Team Magma's Groudon",
+      "primaryNumber": "CC011",
+      "secondaryNumber": "9"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC012",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-86_A",
+      "name": "Rocket's Admin.",
+      "primaryNumber": "CC012",
+      "secondaryNumber": "86"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC013",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-88_A",
+      "name": "Mew ex",
+      "primaryNumber": "CC013",
+      "secondaryNumber": "88"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC017",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-109_A",
+      "name": "Luxray GL LV.X",
+      "primaryNumber": "CC017",
+      "secondaryNumber": "109"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC018",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-145_A",
+      "name": "Garchomp C LV.X",
+      "primaryNumber": "CC018",
+      "secondaryNumber": "145"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC019",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-107_A",
+      "name": "Donphan",
+      "primaryNumber": "CC019",
+      "secondaryNumber": "107"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC020",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-113_A",
+      "name": "Reshiram",
+      "primaryNumber": "CC020",
+      "secondaryNumber": "113"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC021",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-114_A",
+      "name": "Zekrom",
+      "primaryNumber": "CC021",
+      "secondaryNumber": "114"
+    }
+  ],
+  "pending": [
+    {
+      "category": "ambiguous-number",
+      "primarySet": "sv10.5b",
+      "secondarySet": "zsv10pt5",
+      "secondary": {
+        "id": "zsv10pt5-80",
+        "name": "Antique Cover Fossil",
+        "number": "60",
+        "rarity": "Common",
+        "supertype": "Trainer",
+        "subtypes": [
+          "Item"
+        ],
+        "images": {
+          "small": "https://images.pokemontcg.io/zsv10pt5/80.png",
+          "large": "https://images.pokemontcg.io/zsv10pt5/80_hires.png"
+        }
+      },
+      "candidates": [
+        {
+          "id": "sv10.5b-080",
+          "localId": "080",
+          "name": "Antique Cover Fossil",
+          "image": "https://assets.tcgdex.net/en/sv/sv10.5b/080",
+          "imageLanguage": "en"
+        }
+      ],
+      "reason": "insufficient-identity-evidence"
+    }
+  ]
+}
