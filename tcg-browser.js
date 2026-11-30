@@ -242,3 +242,20 @@ body.spheria-home #homeHeader,body.spheria-home>main,body.spheria-home>footer{di
 #exploreDialog{--accent:#34d399}#itemsDialog{--accent:#fb923c}#physicalDialog{--accent:#a78bfa}.tcg-view,#pocketDialog{--accent:#60a5fa}.tcg-head{border-bottom:3px solid var(--accent)}
 `;document.head.append(style);
 })();
+
+/* Module-specific visual identity, scoped to avoid changing shared collection UI. */
+(()=>{
+const style=document.createElement('style');style.textContent=`
+#exploreDialog{--accent:#34d399;--module-tint:#34d399}
+#itemsDialog{--accent:#fb923c;--module-tint:#fb923c}
+#physicalDialog{--accent:#a78bfa;--module-tint:#a78bfa}
+#pocketDialog,.tcg-view{--accent:#60a5fa;--module-tint:#60a5fa}
+.modulePage:not([hidden]),.tcg-view{background-image:linear-gradient(155deg,color-mix(in srgb,var(--module-tint) 9%,transparent),transparent 260px)}
+.modulePage>h2,#exploreDialog .exploreHeader,.tcg-head{border-color:var(--line);border-left:4px solid var(--module-tint)}
+.modulePage .module-menu summary,.tcg-view .module-menu summary{border-color:var(--module-tint)}
+.modulePage .exploreChoices button.selected,.modulePage .exploreChoices button[aria-pressed=true]{background:color-mix(in srgb,var(--module-tint) 20%,var(--card));color:var(--ink);border:2px solid var(--module-tint)}
+.tcg-view .tcg-track span{background:var(--module-tint)}
+.spheria-grid button:focus-visible,.module-menu summary:focus-visible{outline:3px solid #d4af55;outline-offset:3px}
+.spheria-grid button{box-shadow:inset 0 0 24px color-mix(in srgb,var(--module-color) 12%,transparent)}
+`;document.head.append(style);
+})();
