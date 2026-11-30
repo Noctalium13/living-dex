@@ -13,6 +13,10 @@ jobs:
           node-version: 22
       - run: node --check tcg-catalog.js
       - run: node --check tcg-browser.js
+      - run: node --check tcg-sync.js
+      - run: node scripts/test-tcg-sync.cjs
+      - run: node scripts/build-tcg-collection-classification.cjs
+      - run: git diff --exit-code -- data/tcg-collection-classification.json
       - run: node scripts/test-tcg-catalog.cjs
       - run: node scripts/reconcile-tcg-sets.cjs
       - run: node scripts/reconcile-tcg-cards.cjs
