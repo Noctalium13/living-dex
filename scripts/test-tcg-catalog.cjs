@@ -13,6 +13,11 @@ const d=await api.cards(s.id,lang);assert.equal(d.cards.length,s.localized.actua
 for(const c of d.cards){assert.equal(c.collection,'physical');if(c.image){assert.equal(c.imageLanguage,lang);assert.equal(new URL(c.image).protocol,'https:');}}
 }
 const base=await api.cards('base1','en');assert(base.cards.length>0);
+assert(Array.isArray(base.candidates));
+assert(base.candidates.every(c=>c.candidate===true&&!base.cards.some(p=>p.id===c.id)));
+const supplemental=JSON.parse(await fs.readFile('data/tcg-supplemental-consolidated.json','utf8'));
+for(const id of Object.keys(supplemental.sets)){if(!physical.some(s=>s.id===id))continue;const d=await api.cards(id,'en');if(d.status==='language-unavailable')continue;assert(d.candidates.every(c=>c.candidate===true&&!d.cards.some(p=>p.id===c.id)));}
+
 await assert.rejects(api.cards('A1','en','physical'));
 await assert.rejects(api.sets('invalid','en'));
 const html=await fs.readFile('index.html','utf8');assert(html.includes('src="tcg-catalog.js"'));assert(html.includes('src="tcg-browser.js"'));assert(html.includes('id="pocketOpen"'));
