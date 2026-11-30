@@ -193,6 +193,7 @@ function install(host,back,dialog){
  const b=original.cloneNode(true);b.removeAttribute('id');b.removeAttribute('aria-current');b.classList.remove('home-current');const route=location.hash.slice(1);const active=({lieux:'exploreOpen',objets:'itemsOpen',physical:'physicalOpen',pocket:'pocketOpen'})[route];if((!dialog&&active&&original.id===active)||(dialog&&original.textContent.trim()==='Cartes Pokémon')){b.setAttribute('aria-current','page');b.classList.add('home-current');}b.onclick=()=>{
  details.open=false;if(dialog?.open)dialog.close();
  if(original.classList.contains('home-current')){location.hash='dex';return;}
+ if(original.id==='spheriaAppearanceOpen'){original.click();return;}
  if(!['exploreOpen','itemsOpen','physicalOpen','pocketOpen'].includes(original.id))goHome();
  original.click();
  };section.append(b);
@@ -281,4 +282,14 @@ const style=document.createElement('style');style.textContent=`
 #spheriaAppearance label{display:flex;align-items:center;gap:12px;padding:12px 0}
 #spheriaAppearance input{accent-color:#b92336;width:20px;height:20px}
 `;document.head.append(style);
+})();
+
+/* Ball icons shared by the landing and navigation. */
+(()=>{
+const colors=['#d92338','#2563eb','#52834b','#e8b923','#843dbb'];
+const patterns=['','<path d="M5 8l5-4 4 8-5 2m20-6-5-4-4 8 5 2" fill="#ef4444"/>','<path d="M4 10l7-6 7 6-5 6H4m18-12 8 6 2 6-9-3" fill="#b9ac79"/>','<path d="M5 7h7v10H7zm17 0h7l-2 10h-5z" fill="#171717"/>','<ellipse cx="9" cy="9" rx="4" ry="3" fill="#e981c9"/><ellipse cx="25" cy="9" rx="4" ry="3" fill="#e981c9"/><text x="17" y="12" font-size="8" text-anchor="middle" fill="white" stroke="none">M</text>'];
+const names=['Mon Living Dex','Cartes Pokémon','Explorateur de lieux','Encyclopédie des objets','Jeux et consoles'];
+function url(i){return 'url("data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 34"><circle cx="17" cy="17" r="15" fill="white" stroke="#171717" stroke-width="2"/><path d="M2 17a15 15 0 0 1 30 0Z" fill="'+colors[i]+'"/>'+patterns[i]+'<path d="M2 17h30" stroke="#171717" stroke-width="3"/><circle cx="17" cy="17" r="5" fill="white" stroke="#171717" stroke-width="2"/></svg>')+'")'}
+for(const b of document.querySelectorAll('#homeMenu nav button,.spheria-grid button')){const i=names.findIndex(n=>b.textContent.includes(n));if(i<0)continue;b.style.setProperty('--menu-icon',url(i));b.style.setProperty('--module-color',colors[i]);if(b.closest('.spheria-grid')){b.textContent=names[i];b.classList.add('spheria-ball-tile')}}
+const st=document.createElement('style');st.textContent='.spheria-ball-tile::before{content:"";display:block;width:52px;height:52px;margin:0 auto 10px;background:var(--menu-icon) center/contain no-repeat}.spheria-ball-tile{min-height:110px}';document.head.append(st);
 })();
