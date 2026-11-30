@@ -1,11 +1,6 @@
 name: TCG unmapped sets
 on:
   workflow_dispatch:
-  push:
-    branches: [phase-10]
-    paths:
-      - scripts/audit-tcg-unmapped-sets.cjs
-      - .github/workflows/tcg-unmapped-sets.yml
 permissions:
   contents: read
 jobs:

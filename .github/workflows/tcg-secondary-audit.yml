@@ -1,11 +1,6 @@
 name: TCG secondary source audit
 on:
   workflow_dispatch:
-  push:
-    branches: [phase-10]
-    paths:
-      - scripts/audit-tcg-secondary.cjs
-      - .github/workflows/tcg-secondary-audit.yml
 permissions:
   contents: read
 jobs:

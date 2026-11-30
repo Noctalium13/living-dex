@@ -1,11 +1,6 @@
 name: TCG French assets
 on:
   workflow_dispatch:
-  push:
-    branches: [phase-10]
-    paths:
-      - scripts/audit-tcg-french-assets.cjs
-      - .github/workflows/tcg-french-assets.yml
 permissions:
   contents: read
 jobs:

@@ -1,11 +1,6 @@
 name: TCG localized coverage
 on:
   workflow_dispatch:
-  push:
-    branches: [phase-10]
-    paths:
-      - scripts/audit-tcg-localized-coverage.cjs
-      - .github/workflows/tcg-localized-coverage.yml
 permissions:
   contents: read
 jobs:

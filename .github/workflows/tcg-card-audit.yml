@@ -1,12 +1,6 @@
 name: TCG card coverage audit
 on:
   workflow_dispatch:
-  push:
-    branches: [phase-10]
-    paths:
-      - scripts/audit-tcg-cards.cjs
-      - data/tcg-sets.json
-      - .github/workflows/tcg-card-audit.yml
 permissions:
   contents: read
 concurrency:

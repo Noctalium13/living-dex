@@ -1,11 +1,6 @@
 name: TCG conflict audit
 on:
   workflow_dispatch:
-  push:
-    branches: [phase-10]
-    paths:
-      - scripts/audit-tcg-conflicts.cjs
-      - .github/workflows/tcg-conflict-audit.yml
 permissions:
   contents: read
 jobs:
