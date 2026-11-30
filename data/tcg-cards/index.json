@@ -5132,10 +5132,12 @@
           "status": "incomplete"
         },
         "fr": {
-          "expected": 25,
+          "expected": 0,
           "actual": 0,
           "missingImages": 0,
-          "status": "incomplete"
+          "status": "matched",
+          "sourceExpected": 25,
+          "releaseScope": "reviewed-french-checklist"
         },
         "es": {
           "expected": 25,

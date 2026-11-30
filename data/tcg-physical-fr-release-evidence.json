@@ -710,6 +710,17 @@
         "https://pikaradar.com/cotes/fr/promo-nintendo"
       ],
       "note": "Poképédia marks 007 unavailable whereas PikaRadar and primary index include 007. Do not adjust scope yet."
+    },
+    "rc": {
+      "status": "checklist-matched",
+      "internationalExpected": 25,
+      "frenchChecklist": [],
+      "frenchActual": 0,
+      "sources": [
+        "https://bulbapedia.bulbagarden.net/wiki/Legendary_Treasures_(TCG)",
+        "https://www.tcg-insight.com/en/cartes-tresors-legendaires/"
+      ],
+      "note": "No physical French release; distinct from Generations Radiant Collection."
     }
   }
 }
