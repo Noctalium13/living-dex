@@ -4,6 +4,7 @@ on:
     branches:
       - main
       - phase-8
+      - refonte-explorateur
   workflow_dispatch:
 permissions:
   contents: read
@@ -134,6 +135,15 @@ jobs:
           await page.waitForFunction(()=>JSON.parse(localStorage.getItem('livingDex.pocket.v1'))['A1:2']===3);
           assert(JSON.stringify(await snapshot())===JSON.stringify(pokemonBefore),'Pocket modified Pokémon data');
           console.log('Pocket: collection, recherche, persistance, export et import OK');
+          await page.goto('file://'+process.cwd()+'/index.html#lieux');
+          await page.waitForSelector('#exploreGenChoices button');
+          assert(await page.locator('#exploreSelection').getAttribute('data-step')==='generation','Explorer initial step');
+          await page.locator('#exploreGenChoices button').filter({hasText:'Génération 1 —'}).click();
+          assert(await page.locator('#exploreSelection').getAttribute('data-step')==='game','Explorer game step');
+          assert(await page.locator('#exploreGameChoices .explorer-cover').count()===3,'Kanto covers');
+          await page.locator('#exploreSteps button[data-step="generation"]').click();
+          assert(await page.locator('#exploreSelection').getAttribute('data-step')==='generation','Explorer back navigation');
+          console.log('Explorer progressive navigation OK');
           await browser.close();
           if(errors.length)throw Error(errors.join('\n'));
           JS
