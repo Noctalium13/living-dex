@@ -13,6 +13,9 @@ const d=await api.cards(s.id,lang);assert.equal(d.cards.length,s.localized.actua
 for(const c of d.cards){assert.equal(c.collection,'physical');if(c.image){assert.equal(c.imageLanguage,lang);assert.equal(new URL(c.image).protocol,'https:');}}
 }
 const base=await api.cards('base1','en');assert(base.cards.length>0);
+const k=JSON.stringify(['en','base1',base.cards[0].id]);
+const stats=await api.collectionStats('physical','en',{[k]:3,[JSON.stringify(['fr','base1',base.cards[0].id])]:9,[JSON.stringify(['en','base1','__unknown__'])]:7});
+assert.equal(stats.obtained,1);assert.equal(stats.copies,3);assert.equal(stats.missing,stats.total-1);
 assert(Array.isArray(base.candidates));
 assert(base.candidates.every(c=>c.candidate===true&&!base.cards.some(p=>p.id===c.id)));
 const supplemental=JSON.parse(await fs.readFile('data/tcg-supplemental-consolidated.json','utf8'));
