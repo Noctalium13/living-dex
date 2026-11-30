@@ -18,6 +18,17 @@ const style=document.createElement('style');style.textContent=`
 .tcg-head h2{min-width:0;overflow-wrap:anywhere}
 .tcg-detail img{max-width:100%;height:auto}
 @media(max-width:600px){.tcg-body{padding:12px}.tcg-controls input,.tcg-controls select{font-size:16px}.tcg-head{padding-inline:12px}}
+
+/* Midnight collection interface */
+.tcg-head{background:linear-gradient(120deg,#101d32,#192b46);border-bottom:2px solid #d83b50;padding-top:max(12px,env(safe-area-inset-top))}
+.tcg-head button{background:var(--dex-secondary);color:var(--ink);border:1px solid var(--line);border-radius:12px}
+.tcg-body{padding-bottom:max(20px,env(safe-area-inset-bottom))}
+.tcg-controls,.tcg-stats,.tcg-backup{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px}
+.tcg-view .tcg-tile{border-radius:16px;box-shadow:var(--shadow)}
+.tcg-view .tcg-tile[data-owned=true]{border:2px solid #32a574}
+.tcg-grid>button:not(.tcg-tile){border-radius:14px;min-width:0;overflow-wrap:anywhere}
+.tcg-detail img{width:auto;max-height:65dvh;object-fit:contain}
+@media(max-width:600px){.tcg-body{padding-inline:10px}.tcg-grid{gap:8px}.tcg-controls{padding:8px}.tcg-controls input,.tcg-controls select,.tcg-detail input{font-size:16px}}
 `;document.head.append(style);
 const launchers=[];
 function mount(collection){
