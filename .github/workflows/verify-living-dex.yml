@@ -1,4 +1,4 @@
-name: Vérification Living Dex
+name: 00 - Vérification Living Dex
 on:
   push:
     branches:
