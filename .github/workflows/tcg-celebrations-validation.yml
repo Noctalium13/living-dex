@@ -1,0 +1,30 @@
+name: TCG Celebrations validation
+on:
+  workflow_dispatch:
+  push:
+    branches: [phase-10]
+    paths:
+      - .github/workflows/tcg-celebrations-validation.yml
+      - scripts/validate-tcg-celebrations.cjs
+      - data/tcg-celebrations-alias-candidates.json
+permissions:
+  contents: write
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/reconcile-tcg-sets.cjs
+      - run: node scripts/reconcile-tcg-cards.cjs
+      - run: node scripts/validate-tcg-celebrations.cjs
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/tcg-celebrations-aliases-validated.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish Classic Collection collision check'
+            git push origin HEAD:phase-10
+          fi
