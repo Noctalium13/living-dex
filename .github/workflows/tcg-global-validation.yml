@@ -102,10 +102,13 @@ jobs:
         with:
           node-version: 22
       - run: node scripts/audit-tcg-french-assets.cjs
+      - run: node scripts/build-tcg-french-image-candidates.cjs
       - uses: actions/upload-artifact@v4
         with:
           name: tcg-french-asset-evidence
-          path: data/tcg-french-asset-evidence.json
+          path: |
+            data/tcg-french-asset-evidence.json
+            data/tcg-french-image-candidates.json
   tcg-unmapped-sets:
     runs-on: ubuntu-latest
     steps:
