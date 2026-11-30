@@ -190,7 +190,7 @@ function install(host,back,dialog){
  function rebuild(){nav.replaceChildren();for(const group of source.querySelectorAll('.home-menu-group')){
  const section=group.cloneNode(false);section.append(group.querySelector('h3').cloneNode(true));
  for(const original of group.querySelectorAll('button')){
- const b=original.cloneNode(true);b.removeAttribute('id');b.removeAttribute('aria-current');b.classList.remove('home-current');b.onclick=()=>{
+ const b=original.cloneNode(true);b.removeAttribute('id');b.removeAttribute('aria-current');b.classList.remove('home-current');const route=location.hash.slice(1);const active=({lieux:'exploreOpen',objets:'itemsOpen',physical:'physicalOpen',pocket:'pocketOpen'})[route];if((!dialog&&active&&original.id===active)||(dialog&&original.textContent.trim()==='Cartes Pokémon')){b.setAttribute('aria-current','page');b.classList.add('home-current');}b.onclick=()=>{
  details.open=false;if(dialog?.open)dialog.close();
  if(original.classList.contains('home-current')){location.hash='dex';return;}
  if(!['exploreOpen','itemsOpen','physicalOpen','pocketOpen'].includes(original.id))goHome();
@@ -219,7 +219,7 @@ const style=document.createElement('style');style.textContent=`
 .module-menu h3{font-size:13px;color:var(--group-accent);margin:4px 0;border-bottom:1px solid var(--group-accent);padding-bottom:4px}
 .module-menu nav button{display:flex;align-items:center;gap:8px;text-align:left;width:100%;min-height:44px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;font-size:14px}
 .module-menu nav button::before{content:'';flex:0 0 24px;height:24px;background:var(--menu-icon) center/contain no-repeat}
-.tcg-head{overflow:visible}.tcg-head .module-menu{z-index:6}
+.module-menu nav button[aria-current=page]{border:2px solid var(--accent,#d4af55);font-weight:700}.tcg-head{overflow:visible}.tcg-head .module-menu{z-index:6}
 `;document.head.append(style);
 })();
 
@@ -232,7 +232,7 @@ const menu=document.querySelector('#homeMenu nav');
 const entries=[['Mon Living Dex','🔴','#dc5265',menu.querySelector('.home-current')],['Cartes Pokémon','🃏','#60a5fa',[...menu.querySelectorAll('button')].find(b=>b.textContent.trim()==='Cartes Pokémon')],['Explorateur de lieux','🗺️','#34d399',document.getElementById('exploreOpen')],['Encyclopédie des objets','🎒','#fb923c',document.getElementById('itemsOpen')],['Jeux et consoles Pokémon','🎮','#a78bfa',document.getElementById('physicalOpen')]];
 for(const [name,icon,color,launcher] of entries){if(!launcher)continue;const b=document.createElement('button');b.type='button';b.style.setProperty('--module-color',color);b.textContent=icon+' '+name;b.onclick=()=>launcher.click();root.querySelector('.spheria-grid').append(b);}
 const settings=document.createElement('button');settings.type='button';settings.textContent='☰ Menu';settings.onclick=()=>{location.hash='dex';document.getElementById('homeMenu').open=true;};root.append(settings);
-function route(){document.body.classList.toggle('spheria-home',!location.hash);}
+function route(){const landing=!location.hash;document.body.classList.toggle('spheria-home',landing);const dex=menu.querySelector('.home-current');const home=document.getElementById('spheriaHomeOpen');if(dex){if(landing)dex.removeAttribute('aria-current');else dex.setAttribute('aria-current','page');}if(home){if(landing)home.setAttribute('aria-current','page');else home.removeAttribute('aria-current');}}
 window.addEventListener('hashchange',route);window.addEventListener('popstate',route);route();
 const style=document.createElement('style');style.textContent=`
 #spheriaLanding{display:none;max-width:760px;margin:auto;padding:24px 16px;min-height:100dvh;color:#fff;background:radial-gradient(ellipse at top,#243d70,#08152f 65%)}
