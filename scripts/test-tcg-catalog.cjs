@@ -1,0 +1,20 @@
+const assert=require('node:assert/strict'),fs=require('node:fs/promises'),vm=require('node:vm');
+(async()=>{
+const requests=[];const ctx={URL,fetch:async path=>{requests.push(path);try{const data=JSON.parse(await fs.readFile(path,'utf8'));return {ok:true,json:async()=>data};}catch{return {ok:false,status:404};}}};
+vm.createContext(ctx);vm.runInContext(await fs.readFile('tcg-catalog.js','utf8'),ctx);
+const api=ctx.LivingDexTCGCatalog;
+const physical=await api.sets('physical','fr'),pocket=await api.sets('pocket','fr'),live=await api.sets('live','fr');
+assert.equal(physical.length,409);assert.equal(pocket.length,15);assert.equal(live.length,0);
+assert(!physical.some(s=>pocket.some(p=>p.id===s.id)));
+assert(!requests.some(p=>p.startsWith('data/tcg-cards/set-')));
+for(const lang of ['fr','en','de','es','it','pt','ja','ko','pl']){
+const sets=await api.sets('physical',lang);const s=sets.find(x=>x.localized?.actual>0);if(!s)continue;
+const d=await api.cards(s.id,lang);assert.equal(d.cards.length,s.localized.actual);
+for(const c of d.cards){assert.equal(c.collection,'physical');if(c.image){assert.equal(c.imageLanguage,lang);assert.equal(new URL(c.image).protocol,'https:');}}
+}
+const base=await api.cards('base1','en');assert(base.cards.length>0);
+await assert.rejects(api.cards('A1','en','physical'));
+await assert.rejects(api.sets('invalid','en'));
+const html=await fs.readFile('index.html','utf8');assert(html.includes('src="tcg-catalog.js"'));assert(html.includes('src="tcg-browser.js"'));assert(html.includes('id="pocketOpen"'));
+console.log('Catalog checks passed: physical='+physical.length+', pocket='+pocket.length+', live='+live.length+', base='+base.cards.length);
+})().catch(e=>{console.error(e);process.exitCode=1});
