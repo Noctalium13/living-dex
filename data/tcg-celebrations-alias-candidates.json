@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "language": "en",
+  "status": "candidate",
+  "count": 19,
+  "entries": [
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC003",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-15_A1",
+      "name": "Venusaur",
+      "primaryNumber": "CC003",
+      "secondaryNumber": "15"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC006",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-15_A2",
+      "name": "Here Comes Team Rocket!",
+      "primaryNumber": "CC006",
+      "secondaryNumber": "15"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC007",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-15_A3",
+      "name": "Rocket's Zapdos",
+      "primaryNumber": "CC007",
+      "secondaryNumber": "15"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC016",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-15_A4",
+      "name": "Claydol",
+      "primaryNumber": "CC016",
+      "secondaryNumber": "15"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC001",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-2_A",
+      "name": "Blastoise",
+      "primaryNumber": "CC001",
+      "secondaryNumber": "2"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC002",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-4_A",
+      "name": "Charizard",
+      "primaryNumber": "CC002",
+      "secondaryNumber": "4"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC004",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-73_A",
+      "name": "Imposter Professor Oak",
+      "primaryNumber": "CC004",
+      "secondaryNumber": "73"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC005",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-8_A",
+      "name": "Dark Gyarados",
+      "primaryNumber": "CC005",
+      "secondaryNumber": "8"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC008",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-24_A",
+      "name": "_____'s Pikachu",
+      "primaryNumber": "CC008",
+      "secondaryNumber": "24"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC009",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-20_A",
+      "name": "Cleffa",
+      "primaryNumber": "CC009",
+      "secondaryNumber": "20"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC010",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-66_A",
+      "name": "Shining Magikarp",
+      "primaryNumber": "CC010",
+      "secondaryNumber": "66"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC011",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-9_A",
+      "name": "Team Magma's Groudon",
+      "primaryNumber": "CC011",
+      "secondaryNumber": "9"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC012",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-86_A",
+      "name": "Rocket's Admin.",
+      "primaryNumber": "CC012",
+      "secondaryNumber": "86"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC013",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-88_A",
+      "name": "Mew ex",
+      "primaryNumber": "CC013",
+      "secondaryNumber": "88"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC017",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-109_A",
+      "name": "Luxray GL LV.X",
+      "primaryNumber": "CC017",
+      "secondaryNumber": "109"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC018",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-145_A",
+      "name": "Garchomp C LV.X",
+      "primaryNumber": "CC018",
+      "secondaryNumber": "145"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC019",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-107_A",
+      "name": "Donphan",
+      "primaryNumber": "CC019",
+      "secondaryNumber": "107"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC020",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-113_A",
+      "name": "Reshiram",
+      "primaryNumber": "CC020",
+      "secondaryNumber": "113"
+    },
+    {
+      "primarySet": "cel25cc",
+      "primaryId": "cel25cc-CC021",
+      "secondarySet": "cel25c",
+      "secondaryId": "cel25c-114_A",
+      "name": "Zekrom",
+      "primaryNumber": "CC021",
+      "secondaryNumber": "114"
+    }
+  ]
+}
