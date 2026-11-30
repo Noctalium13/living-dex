@@ -91,8 +91,9 @@ jobs:
           });
           const pokemonBefore=await snapshot();
           await page.evaluate(()=>{location.hash='pocket'});
-          await page.waitForSelector('#pocketList .generalCard button');
-          await page.locator('#pocketList .generalCard button').first().click();
+          await page.locator('#pocketList [data-pocket-series]').first().click();
+          await page.waitForSelector('#pocketList [data-pocket-set]');
+          await page.locator('#pocketList [data-pocket-set]').first().click();
           await page.waitForSelector('#pocketList button[aria-label="Ajouter Bulbizarre"]');
           await page.locator('#pocketList button[aria-label="Ajouter Bulbizarre"]').click();
           await page.locator('#pocketList button[aria-label="Ajouter Bulbizarre"]').click();
@@ -100,8 +101,9 @@ jobs:
           await page.locator('#pocketList input[type=search]').fill('Herbizarre');
           assert(await page.locator('#pocketList button[aria-label="Ajouter Bulbizarre"]').count()===0,'Pocket search');
           await page.reload();
-          await page.waitForSelector('#pocketList .generalCard button');
-          await page.locator('#pocketList .generalCard button').first().click();
+          await page.locator('#pocketList [data-pocket-series]').first().click();
+          await page.waitForSelector('#pocketList [data-pocket-set]');
+          await page.locator('#pocketList [data-pocket-set]').first().click();
           await page.waitForSelector('#pocketList button[aria-label="Ajouter Bulbizarre"]');
           assert(await page.evaluate(()=>JSON.parse(localStorage.getItem('livingDex.pocket.v1'))['A1:1'])===2,'Pocket persistence');
           const pocketDownload=page.waitForEvent('download');

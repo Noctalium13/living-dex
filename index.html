@@ -961,7 +961,7 @@ function pocketArtwork(img,c){
  const id=encodeURIComponent(c.set)+'/'+String(c.number).padStart(3,'0');
  const candidates=[...new Set([supported,'fr','en'])];let i=0;
  function apply(url,actual){img.dataset.coverLanguage=actual;img.title=actual===lang?c.name:c.name+' ['+actual.toUpperCase()+']';img.alt=img.title;img.src=url}
- function next(){if(i<candidates.length){const actual=candidates[i++];apply('https://assets.tcgdex.net/'+actual+'/tcgp/'+id+'/high.webp',actual)}else{img.onerror=null;pocketMetadataFallback(c,lang).then(d=>{if(typeof d.image!=='string'||!d.image.startsWith('https://assets.tcgdex.net/'))throw Error('Image unavailable');const actual=d.image.split('/')[3]||'unknown';img.onerror=()=>{img.onerror=null;img.removeAttribute('src');img.alt=c.name+' — '+pocketDetailText(3)};apply(d.image+'/high.webp',actual)}).catch(()=>{img.removeAttribute('src');img.alt=c.name+' — '+pocketDetailText(3)})}}
+ function next(){if(i<candidates.length){const actual=candidates[i++];apply('https://assets.tcgdex.net/'+actual+'/tcgp/'+id+'.png',actual)}else{img.onerror=null;pocketMetadataFallback(c,lang).then(d=>{if(typeof d.image!=='string'||!d.image.startsWith('https://assets.tcgdex.net/'))throw Error('Image unavailable');const actual=d.image.split('/')[3]||'unknown';img.onerror=()=>{img.onerror=null;img.removeAttribute('src');img.alt=c.name+' — '+pocketDetailText(3)};apply(d.image+'.png',actual)}).catch(()=>{img.removeAttribute('src');img.alt=c.name+' — '+pocketDetailText(3)})}}
  img.onerror=next;
  const api=globalThis.LivingDexTCGCatalog;
  if(api&&lang==='fr'){api.cards(c.set,'fr','pocket').then(d=>{const match=d.cards.find(x=>Number(x.localId)===Number(c.number));if(match?.image&&match.imageLanguage==='fr')apply(match.image,'fr');else next()}).catch(()=>next());}else next();
@@ -1013,16 +1013,16 @@ function renderPocketCards(){
 }
 let pocketEra='';
 function pocketSeries(code){return /^A/i.test(code)?'Série A':/^B/i.test(code)?'Série B':'Promotions et autres extensions'}
-function pocketLogo(set,host){const lang=window.livingDexLanguage?.()||'fr';fetch('data/tcg-sets.json').then(r=>r.json()).then(d=>{const url=d.sets.find(x=>x.id===set.code)?.localized?.[lang]?.logo;if(!url||!host.isConnected)return;const img=document.createElement('img');img.alt=set.name[lang]||set.code;img.style.cssText='display:block;width:100%;max-width:260px;height:100px;object-fit:contain;margin:auto';img.src=/\.(png|webp|jpg)$/i.test(url)?url:url+'/high.webp';img.onerror=()=>img.remove();host.prepend(img)}).catch(()=>{});}
+function pocketLogo(set,host){const lang=window.livingDexLanguage?.()||'fr';fetch('data/tcg-sets.json').then(r=>r.json()).then(d=>{const url=d.sets.find(x=>x.id===set.code)?.localized?.[lang]?.logo;if(!url||!host.isConnected)return;const img=document.createElement('img');img.alt=set.name[lang]||set.code;img.style.cssText='display:block;width:100%;max-width:260px;height:100px;object-fit:contain;margin:auto';img.src=/\.(png|webp|jpg)$/i.test(url)?url:url+'.png';img.onerror=()=>img.remove();host.prepend(img)}).catch(()=>{});}
 function renderPocketSets(){
  const lang=window.livingDexLanguage?.()||'fr',list=$('pocketList');list.replaceChildren();
  const groups=[...new Set(pocketSets.map(s=>pocketSeries(s.code)))].sort();
- if(!pocketEra){$('pocketCount').textContent=groups.length+' séries';for(const g of groups){const b=document.createElement('button');b.className='secondary';b.textContent=g+' · '+pocketSets.filter(s=>pocketSeries(s.code)===g).length+' extensions';b.onclick=()=>{pocketEra=g;renderPocketSets()};list.append(b)}return;}
+ if(!pocketEra){$('pocketCount').textContent=groups.length+' séries';for(const g of groups){const b=document.createElement('button');b.className='secondary';b.dataset.pocketSeries=g;b.textContent=g+' · '+pocketSets.filter(s=>pocketSeries(s.code)===g).length+' extensions';b.onclick=()=>{pocketEra=g;renderPocketSets()};list.append(b)}return;}
  const back=document.createElement('button');back.textContent='‹ Séries';back.onclick=()=>{pocketEra='';renderPocketSets()};list.append(back);
  const sets=pocketSets.filter(s=>pocketSeries(s.code)===pocketEra).sort((a,b)=>String(a.releaseDate).localeCompare(String(b.releaseDate)));
  $('pocketCount').textContent=sets.length+' extensions';
  const grid=document.createElement('div');grid.style.cssText='display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px';list.append(grid);
- for(const set of sets){const card=document.createElement('button');card.className='secondary';card.style.cssText='min-width:0;white-space:normal';const title=document.createElement('strong');title.textContent=set.name[lang]||set.name.fr||set.name.en||set.code;card.append(title);pocketLogo(set,card);if(pocketCards.length)pocketProgress(card,'Collection',pocketStats(pocketCards.filter(c=>c.set===set.code)));card.onclick=()=>openPocketSet(set.code);grid.append(card)}
+ for(const set of sets){const card=document.createElement('button');card.className='secondary';card.dataset.pocketSet=set.code;card.style.cssText='min-width:0;white-space:normal';const title=document.createElement('strong');title.textContent=set.name[lang]||set.name.fr||set.name.en||set.code;card.append(title);pocketLogo(set,card);if(pocketCards.length)pocketProgress(card,'Collection',pocketStats(pocketCards.filter(c=>c.set===set.code)));card.onclick=()=>openPocketSet(set.code);grid.append(card)}
 }
 function pocketTranslateButtons(){for(const [id,label] of [['pocketExport','Exporter la collection'],['pocketImport','Importer une sauvegarde']])if($(id))$(id).textContent=ptxt(label)}
 document.addEventListener('living-dex-language',()=>{pocketTranslateButtons();if(pocketSelected)openPocketSet(pocketSelected,pocketPack);else if(pocketSets.length)renderPocketSets()});
