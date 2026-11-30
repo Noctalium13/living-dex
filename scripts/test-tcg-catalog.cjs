@@ -15,6 +15,7 @@ for(const c of d.cards){assert.equal(c.collection,'physical');if(c.image){assert
 simulateRebuild=true;
 const pocketA4=await api.cards('A4','fr','pocket');assert.equal(pocketA4.cards.length,241);assert(pocketA4.cards.every(c=>c.imageLanguage==='fr'&&c.image?.startsWith('https://assets.tcgdex.net/fr/tcgp/A4/')));
 const promos=await api.cards('svp','fr');for(const id of ['svp-179','svp-183','svp-184','svp-193'])assert(promos.cards.some(c=>c.id===id&&c.imageLanguage==='fr'&&c.image));
+for(const [id,count] of [['B1a',103],['B2',234]]){const fr=await api.cards(id,'fr','pocket'),en=await api.cards(id,'en','pocket');assert.equal(fr.cards.length,count);assert.equal(new Set(fr.cards.map(c=>c.id)).size,count);assert(fr.cards.every(c=>en.cards.some(e=>e.id===c.id)&&c.name&&(!c.image||c.imageLanguage==='fr')));}
 const base=await api.cards('base1','en');assert(base.cards.length>0);
 const k=JSON.stringify(['en','base1',base.cards[0].id]);
 const stats=await api.collectionStats('physical','en',{[k]:3,[JSON.stringify(['fr','base1',base.cards[0].id])]:9,[JSON.stringify(['en','base1','__unknown__'])]:7});

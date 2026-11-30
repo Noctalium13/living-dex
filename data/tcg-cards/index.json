@@ -913,10 +913,11 @@
           "status": "matched"
         },
         "fr": {
-          "expected": 69,
-          "actual": 0,
-          "missingImages": 0,
-          "status": "incomplete"
+          "expected": 103,
+          "actual": 103,
+          "missingImages": 103,
+          "status": "matched",
+          "source": "French Pocket alternate catalog; matched primary IDs"
         },
         "de": {
           "expected": 69,
@@ -955,10 +956,11 @@
           "status": "matched"
         },
         "fr": {
-          "expected": 155,
-          "actual": 0,
-          "missingImages": 0,
-          "status": "incomplete"
+          "expected": 234,
+          "actual": 234,
+          "missingImages": 234,
+          "status": "matched",
+          "source": "French Pocket alternate catalog; matched primary IDs"
         },
         "de": {
           "expected": 155,

@@ -13,7 +13,7 @@ if(!r.ok)throw Error('HTTP '+r.status);
 const rows=await r.json();if(!Array.isArray(rows))throw Error('Invalid source');
 const counts=new Map();for(const c of rows)counts.set(c.number,(counts.get(c.number)||0)+1);
 const enCounts=new Map();for(const c of d.languages.en?.cards||[]){const n=Number(c.localId);enCounts.set(n,(enCounts.get(n)||0)+1);}
-const candidates=rows.filter(c=>c.set===id&&Number.isSafeInteger(c.number)&&c.number>0&&counts.get(c.number)===1&&enCounts.get(c.number)===1&&!existing.has(c.number)&&typeof c.name==='string'&&c.name.trim()).map(c=>({number:c.number,name:c.name,sourceImage:c.image??null}));
+const candidates=rows.filter(c=>c.set===id&&Number.isSafeInteger(c.number)&&c.number>0&&counts.get(c.number)===1&&enCounts.get(c.number)===1&&typeof c.name==='string'&&c.name.trim()).map(c=>({number:c.number,name:c.name,sourceImage:c.image??null}));
 const saved=JSON.parse(await fs.readFile('data/tcg-pocket-fr-'+id+'-review.json','utf8'));
 const drift=candidates.filter(c=>!saved.candidates.some(p=>p.number===c.number&&p.name===c.name)).map(c=>c.number);
 const removed=saved.candidates.filter(c=>!candidates.some(p=>p.number===c.number&&p.name===c.name)).map(c=>c.number);
