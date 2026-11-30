@@ -11,6 +11,13 @@ const style=document.createElement('style');style.textContent=`
 .tcg-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tcg-view .tcg-tile{display:flex;flex-direction:column;align-items:stretch;text-align:left;gap:5px;padding:9px;min-width:0;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:13px;overflow:hidden}.tcg-tile img,.tcg-placeholder{width:100%;aspect-ratio:5/7;object-fit:contain;border-radius:7px;background:var(--bg)}.tcg-placeholder{display:grid;place-items:center;text-align:center;padding:8px;color:var(--muted);font-size:11px}.tcg-tile strong{font-size:13px;overflow-wrap:anywhere}.tcg-tile p{font-size:11px;margin:0;color:var(--muted)}.tcg-tile[data-owned=true]{border-color:#32a574}.tcg-tile[data-owned=true] p:last-child{color:#32a574;font-weight:700}
 .tcg-detail{padding:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;display:grid;gap:10px}.tcg-detail h3,.tcg-detail p{margin:0}.tcg-detail img{justify-self:center}.tcg-detail label{display:grid;gap:6px}.tcg-detail input{width:100%}
 @media(min-width:650px){.tcg-view{height:94dvh;border-radius:18px}.tcg-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.tcg-body{padding:20px}.tcg-controls{grid-template-columns:1fr 2fr 1fr}.tcg-set{grid-column:auto}.tcg-head h2{font-size:22px}}
+
+.tcg-view{inset:0;margin:auto;max-width:100%;overflow-x:hidden}
+.tcg-body{grid-template-columns:minmax(0,1fr);width:100%;max-width:960px;margin-inline:auto}
+.tcg-body>*{min-width:0;max-width:100%}
+.tcg-head h2{min-width:0;overflow-wrap:anywhere}
+.tcg-detail img{max-width:100%;height:auto}
+@media(max-width:600px){.tcg-body{padding:12px}.tcg-controls input,.tcg-controls select{font-size:16px}.tcg-head{padding-inline:12px}}
 `;document.head.append(style);
 const launchers=[];
 function mount(collection){
