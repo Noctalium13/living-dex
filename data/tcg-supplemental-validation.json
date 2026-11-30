@@ -1,0 +1,2392 @@
+{
+  "version": 1,
+  "language": "en",
+  "summary": {
+    "total": 91,
+    "distinct": 28,
+    "review": 63
+  },
+  "entries": [
+    {
+      "set": "sm10",
+      "card": {
+        "id": "secondary:sm10-182a",
+        "localId": "182a",
+        "name": "Pokégear 3.0",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm10-182a",
+        "sourceSet": "sm10",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm10-182",
+          "sm10-233"
+        ],
+        "variant": [
+          "sm10-182"
+        ]
+      }
+    },
+    {
+      "set": "sm10",
+      "card": {
+        "id": "secondary:sm10-182b",
+        "localId": "182b",
+        "name": "Pokégear 3.0",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm10-182b",
+        "sourceSet": "sm10",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm10-182",
+          "sm10-233"
+        ],
+        "variant": [
+          "sm10-182"
+        ]
+      }
+    },
+    {
+      "set": "sm10",
+      "card": {
+        "id": "secondary:sm10-189a",
+        "localId": "189a",
+        "name": "Welder",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm10-189a",
+        "sourceSet": "sm10",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm10-189",
+          "sm10-214"
+        ],
+        "variant": [
+          "sm10-189"
+        ]
+      }
+    },
+    {
+      "set": "sm10",
+      "card": {
+        "id": "secondary:sm10-195a",
+        "localId": "195a",
+        "name": "Dedenne-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm10-195a",
+        "sourceSet": "sm10",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm10-57",
+          "sm10-195",
+          "sm10-219"
+        ],
+        "variant": [
+          "sm10-195"
+        ]
+      }
+    },
+    {
+      "set": "cel25cc",
+      "card": {
+        "id": "secondary:cel25c-93_A",
+        "localId": "93",
+        "name": "Gardevoir ex δ",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "cel25c-93_A",
+        "sourceSet": "cel25c",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "reprint-numbering-review"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "cel25cc-CC014"
+        ],
+        "variant": []
+      }
+    },
+    {
+      "set": "cel25cc",
+      "card": {
+        "id": "secondary:cel25c-17_A",
+        "localId": "17",
+        "name": "Umbreon ★",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "cel25c-17_A",
+        "sourceSet": "cel25c",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "reprint-numbering-review"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "cel25cc-CC015"
+        ],
+        "variant": []
+      }
+    },
+    {
+      "set": "cel25cc",
+      "card": {
+        "id": "secondary:cel25c-54_A",
+        "localId": "54",
+        "name": "Mewtwo-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "cel25c-54_A",
+        "sourceSet": "cel25c",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "reprint-numbering-review"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "cel25cc-CC022"
+        ],
+        "variant": []
+      }
+    },
+    {
+      "set": "cel25cc",
+      "card": {
+        "id": "secondary:cel25c-97_A",
+        "localId": "97",
+        "name": "Xerneas-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "cel25c-97_A",
+        "sourceSet": "cel25c",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "reprint-numbering-review"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "cel25cc-CC023"
+        ],
+        "variant": []
+      }
+    },
+    {
+      "set": "cel25cc",
+      "card": {
+        "id": "secondary:cel25c-76_A",
+        "localId": "76",
+        "name": "M Rayquaza-EX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "cel25c-76_A",
+        "sourceSet": "cel25c",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "reprint-numbering-review"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "cel25cc-CC024"
+        ],
+        "variant": []
+      }
+    },
+    {
+      "set": "cel25cc",
+      "card": {
+        "id": "secondary:cel25c-60_A",
+        "localId": "60",
+        "name": "Tapu Lele-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "cel25c-60_A",
+        "sourceSet": "cel25c",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "reprint-numbering-review"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "cel25cc-CC025"
+        ],
+        "variant": []
+      }
+    },
+    {
+      "set": "ex10",
+      "card": {
+        "id": "secondary:ex10-A",
+        "localId": "A",
+        "name": "Unown",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "ex10-A",
+        "sourceSet": "ex10",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "structurally-distinct-candidate",
+      "reasons": [],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [],
+        "variant": []
+      }
+    },
+    {
+      "set": "ex10",
+      "card": {
+        "id": "secondary:ex10-B",
+        "localId": "B",
+        "name": "Unown",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "ex10-B",
+        "sourceSet": "ex10",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "structurally-distinct-candidate",
+      "reasons": [],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [],
+        "variant": []
+      }
+    },
+    {
+      "set": "ex10",
+      "card": {
+        "id": "secondary:ex10-C",
+        "localId": "C",
+        "name": "Unown",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "ex10-C",
+        "sourceSet": "ex10",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "structurally-distinct-candidate",
+      "reasons": [],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [],
+        "variant": []
+      }
+    },
+    {
+      "set": "ex10",
+      "card": {
+        "id": "secondary:ex10-D",
+        "localId": "D",
+        "name": "Unown",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "ex10-D",
+        "sourceSet": "ex10",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "structurally-distinct-candidate",
+      "reasons": [],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [],
+        "variant": []
+      }
+    },
+    {
+      "set": "ex10",
+      "card": {
+        "id": "secondary:ex10-E",
+        "localId": "E",
+        "name": "Unown",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "ex10-E",
+        "sourceSet": "ex10",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "structurally-distinct-candidate",
+      "reasons": [],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [],
+        "variant": []
+      }
+    },
+    {
+      "set": "ex10",
+      "card": {
+        "id": "secondary:ex10-F",
+        "localId": "F",
+        "name": "Unown",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "ex10-F",
+        "sourceSet": "ex10",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "structurally-distinct-candidate",
+      "reasons": [],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [],
+        "variant": []
+      }
+    },
+    {
+      "set": "ex10",
+      "card": {
+        "id": "secondary:ex10-G",
+        "localId": "G",
+        "name": "Unown",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "ex10-G",
+        "sourceSet": "ex10",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "structurally-distinct-candidate",
+      "reasons": [],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [],
+        "variant": []
+      }
+    },
+    {
+      "set": "ex10",
+      "card": {
+        "id": "secondary:ex10-H",
+        "localId": "H",
+        "name": "Unown",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "ex10-H",
+        "sourceSet": "ex10",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "structurally-distinct-candidate",
+      "reasons": [],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [],
+        "variant": []
+      }
+    },
+    {
+      "set": "ex10",
+      "card": {
+        "id": "secondary:ex10-I",
+        "localId": "I",
+        "name": "Unown",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "ex10-I",
+        "sourceSet": "ex10",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "structurally-distinct-candidate",
+      "reasons": [],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [],
+        "variant": []
+      }
+    },
+    {
+      "set": "ex10",
+      "card": {
+        "id": "secondary:ex10-J",
+        "localId": "J",
+        "name": "Unown",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "ex10-J",
+        "sourceSet": "ex10",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "structurally-distinct-candidate",
+      "reasons": [],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [],
+        "variant": []
+      }
+    },
+    {
+      "set": "ex10",
+      "card": {
+        "id": "secondary:ex10-K",
+        "localId": "K",
+        "name": "Unown",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "ex10-K",
+        "sourceSet": "ex10",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "structurally-distinct-candidate",
+      "reasons": [],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [],
+        "variant": []
+      }
+    },
+    {
+      "set": "ex10",
+      "card": {
+        "id": "secondary:ex10-L",
+        "localId": "L",
+        "name": "Unown",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "ex10-L",
+        "sourceSet": "ex10",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "structurally-distinct-candidate",
+      "reasons": [],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [],
+        "variant": []
+      }
+    },
+    {
+      "set": "ex10",
+      "card": {
+        "id": "secondary:ex10-M",
+        "localId": "M",
+        "name": "Unown",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "ex10-M",
+        "sourceSet": "ex10",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "structurally-distinct-candidate",
+      "reasons": [],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [],
+        "variant": []
+      }
+    },
+    {
+      "set": "ex10",
+      "card": {
+        "id": "secondary:ex10-N",
+        "localId": "N",
+        "name": "Unown",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "ex10-N",
+        "sourceSet": "ex10",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "structurally-distinct-candidate",
+      "reasons": [],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [],
+        "variant": []
+      }
+    },
+    {
+      "set": "ex10",
+      "card": {
+        "id": "secondary:ex10-O",
+        "localId": "O",
+        "name": "Unown",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "ex10-O",
+        "sourceSet": "ex10",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "structurally-distinct-candidate",
+      "reasons": [],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [],
+        "variant": []
+      }
+    },
+    {
+      "set": "ex10",
+      "card": {
+        "id": "secondary:ex10-P",
+        "localId": "P",
+        "name": "Unown",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "ex10-P",
+        "sourceSet": "ex10",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "structurally-distinct-candidate",
+      "reasons": [],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [],
+        "variant": []
+      }
+    },
+    {
+      "set": "ex10",
+      "card": {
+        "id": "secondary:ex10-Q",
+        "localId": "Q",
+        "name": "Unown",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "ex10-Q",
+        "sourceSet": "ex10",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "structurally-distinct-candidate",
+      "reasons": [],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [],
+        "variant": []
+      }
+    },
+    {
+      "set": "ex10",
+      "card": {
+        "id": "secondary:ex10-R",
+        "localId": "R",
+        "name": "Unown",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "ex10-R",
+        "sourceSet": "ex10",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "structurally-distinct-candidate",
+      "reasons": [],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [],
+        "variant": []
+      }
+    },
+    {
+      "set": "ex10",
+      "card": {
+        "id": "secondary:ex10-S",
+        "localId": "S",
+        "name": "Unown",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "ex10-S",
+        "sourceSet": "ex10",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "structurally-distinct-candidate",
+      "reasons": [],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [],
+        "variant": []
+      }
+    },
+    {
+      "set": "ex10",
+      "card": {
+        "id": "secondary:ex10-T",
+        "localId": "T",
+        "name": "Unown",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "ex10-T",
+        "sourceSet": "ex10",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "structurally-distinct-candidate",
+      "reasons": [],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [],
+        "variant": []
+      }
+    },
+    {
+      "set": "ex10",
+      "card": {
+        "id": "secondary:ex10-U",
+        "localId": "U",
+        "name": "Unown",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "ex10-U",
+        "sourceSet": "ex10",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "structurally-distinct-candidate",
+      "reasons": [],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [],
+        "variant": []
+      }
+    },
+    {
+      "set": "ex10",
+      "card": {
+        "id": "secondary:ex10-V",
+        "localId": "V",
+        "name": "Unown",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "ex10-V",
+        "sourceSet": "ex10",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "structurally-distinct-candidate",
+      "reasons": [],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [],
+        "variant": []
+      }
+    },
+    {
+      "set": "ex10",
+      "card": {
+        "id": "secondary:ex10-W",
+        "localId": "W",
+        "name": "Unown",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "ex10-W",
+        "sourceSet": "ex10",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "structurally-distinct-candidate",
+      "reasons": [],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [],
+        "variant": []
+      }
+    },
+    {
+      "set": "ex10",
+      "card": {
+        "id": "secondary:ex10-X",
+        "localId": "X",
+        "name": "Unown",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "ex10-X",
+        "sourceSet": "ex10",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "structurally-distinct-candidate",
+      "reasons": [],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [],
+        "variant": []
+      }
+    },
+    {
+      "set": "ex10",
+      "card": {
+        "id": "secondary:ex10-Y",
+        "localId": "Y",
+        "name": "Unown",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "ex10-Y",
+        "sourceSet": "ex10",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "structurally-distinct-candidate",
+      "reasons": [],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [],
+        "variant": []
+      }
+    },
+    {
+      "set": "ex10",
+      "card": {
+        "id": "secondary:ex10-Z",
+        "localId": "Z",
+        "name": "Unown",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "ex10-Z",
+        "sourceSet": "ex10",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "structurally-distinct-candidate",
+      "reasons": [],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [],
+        "variant": []
+      }
+    },
+    {
+      "set": "ex10",
+      "card": {
+        "id": "secondary:ex10-!",
+        "localId": "!",
+        "name": "Unown",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "ex10-!",
+        "sourceSet": "ex10",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "structurally-distinct-candidate",
+      "reasons": [],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [],
+        "variant": []
+      }
+    },
+    {
+      "set": "ex10",
+      "card": {
+        "id": "secondary:ex10-?",
+        "localId": "?",
+        "name": "Unown",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "ex10-?",
+        "sourceSet": "ex10",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "structurally-distinct-candidate",
+      "reasons": [],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [],
+        "variant": []
+      }
+    },
+    {
+      "set": "sm1",
+      "card": {
+        "id": "secondary:sm1-101a",
+        "localId": "101a",
+        "name": "Eevee",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm1-101a",
+        "sourceSet": "sm1",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm1-101"
+        ],
+        "variant": [
+          "sm1-101"
+        ]
+      }
+    },
+    {
+      "set": "smp",
+      "card": {
+        "id": "secondary:smp-SM30a",
+        "localId": "SM30a",
+        "name": "Tapu Koko",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "smp-SM30a",
+        "sourceSet": "smp",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "smp-SM30",
+          "smp-SM31"
+        ],
+        "variant": [
+          "smp-SM30"
+        ]
+      }
+    },
+    {
+      "set": "smp",
+      "card": {
+        "id": "secondary:smp-SM103a",
+        "localId": "SM103a",
+        "name": "Lunala-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "smp-SM103a",
+        "sourceSet": "smp",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "smp-SM103",
+          "smp-SM17"
+        ],
+        "variant": [
+          "smp-SM103"
+        ]
+      }
+    },
+    {
+      "set": "smp",
+      "card": {
+        "id": "secondary:smp-SM104a",
+        "localId": "SM104a",
+        "name": "Solgaleo-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "smp-SM104a",
+        "sourceSet": "smp",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "smp-SM104",
+          "smp-SM16"
+        ],
+        "variant": [
+          "smp-SM104"
+        ]
+      }
+    },
+    {
+      "set": "sm2",
+      "card": {
+        "id": "secondary:sm2-19a",
+        "localId": "19a",
+        "name": "Alolan Sandshrew",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm2-19a",
+        "sourceSet": "sm2",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm2-19"
+        ],
+        "variant": [
+          "sm2-19"
+        ]
+      }
+    },
+    {
+      "set": "sm2",
+      "card": {
+        "id": "secondary:sm2-21a",
+        "localId": "21a",
+        "name": "Alolan Vulpix",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm2-21a",
+        "sourceSet": "sm2",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm2-21"
+        ],
+        "variant": [
+          "sm2-21"
+        ]
+      }
+    },
+    {
+      "set": "sm2",
+      "card": {
+        "id": "secondary:sm2-51a",
+        "localId": "51a",
+        "name": "Garbodor",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm2-51a",
+        "sourceSet": "sm2",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm2-51"
+        ],
+        "variant": [
+          "sm2-51"
+        ]
+      }
+    },
+    {
+      "set": "sm2",
+      "card": {
+        "id": "secondary:sm2-60a",
+        "localId": "60a",
+        "name": "Tapu Lele-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm2-60a",
+        "sourceSet": "sm2",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm2-60",
+          "sm2-137",
+          "sm2-155"
+        ],
+        "variant": [
+          "sm2-60"
+        ]
+      }
+    },
+    {
+      "set": "sm2",
+      "card": {
+        "id": "secondary:sm2-92a",
+        "localId": "92a",
+        "name": "Sylveon-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm2-92a",
+        "sourceSet": "sm2",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm2-92",
+          "sm2-140",
+          "sm2-158"
+        ],
+        "variant": [
+          "sm2-92"
+        ]
+      }
+    },
+    {
+      "set": "sm2",
+      "card": {
+        "id": "secondary:sm2-121a",
+        "localId": "121a",
+        "name": "Choice Band",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm2-121a",
+        "sourceSet": "sm2",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm2-121"
+        ],
+        "variant": [
+          "sm2-121"
+        ]
+      }
+    },
+    {
+      "set": "sm2",
+      "card": {
+        "id": "secondary:sm2-124a",
+        "localId": "124a",
+        "name": "Enhanced Hammer",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm2-124a",
+        "sourceSet": "sm2",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm2-124",
+          "sm2-162"
+        ],
+        "variant": [
+          "sm2-124"
+        ]
+      }
+    },
+    {
+      "set": "sm2",
+      "card": {
+        "id": "secondary:sm2-125a",
+        "localId": "125a",
+        "name": "Field Blower",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm2-125a",
+        "sourceSet": "sm2",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm2-125",
+          "sm2-163"
+        ],
+        "variant": [
+          "sm2-125"
+        ]
+      }
+    },
+    {
+      "set": "sm2",
+      "card": {
+        "id": "secondary:sm2-128a",
+        "localId": "128a",
+        "name": "Max Potion",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm2-128a",
+        "sourceSet": "sm2",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm2-128",
+          "sm2-164"
+        ],
+        "variant": [
+          "sm2-128"
+        ]
+      }
+    },
+    {
+      "set": "sm2",
+      "card": {
+        "id": "secondary:sm2-130a",
+        "localId": "130a",
+        "name": "Rescue Stretcher",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm2-130a",
+        "sourceSet": "sm2",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm2-130"
+        ],
+        "variant": [
+          "sm2-130"
+        ]
+      }
+    },
+    {
+      "set": "sm2",
+      "card": {
+        "id": "secondary:sm2-157a",
+        "localId": "157a",
+        "name": "Metagross-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm2-157a",
+        "sourceSet": "sm2",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm2-85",
+          "sm2-139",
+          "sm2-157"
+        ],
+        "variant": [
+          "sm2-157"
+        ]
+      }
+    },
+    {
+      "set": "sm3",
+      "card": {
+        "id": "secondary:sm3-18a",
+        "localId": "18a",
+        "name": "Charmander",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm3-18a",
+        "sourceSet": "sm3",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm3-18"
+        ],
+        "variant": [
+          "sm3-18"
+        ]
+      }
+    },
+    {
+      "set": "sm3",
+      "card": {
+        "id": "secondary:sm3-39a",
+        "localId": "39a",
+        "name": "Tapu Fini-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm3-39a",
+        "sourceSet": "sm3",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm3-39",
+          "sm3-133",
+          "sm3-152"
+        ],
+        "variant": [
+          "sm3-39"
+        ]
+      }
+    },
+    {
+      "set": "sm3",
+      "card": {
+        "id": "secondary:sm3-88a",
+        "localId": "88a",
+        "name": "Darkrai-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm3-88a",
+        "sourceSet": "sm3",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm3-88",
+          "sm3-139",
+          "sm3-158"
+        ],
+        "variant": [
+          "sm3-88"
+        ]
+      }
+    },
+    {
+      "set": "sm3",
+      "card": {
+        "id": "secondary:sm3-92a",
+        "localId": "92a",
+        "name": "Kirlia",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm3-92a",
+        "sourceSet": "sm3",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm3-92"
+        ],
+        "variant": [
+          "sm3-92"
+        ]
+      }
+    },
+    {
+      "set": "sm3",
+      "card": {
+        "id": "secondary:sm3-105a",
+        "localId": "105a",
+        "name": "Porygon-Z",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm3-105a",
+        "sourceSet": "sm3",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm3-105"
+        ],
+        "variant": [
+          "sm3-105"
+        ]
+      }
+    },
+    {
+      "set": "sm3",
+      "card": {
+        "id": "secondary:sm3-112a",
+        "localId": "112a",
+        "name": "Acerola",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm3-112a",
+        "sourceSet": "sm3",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm3-112",
+          "sm3-142"
+        ],
+        "variant": [
+          "sm3-112"
+        ]
+      }
+    },
+    {
+      "set": "sm3",
+      "card": {
+        "id": "secondary:sm3-115a",
+        "localId": "115a",
+        "name": "Guzma",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm3-115a",
+        "sourceSet": "sm3",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm3-115",
+          "sm3-143"
+        ],
+        "variant": [
+          "sm3-115"
+        ]
+      }
+    },
+    {
+      "set": "sm3",
+      "card": {
+        "id": "secondary:sm3-116a",
+        "localId": "116a",
+        "name": "Kiawe",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm3-116a",
+        "sourceSet": "sm3",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm3-116",
+          "sm3-144"
+        ],
+        "variant": [
+          "sm3-116"
+        ]
+      }
+    },
+    {
+      "set": "sm3.5",
+      "card": {
+        "id": "secondary:sm35-10a",
+        "localId": "10a",
+        "name": "Entei-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm35-10a",
+        "sourceSet": "sm35",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm3.5-10",
+          "sm3.5-71",
+          "sm3.5-74"
+        ],
+        "variant": [
+          "sm3.5-10"
+        ]
+      }
+    },
+    {
+      "set": "sm3.5",
+      "card": {
+        "id": "secondary:sm35-68a",
+        "localId": "68a",
+        "name": "Ultra Ball",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm35-68a",
+        "sourceSet": "sm35",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm3.5-68"
+        ],
+        "variant": [
+          "sm3.5-68"
+        ]
+      }
+    },
+    {
+      "set": "sm3.5",
+      "card": {
+        "id": "secondary:sm35-77a",
+        "localId": "77a",
+        "name": "Zoroark-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm35-77a",
+        "sourceSet": "sm35",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm3.5-53",
+          "sm3.5-77"
+        ],
+        "variant": [
+          "sm3.5-77"
+        ]
+      }
+    },
+    {
+      "set": "sm4",
+      "card": {
+        "id": "secondary:sm4-84a",
+        "localId": "84a",
+        "name": "Regigigas",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm4-84a",
+        "sourceSet": "sm4",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm4-84"
+        ],
+        "variant": [
+          "sm4-84"
+        ]
+      }
+    },
+    {
+      "set": "sm5",
+      "card": {
+        "id": "secondary:sm5-119a",
+        "localId": "119a",
+        "name": "Cynthia",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm5-119a",
+        "sourceSet": "sm5",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm5-119",
+          "sm5-148"
+        ],
+        "variant": [
+          "sm5-119"
+        ]
+      }
+    },
+    {
+      "set": "sm5",
+      "card": {
+        "id": "secondary:sm5-122a",
+        "localId": "122a",
+        "name": "Escape Board",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm5-122a",
+        "sourceSet": "sm5",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm5-122",
+          "sm5-167"
+        ],
+        "variant": [
+          "sm5-122"
+        ]
+      }
+    },
+    {
+      "set": "sm5",
+      "card": {
+        "id": "secondary:sm5-125a",
+        "localId": "125a",
+        "name": "Lillie",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm5-125a",
+        "sourceSet": "sm5",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm5-125",
+          "sm5-151"
+        ],
+        "variant": [
+          "sm5-125"
+        ]
+      }
+    },
+    {
+      "set": "sm5",
+      "card": {
+        "id": "secondary:sm5-135a",
+        "localId": "135a",
+        "name": "Volkner",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm5-135a",
+        "sourceSet": "sm5",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm5-135",
+          "sm5-156"
+        ],
+        "variant": [
+          "sm5-135"
+        ]
+      }
+    },
+    {
+      "set": "sm5",
+      "card": {
+        "id": "secondary:sm5-153a",
+        "localId": "153a",
+        "name": "Lusamine",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm5-153a",
+        "sourceSet": "sm5",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm5-153"
+        ],
+        "variant": [
+          "sm5-153"
+        ]
+      }
+    },
+    {
+      "set": "sm6",
+      "card": {
+        "id": "secondary:sm6-2a",
+        "localId": "2a",
+        "name": "Alolan Exeggutor",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm6-2a",
+        "sourceSet": "sm6",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm6-2"
+        ],
+        "variant": [
+          "sm6-2"
+        ]
+      }
+    },
+    {
+      "set": "sm6",
+      "card": {
+        "id": "secondary:sm6-102a",
+        "localId": "102a",
+        "name": "Beast Ring",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm6-102a",
+        "sourceSet": "sm6",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm6-102",
+          "sm6-141"
+        ],
+        "variant": [
+          "sm6-102"
+        ]
+      }
+    },
+    {
+      "set": "sm6",
+      "card": {
+        "id": "secondary:sm6-112a",
+        "localId": "112a",
+        "name": "Metal Frying Pan",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm6-112a",
+        "sourceSet": "sm6",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm6-112",
+          "sm6-144"
+        ],
+        "variant": [
+          "sm6-112"
+        ]
+      }
+    },
+    {
+      "set": "sm6",
+      "card": {
+        "id": "secondary:sm6-113a",
+        "localId": "113a",
+        "name": "Mysterious Treasure",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm6-113a",
+        "sourceSet": "sm6",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm6-113",
+          "sm6-145"
+        ],
+        "variant": [
+          "sm6-113"
+        ]
+      }
+    },
+    {
+      "set": "sm7",
+      "card": {
+        "id": "secondary:sm7-10a",
+        "localId": "10a",
+        "name": "Sceptile",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm7-10a",
+        "sourceSet": "sm7",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm7-10"
+        ],
+        "variant": [
+          "sm7-10"
+        ]
+      }
+    },
+    {
+      "set": "sm7",
+      "card": {
+        "id": "secondary:sm7-123a",
+        "localId": "123a",
+        "name": "Acro Bike",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm7-123a",
+        "sourceSet": "sm7",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm7-123",
+          "sm7-178"
+        ],
+        "variant": [
+          "sm7-123"
+        ]
+      }
+    },
+    {
+      "set": "sm7",
+      "card": {
+        "id": "secondary:sm7-148a",
+        "localId": "148a",
+        "name": "Tate & Liza",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm7-148a",
+        "sourceSet": "sm7",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm7-148",
+          "sm7-166"
+        ],
+        "variant": [
+          "sm7-148"
+        ]
+      }
+    },
+    {
+      "set": "sm7",
+      "card": {
+        "id": "secondary:sm7-177a",
+        "localId": "177a",
+        "name": "Rayquaza-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm7-177a",
+        "sourceSet": "sm7",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm7-109",
+          "sm7-160",
+          "sm7-177"
+        ],
+        "variant": [
+          "sm7-177"
+        ]
+      }
+    },
+    {
+      "set": "sm7.5",
+      "card": {
+        "id": "secondary:sm75-40a",
+        "localId": "40a",
+        "name": "Altaria",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm75-40a",
+        "sourceSet": "sm75",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm7.5-40"
+        ],
+        "variant": [
+          "sm7.5-40"
+        ]
+      }
+    },
+    {
+      "set": "sm7.5",
+      "card": {
+        "id": "secondary:sm75-60a",
+        "localId": "60a",
+        "name": "Fiery Flint",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm75-60a",
+        "sourceSet": "sm75",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm7.5-60",
+          "sm7.5-76"
+        ],
+        "variant": [
+          "sm7.5-60"
+        ]
+      }
+    },
+    {
+      "set": "sm8",
+      "card": {
+        "id": "secondary:sm8-172a",
+        "localId": "172a",
+        "name": "Electropower",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm8-172a",
+        "sourceSet": "sm8",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm8-172",
+          "sm8-232"
+        ],
+        "variant": [
+          "sm8-172"
+        ]
+      }
+    },
+    {
+      "set": "sm8",
+      "card": {
+        "id": "secondary:sm8-187a",
+        "localId": "187a",
+        "name": "Net Ball",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm8-187a",
+        "sourceSet": "sm8",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm8-187",
+          "sm8-234"
+        ],
+        "variant": [
+          "sm8-187"
+        ]
+      }
+    },
+    {
+      "set": "sm8",
+      "card": {
+        "id": "secondary:sm8-188a",
+        "localId": "188a",
+        "name": "Professor Elm's Lecture",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm8-188a",
+        "sourceSet": "sm8",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm8-188",
+          "sm8-213"
+        ],
+        "variant": [
+          "sm8-188"
+        ]
+      }
+    },
+    {
+      "set": "sm8",
+      "card": {
+        "id": "secondary:sm8-189a",
+        "localId": "189a",
+        "name": "Sightseer",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm8-189a",
+        "sourceSet": "sm8",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm8-189"
+        ],
+        "variant": [
+          "sm8-189"
+        ]
+      }
+    },
+    {
+      "set": "sm9",
+      "card": {
+        "id": "secondary:sm9-152a",
+        "localId": "152a",
+        "name": "Pokémon Communication",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm9-152a",
+        "sourceSet": "sm9",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm9-152",
+          "sm9-196"
+        ],
+        "variant": [
+          "sm9-152"
+        ]
+      }
+    },
+    {
+      "set": "sm9",
+      "card": {
+        "id": "secondary:sm9-152b",
+        "localId": "152b",
+        "name": "Pokémon Communication",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm9-152b",
+        "sourceSet": "sm9",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm9-152",
+          "sm9-196"
+        ],
+        "variant": [
+          "sm9-152"
+        ]
+      }
+    },
+    {
+      "set": "sm11",
+      "card": {
+        "id": "secondary:sm11-79a",
+        "localId": "79a",
+        "name": "Jirachi-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm11-79a",
+        "sourceSet": "sm11",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm11-79"
+        ],
+        "variant": [
+          "sm11-79"
+        ]
+      }
+    },
+    {
+      "set": "sm11",
+      "card": {
+        "id": "secondary:sm11-191a",
+        "localId": "191a",
+        "name": "Cherish Ball",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm11-191a",
+        "sourceSet": "sm11",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm11-191",
+          "sm11-250"
+        ],
+        "variant": [
+          "sm11-191"
+        ]
+      }
+    },
+    {
+      "set": "sm11",
+      "card": {
+        "id": "secondary:sm11-206a",
+        "localId": "206a",
+        "name": "Reset Stamp",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm11-206a",
+        "sourceSet": "sm11",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm11-206",
+          "sm11-253"
+        ],
+        "variant": [
+          "sm11-206"
+        ]
+      }
+    },
+    {
+      "set": "sm12",
+      "card": {
+        "id": "secondary:sm12-143a",
+        "localId": "143a",
+        "name": "Togepi & Cleffa & Igglybuff-GX",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "sm12-143a",
+        "sourceSet": "sm12",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "name-match-review",
+        "possible-numbered-variant"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [
+          "sm12-143"
+        ],
+        "variant": [
+          "sm12-143"
+        ]
+      }
+    },
+    {
+      "set": "30th-c",
+      "card": {
+        "id": "secondary:me55c-106p",
+        "localId": "106",
+        "name": "Palkia LV.X",
+        "language": "en",
+        "source": "PokemonTCG/pokemon-tcg-data",
+        "sourceId": "me55c-106p",
+        "sourceSet": "me55c",
+        "status": "candidate",
+        "image": null
+      },
+      "status": "review",
+      "reasons": [
+        "reprint-numbering-review"
+      ],
+      "evidence": {
+        "sameNumber": [],
+        "sameName": [],
+        "variant": []
+      }
+    }
+  ]
+}
