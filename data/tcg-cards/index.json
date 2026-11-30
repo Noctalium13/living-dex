@@ -3776,9 +3776,10 @@
         },
         "fr": {
           "expected": 160,
-          "actual": 0,
-          "missingImages": 0,
-          "status": "incomplete"
+          "actual": 160,
+          "missingImages": 160,
+          "status": "partial-reviewed-scope",
+          "sourceExpected": 160
         }
       }
     },

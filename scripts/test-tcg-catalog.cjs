@@ -21,6 +21,8 @@ const {applyFrenchReleaseScope}=require('./apply-french-release-scope.cjs');cons
 assert.equal(physical.find(s=>s.id==='dpp').localized.expected,42);assert.equal((await api.cards('dpp','fr')).cards.length,42);
 const {restoreReviewedFrenchImages}=require('./restore-reviewed-french-images.cjs');
 for(const [id,collection] of [['A4','pocket'],['svp','physical']]){const rows=(await api.cards(id,'fr',collection)).cards.map(c=>({...c,image:null,imageLanguage:null}));const fixture={fr:{cards:rows}};restoreReviewedFrenchImages(id,fixture);assert.equal(rows.filter(c=>c.image).length,id==='A4'?241:4);}
+const jumbo=await api.cards('jumbo','fr');assert.equal(jumbo.cards.length,160);assert.equal(jumbo.status,'partial-reviewed-scope');assert.equal(new Set(jumbo.cards.map(c=>c.id)).size,160);assert(jumbo.cards.every(c=>c.variant==='jumbo'&&c.id!==c.baseId&&c.image===null));
+const {recoverJumboFrench}=require('./recover-jumbo-french.cjs');const jf={fr:{expected:160,cards:[]}};recoverJumboFrench('jumbo',jf);recoverJumboFrench('jumbo',jf);assert.equal(jf.fr.actual,160);
 const base=await api.cards('base1','en');assert(base.cards.length>0);
 const k=JSON.stringify(['en','base1',base.cards[0].id]);
 const stats=await api.collectionStats('physical','en',{[k]:3,[JSON.stringify(['fr','base1',base.cards[0].id])]:9,[JSON.stringify(['en','base1','__unknown__'])]:7});
