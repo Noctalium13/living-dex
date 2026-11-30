@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "language": "fr",
+  "entries": [
+    {
+      "set": "basep",
+      "id": "basep-1",
+      "number": "1",
+      "name": "Pikachu",
+      "source": "https://www.pokecardex.com/forums/viewtopic.php?t=18866",
+      "level": "community-release-guide",
+      "status": "review-required",
+      "image": null
+    },
+    {
+      "set": "basep",
+      "id": "basep-7",
+      "number": "7",
+      "name": "Rondoudou",
+      "source": "https://www.pokecardex.com/forums/viewtopic.php?t=18866",
+      "level": "community-release-guide",
+      "status": "review-required",
+      "image": null
+    },
+    {
+      "set": "swshp",
+      "id": "swshp-SWSH303",
+      "number": "SWSH303",
+      "name": "Bulbizarre",
+      "source": "https://www.pokecardex.com/carte/19621",
+      "level": "localized-catalog-listing",
+      "status": "review-required",
+      "image": null
+    },
+    {
+      "set": "swshp",
+      "id": "swshp-SWSH304",
+      "number": "SWSH304",
+      "name": "Arcanin",
+      "source": "https://www.pokecardex.com/forums/viewtopic.php?p=523902",
+      "level": "community-checklist",
+      "status": "review-required",
+      "image": null
+    },
+    {
+      "set": "swshp",
+      "id": "swshp-SWSH305",
+      "number": "SWSH305",
+      "name": "Amphinobi",
+      "source": "https://www.pokecardex.com/forums/viewtopic.php?p=523902",
+      "level": "community-checklist",
+      "status": "review-required",
+      "image": null
+    }
+  ]
+}
