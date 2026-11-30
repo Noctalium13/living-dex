@@ -34,6 +34,21 @@ jobs:
           page.on('pageerror',e=>errors.push(e.message));
           await page.goto('file://'+process.cwd()+'/index.html');
           await page.waitForSelector('#spheriaLanding .spheria-ball-tile');
+          await page.locator('#spheriaLanding button').filter({hasText:'Apparence'}).click();
+          for(const mode of ['light','dark','system']){
+            await page.locator('#spheriaAppearance input[value="'+mode+'"]').check();
+            const expected=mode==='system'?await page.evaluate(()=>matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):mode;
+            if(await page.evaluate(()=>document.documentElement.dataset.spheriaTheme)!==expected)throw Error('Appearance not applied: '+mode);
+            if(await page.evaluate(()=>localStorage.getItem('pokespheria.appearance'))!==mode)throw Error('Appearance not saved: '+mode);
+          }
+          await page.locator('#spheriaAppearance input[value="dark"]').check();
+          await page.locator('#spheriaAppearance button').click();
+          await page.reload();
+          await page.waitForSelector('#spheriaLanding .spheria-ball-tile');
+          if(await page.evaluate(()=>document.documentElement.dataset.spheriaTheme)!=='dark')throw Error('Appearance persistence');
+          await page.locator('#spheriaLanding button').filter({hasText:'Apparence'}).click();
+          await page.locator('#spheriaAppearance input[value="system"]').check();
+          await page.locator('#spheriaAppearance button').click();
           if(await page.locator('#spheriaLanding .spheria-ball-tile').count()!==5)throw Error('Expected five module tiles');
           await page.locator('#spheriaLanding .spheria-ball-tile').filter({hasText:'Mon Living Dex'}).click();
           await page.waitForFunction(()=>location.hash==='#dex');
