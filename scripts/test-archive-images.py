@@ -7,6 +7,10 @@ spec = importlib.util.spec_from_file_location("archive_images", Path(__file__).w
 module = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(module)
 
+restore_spec = importlib.util.spec_from_file_location("restore_images", Path(__file__).with_name("restore-images.py"))
+restore_module = importlib.util.module_from_spec(restore_spec)
+restore_spec.loader.exec_module(restore_module)
+
 class ArchiveTests(unittest.TestCase):
     def test_archive(self):
         with tempfile.TemporaryDirectory() as folder:
@@ -23,6 +27,15 @@ class ArchiveTests(unittest.TestCase):
             self.assertEqual(len(blobs), 1)
             with self.assertRaises(ValueError):
                 module.archive([dict(entries[0], archive_authorized=False)], destination)
+            staging = root / "staging"
+            self.assertEqual(restore_module.restore(manifest, staging, True), 2)
+            self.assertFalse(staging.exists())
+            self.assertEqual(restore_module.restore(manifest, staging), 2)
+            self.assertEqual((staging / "a.png").read_bytes(), b"fixture")
+            (staging / "a.png").write_bytes(b"existing")
+            with self.assertRaises(ValueError):
+                restore_module.restore(manifest, staging)
+            self.assertEqual((staging / "a.png").read_bytes(), b"existing")
             blobs[0].write_bytes(b"corrupt")
             with self.assertRaises(ValueError):
                 module.archive(entries, destination)
