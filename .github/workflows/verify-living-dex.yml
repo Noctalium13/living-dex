@@ -397,9 +397,84 @@ jobs:
     uses: ./.github/workflows/verify-descriptions.yml
   evolutions:
     uses: ./.github/workflows/verify-evolutions.yml
+  predeploy-global:
+    name: Audit global avant déploiement
+    needs: [smoke, explorer-visual, acquisition, covers, descriptions, evolutions]
+    if: ${{ github.ref == 'refs/heads/explorateur-refonte-v2' || github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: explorer-visual-checks
+          path: visual-checks
+      - name: Valider les 16 captures, les jaquettes et les ressources visuelles
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, os, sys, xml.etree.ElementTree as ET
+          root=pathlib.Path('.')
+          checks=root/'visual-checks'
+          problems=[]
+          report=['# Audit global de pré-déploiement — PokéSpheria','',
+                  f"Commit : `{os.environ.get('GITHUB_SHA','unknown')}`",'']
+          artworks=['assets/explorer/banner-kanto.svg','assets/explorer/popular-kanto.svg',
+                    'assets/explorer/landscape-mountains.svg','assets/pokespheria-logo.png',
+                    'docs/regional-art-rights.md']
+          for name in artworks:
+              p=root/name
+              if not p.is_file() or p.stat().st_size==0: problems.append('Asset manquant : '+name)
+              elif p.suffix=='.svg':
+                  try: ET.parse(p)
+                  except ET.ParseError as exc: problems.append('SVG invalide : '+name+' — '+str(exc))
+          for device in ('pc','mobile'):
+              for theme in ('light','dark'):
+                  prefix=f'{device}-{theme}'
+                  for suffix in ('generations.png','jeux.png','dashboard.png','lieu.png','covers.json','dashboard.json'):
+                      p=checks/f'{prefix}-{suffix}'
+                      if not p.is_file() or p.stat().st_size<10:
+                          problems.append('Capture/rapport absent : '+str(p))
+                  p=checks/f'{prefix}-dashboard.json'
+                  if p.exists():
+                      try:
+                          d=json.loads(p.read_text())
+                          if d.get('game')!='red': problems.append(prefix+': version Rouge non sélectionnée')
+                          if d.get('locations',0)<40: problems.append(prefix+': données Kanto incomplètes')
+                          if not d.get('logoLoaded') or not d.get('map'): problems.append(prefix+': logo ou carte absents')
+                          if d.get('overflow'): problems.append(prefix+': débordement horizontal')
+                          if device=='pc' and not all((d.get('brand'),d.get('mapActions'),d.get('popular'),d.get('bottomNav'),d.get('popularCount')==5)):
+                              problems.append(prefix+': éléments PC manquants')
+                      except (ValueError,TypeError) as exc: problems.append(prefix+': JSON dashboard invalide '+str(exc))
+                  p=checks/f'{prefix}-covers.json'
+                  if p.exists():
+                      try:
+                          covers=json.loads(p.read_text())
+                          if len(covers)!=3 or any(not c.get('loaded') for c in covers):problems.append(prefix+': jaquettes Rouge/Bleu/Jaune non chargées')
+                      except (ValueError,TypeError) as exc: problems.append(prefix+': JSON jaquettes invalide '+str(exc))
+          report.extend(['## Contrôles techniques',f"- 16 captures attendues : {'OK' if not any('Capture/rapport' in x for x in problems) else 'ÉCHEC'}",
+                         f"- Présence des illustrations locales : {'OK' if not any('Asset ' in x or 'SVG invalide' in x for x in problems) else 'ÉCHEC'}",
+                         f"- Conformité visuelle automatisée : {'OK' if not problems else 'ÉCHEC'}",'',
+                         '## Conditions de publication',
+                         '- Approbation graphique de la maquette : requise séparément.',
+                         '- Droits des cartes et illustrations officielles : à justifier avant publication.',
+                         '- Le présent audit valide uniquement la technique, pas la conformité juridique ni la fidélité subjective aux maquettes.',''])
+          if problems: report+=['## Anomalies']+['- '+p for p in problems]
+          else:report+=['## Résultat','Contrôles techniques réussis ; **pas encore de feu vert pour la publication**.']
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:f.write('\n'.join(report)+'\n')
+          (root/'predeploy-global-report.md').write_text('\n'.join(report)+'\n')
+          print('\n'.join(report))
+          if problems: sys.exit(1)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: predeploy-global-report
+          path: predeploy-global-report.md
+          if-no-files-found: warn
   deploy:
-    needs: [smoke, acquisition, covers, descriptions, evolutions]
-    if: github.ref == 'refs/heads/main'
+    needs: [smoke, explorer-visual, acquisition, covers, descriptions, evolutions, predeploy-global]
+    if: github.ref == 'refs/heads/main' && vars.POKESPHERIA_GRAPHIC_APPROVED == 'true' && vars.POKESPHERIA_ART_RIGHTS_CLEARED == 'true'
     runs-on: ubuntu-latest
     permissions:
       contents: read
