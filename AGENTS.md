@@ -10,11 +10,14 @@
 | ID | Origine | Sujet | Statut | Preuve / prochaine action |
 |---|---|---|---|---|
 | PS-001 | Utilisateur | Reprendre la refonte et les fonctionnalités restantes | ouvert | Branche explorateur-refonte-v2 vérifiée, base 013c092720615510188386309bb1e0772bd28c76 |
-| PS-002 | Utilisateur | Maquettes PC/mobile, clair/sombre, navigation progressive, identité Safari Ball | validation finale requise | Vérifier le rendu réel, cartes régionales et jaquettes localisées; présenter les aperçus |
+| PS-002 | Utilisateur | Maquettes PC/mobile, clair/sombre, navigation progressive, identité cosmique PokéSpheria | validation finale requise | Vérifier le rendu réel, cartes régionales et jaquettes localisées; présenter les aperçus |
 | PS-003 | Correction antérieure | Régression synchronisation collections | à vérifier | 013c092 ajoute le test au workflow global; résultat CI non confirmé |
 | PS-004 | Initiative IA | Journal de reprise Git versionné pour future synchronisation | provisoire | Ce fichier; adapter au contrat Dev Center dès disponibilité, sans écraser un journal existant |
 | PS-005 | Blocage | Consultation Dev Center | bloqué | https://dev-center.romstation84.workers.dev redirige vers Cloudflare Access; aucun accès authentifié dans cette session |
 | PS-006 | Utilisateur | Déploiement final | en attente | Audits réussis, aperçu validé, intégration et contrôle du déploiement requis |
+
+| PS-007 | Correction IA | Tests visuels stricts : jaquettes Gen 1 et chargement des lieux | commit créé, CI à vérifier | af157bda5a0795a355686a6e6711c2fdf7062def ; les avertissements deviennent des échecs explicites |
+| PS-008 | Contrôle IA | Conditions de publication existantes | constaté dans le workflow | main, approbation graphique et droits des illustrations requis ; ne pas modifier ces garde-fous |
 
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
