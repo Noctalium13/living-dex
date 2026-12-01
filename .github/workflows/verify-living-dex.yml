@@ -51,6 +51,17 @@ jobs:
               console.log('Dashboard',device,theme,JSON.stringify(dashboard));
               fs.writeFileSync('visual-checks/'+device+'-'+theme+'-dashboard.json',JSON.stringify(dashboard,null,2));
               await page.screenshot({path:'visual-checks/'+device+'-'+theme+'-dashboard.png',fullPage:true});
+              if(dashboard.overflow)throw Error('Horizontal page overflow: '+device+' '+theme);
+              if(device==='pc'){
+                if(!dashboard.brand||!dashboard.logoLoaded||!dashboard.map||!dashboard.mapActions||!dashboard.popular||dashboard.popularCount!==5||!dashboard.bottomNav)throw Error('Desktop explorer missing required sections: '+JSON.stringify(dashboard));
+                const artwork=await page.locator('#explorerPopularCards .explorer-popular-art').evaluateAll(nodes=>nodes.map(el=>({place:el.dataset.place,background:getComputedStyle(el).backgroundImage})));
+                const expected=['pallet-town','route-1','pewter-city','route-4','celadon-city'];
+                if(expected.some((place,i)=>artwork[i]?.place!==place||!artwork[i]?.background.includes('popular-kanto.svg')))throw Error('Kanto illustrated cards not applied: '+JSON.stringify(artwork));
+                const artworkResponse=await page.request.get('http://localhost:8765/assets/explorer/popular-kanto.svg');
+                if(!artworkResponse.ok())throw Error('Kanto artwork unavailable: HTTP '+artworkResponse.status());
+                const navPlacement=await page.evaluate(()=>{const n=document.getElementById('explorerBottomNav'),p=document.getElementById('explorerPopular');return {position:getComputedStyle(n).position,navTop:n.getBoundingClientRect().top,popularBottom:p.getBoundingClientRect().bottom}});
+                if(navPlacement.position==='sticky'||navPlacement.navTop<navPlacement.popularBottom)throw Error('Bottom navigation overlaps explorer content: '+JSON.stringify(navPlacement));
+              }
               if(dashboard.locations>0){
                 await page.locator('#explorePlace').evaluate(el=>{el.selectedIndex=1;el.dispatchEvent(new Event('change',{bubbles:true}))});
                 await page.waitForSelector('#exploreTabs button',{timeout:45000}).catch(()=>console.warn('Detail loading timeout:',device,theme));
