@@ -32,8 +32,9 @@
 | PS-015 | Initiative IA | Archivage local des originaux autorisés par SHA-256 | code et tests intégrés, exécution à confirmer | 7a681b8, 408db62, de451e1 ; destination indépendante du dépôt, déduplication et manifeste. Aucun téléchargement, stockage distant ni restauration réelle effectués. |
 | PS-016 | Initiative IA | Restauration vérifiée des originaux | code et test aller-retour intégrés, CI non confirmée | f3d52cb, bf04b6b ; contrôle manifeste et empreintes, refus écrasement, mode vérification seule. Aucune restauration réelle. |
 | PS-017 | Initiative IA | Récupération HTTPS des originaux autorisés | script créé, tests et récupération à faire | 508ef71 ; manifeste avec URL exacte, archive_authorized=true, rights_evidence, sha256 et path. Aucun fichier externe approuvé ni téléchargé. |
-
 | PS-018 | Audit IA | Ressources Kanto existantes | deux SVG lus, PNG détecté mais lecture binaire impossible | assets/explorer/banner-kanto.svg (edcbfb16d551c3d0daf4cddf7acec5c63676ee4f), assets/explorer/popular-kanto.svg (58bed8c1ba12568cdf15dc0260238aac456b453e), assets/kanto-illustration.png (erreur UTF-8 sur signature PNG). Sauvegarde indépendante et droits à vérifier. |
+
+| PS-019 | Audit IA | Logo et paysage local | références retrouvées | assets/pokespheria-logo.png (d596a5c2d7265556f397062798f1fe4541613159, contenu non retourné), assets/explorer/landscape-mountains.svg (f7d089eb21027e5c095c9643a2264c8fc01591e4, contenu lu). Les cinq chemins statiques index.html sont contrôlés, pas les références dynamiques. |
 
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
