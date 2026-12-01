@@ -29,7 +29,9 @@
 | PS-010 | Audit IA | Dresseurs et objets par lieu | incomplet | index.html affiche explicitement des données non intégrées et des liens Poképédia; intégrer des données versionnées par jeu et lieu, avec sources et tests. |
 | PS-011 | Audit IA | Bannières régionales distinctes | incomplet | Kanto dispose d'un SVG dédié; les autres régions utilisent des paysages vectoriels génériques intégrés au CSS. Ne pas les présenter comme des cartes précises. |
 
-| PS-012 | Utilisateur | Conservation durable de toutes les ressources graphiques | règle enregistrée, implémentation à faire | Inventaire, récupération autorisée des originaux, dérivés, stockage et sauvegarde, contrôle CI et restauration à vérifier. |
+| PS-012 | Utilisateur | Conservation durable de toutes les ressources graphiques | inventaire initial intégré, CI à vérifier | Inventaire, récupération autorisée des originaux, dérivés, stockage et sauvegarde, contrôle CI et restauration à vérifier. |
+
+| PS-013 | Initiative IA | Inventaire SHA-256 des images et rapport CI | code enregistré, exécution non confirmée | 028b3a9 et e6f87a5 ; mode strict disponible mais non activé tant que les ressources manquantes ne sont pas restaurées. Le rapport ne constitue pas une sauvegarde. |
 
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
