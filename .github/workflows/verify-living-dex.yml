@@ -37,7 +37,7 @@ jobs:
               await page.goto('http://localhost:8765/index.html#lieux');
               await page.waitForSelector('#exploreGenChoices button');
               await page.screenshot({path:'visual-checks/'+device+'-'+theme+'-generations.png',fullPage:true});
-              await page.locator('#exploreGenChoices button').filter({hasText:/Génération 1(?:\\D|$)/}).first().click();
+              await page.locator('#exploreGenChoices button').filter({hasText:/Génération 1/}).first().click();
               await page.waitForSelector('#exploreGameChoices button');
               await page.screenshot({path:'visual-checks/'+device+'-'+theme+'-jeux.png',fullPage:true});
               await page.close();
