@@ -112,7 +112,7 @@ jobs:
                 await page.screenshot({path:'visual-checks/'+device+'-'+theme+'-lieu.png',fullPage:true});
               }
               await page.close();
-              const fallbackPage=await browser.newPage({viewport:{width,height},colorScheme:theme,isMobile:device==='mobile',hasTouch:device==='mobile'});
+              const fallbackPage=await browser.newPage({viewport:{width,height},colorScheme:theme,isMobile:device==='mobile',hasTouch:device==='mobile',serviceWorkers:'block'});
               await fallbackPage.addInitScript(theme=>localStorage.setItem('pokespheria.appearance',theme),theme);
               await fallbackPage.goto('http://localhost:8765/index.html#lieux');
               await fallbackPage.waitForSelector('#exploreGenChoices button');
