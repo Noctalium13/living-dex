@@ -52,6 +52,10 @@ jobs:
               fs.writeFileSync('visual-checks/'+device+'-'+theme+'-dashboard.json',JSON.stringify(dashboard,null,2));
               await page.screenshot({path:'visual-checks/'+device+'-'+theme+'-dashboard.png',fullPage:true});
               if(dashboard.overflow)throw Error('Horizontal page overflow: '+device+' '+theme);
+              const kantoBanner=await page.locator('#exploreDialog .exploreHeader').evaluate(el=>({region:el.closest('#exploreDialog')?.dataset.region,background:getComputedStyle(el).backgroundImage}));
+              if(kantoBanner.region!=='kanto'||!kantoBanner.background.includes('banner-kanto.svg'))throw Error('Kanto banner missing: '+JSON.stringify(kantoBanner));
+              const bannerResponse=await page.request.get('http://localhost:8765/assets/explorer/banner-kanto.svg');
+              if(!bannerResponse.ok())throw Error('Kanto banner unavailable: HTTP '+bannerResponse.status());
               if(device==='pc'){
                 if(!dashboard.brand||!dashboard.logoLoaded||!dashboard.map||!dashboard.mapActions||!dashboard.popular||dashboard.popularCount!==5||!dashboard.bottomNav)throw Error('Desktop explorer missing required sections: '+JSON.stringify(dashboard));
                 const artwork=await page.locator('#explorerPopularCards .explorer-popular-art').evaluateAll(nodes=>nodes.map(el=>({place:el.dataset.place,background:getComputedStyle(el).backgroundImage})));
