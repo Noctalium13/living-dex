@@ -49,6 +49,19 @@ jobs:
           import {chromium} from 'playwright';
           fs.mkdirSync('visual-checks',{recursive:true});
           const browser=await chromium.launch();
+          const artworkPage=await browser.newPage({serviceWorkers:'block'});
+          await artworkPage.goto('http://localhost:8765/index.html');
+          const artworkResults=await artworkPage.evaluate(async()=>{
+            const regions='kanto johto hoenn sinnoh unys kalos alola galar hisui paldea septi-iles isolarmure couronneige septentria terra-dome'.split(' ');
+            return Promise.all(regions.map(async region=>{
+              const img=new Image();
+              img.src='assets/explorer/regions/'+region+'.webp';
+              try{await img.decode();return {region,width:img.naturalWidth,height:img.naturalHeight,loaded:true}}catch{return {region,loaded:false}}
+            }));
+          });
+          fs.writeFileSync('visual-checks/regional-artwork.json',JSON.stringify(artworkResults,null,2));
+          if(artworkResults.length!==15||artworkResults.some(x=>!x.loaded||!x.width||!x.height))throw Error('Regional artwork decode failure: '+JSON.stringify(artworkResults));
+          await artworkPage.close();
           for(const [device,width,height] of [['pc',1440,1000],['mobile',390,844]]){
             for(const theme of ['light','dark']){
               const page=await browser.newPage({viewport:{width,height},colorScheme:theme,isMobile:device==='mobile',hasTouch:device==='mobile'});
