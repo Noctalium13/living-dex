@@ -13,6 +13,14 @@ concurrency:
   group: living-dex-${{ github.ref }}
   cancel-in-progress: true
 jobs:
+  collection-sync-regression:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node tests/collection-sync-regression.cjs
   explorer-visual:
     runs-on: ubuntu-latest
     steps:
@@ -420,7 +428,7 @@ jobs:
     uses: ./.github/workflows/verify-evolutions.yml
   predeploy-global:
     name: Audit global avant déploiement
-    needs: [smoke, explorer-visual, acquisition, covers, descriptions, evolutions]
+    needs: [smoke, explorer-visual, acquisition, covers, descriptions, evolutions, collection-sync-regression]
     if: ${{ github.ref == 'refs/heads/explorateur-refonte-v2' || github.ref == 'refs/heads/main' }}
     runs-on: ubuntu-latest
     permissions:
