@@ -41,5 +41,7 @@
 
 | PS-022 | Tests visuels | Repli régional Gen 2 sur PC/mobile clair/sombre | Validé | b38131f : timeout de navigation ; 5c9a86b : contexte indépendant ; runs 46756140396 et 46756140385 réussis. Dev Center traité dans une autre conversation, journal local maintenu. |
 
+| PS-023 | Utilisateur | 15 illustrations reçues et autorisation de redistribution confirmée | intégration en attente | Archives originales et WebP disponibles dans la conversation ; autorisation déclarée le 01/12/2026, justificatifs non examinés. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
