@@ -2,11 +2,32 @@
 import argparse
 import hashlib
 import json
+import re
+from urllib.parse import urlsplit
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 REGIONS = "kanto johto hoenn sinnoh unys kalos alola galar hisui paldea septi-iles isolarmure couronneige septentria terra-dome".split()
 EXTENSIONS = {".png", ".jpg", ".jpeg", ".webp", ".svg", ".gif", ".avif", ".ico", ".bmp"}
+
+def external_references():
+    references = {}
+    pattern = re.compile(r'https?://[^\s"\x27\x60<>\\]+')
+    for path in sorted(ROOT.rglob("*")):
+        relative = path.relative_to(ROOT)
+        if any(part in {".git", "node_modules", "_site", "visual-checks"} for part in relative.parts):
+            continue
+        if not path.is_file() or path.is_symlink() or path.suffix.lower() not in {".html", ".js", ".mjs", ".cjs", ".css", ".json"} or path.stat().st_size > 30_000_000:
+            continue
+        for match in pattern.finditer(path.read_text(encoding="utf-8", errors="replace")):
+            url = match.group().rstrip(");,]}")
+            try:
+                host = urlsplit(url).hostname
+            except ValueError:
+                continue
+            if host and any(key in url.lower() for key in ("sprite", "image", "artwork", "thumbnail", "pokepedia", "bulbagarden", "tcgdex", "pokemondb.net/boxes", "pokemon-tcg-pocket")):
+                references.setdefault(url, set()).add(relative.as_posix())
+    return [{"reference": url, "files": sorted(paths)} for url, paths in sorted(references.items())]
 
 def inventory():
     files = []
@@ -27,6 +48,7 @@ def inventory():
     approved_fallbacks = {"assets/explorer/regions/kanto.webp": "assets/kanto-illustration.png"}
     covered = {target: fallback for target, fallback in approved_fallbacks.items() if fallback in known and target not in known}
     return {"schema_version": 1, "image_count": len(files), "files": files,
+            "external_image_reference_candidates": external_references(),
             "missing_regional_images": [path for path in expected if path not in known],
             "approved_fallbacks_present": covered,
             "missing_without_approved_fallback": [path for path in expected if path not in known and path not in covered],
