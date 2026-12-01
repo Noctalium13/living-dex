@@ -13,6 +13,16 @@ concurrency:
   group: living-dex-${{ github.ref }}
   cancel-in-progress: true
 jobs:
+  image-inventory:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/audit-images.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: image-inventory
+          path: image-inventory.json
+          if-no-files-found: error
   collection-sync-regression:
     runs-on: ubuntu-latest
     steps:
