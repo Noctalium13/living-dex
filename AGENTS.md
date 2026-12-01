@@ -6,6 +6,12 @@
 - Vérifier les commits, tests, résultats CI et déploiement réel; un commit seul ne valide pas une tâche.
 - Journaliser chaque demande, initiative, correction et décision avec identifiant, date, origine, statut, preuve et prochaine action. Consulter Dev Center avant de travailler si accessible; ne pas contourner Cloudflare Access. Le format de synchronisation reste à convenir avec Dev Center.
 
+## Conservation permanente des ressources graphiques
+- Conserver les fichiers originaux autorisés et leurs dérivés optimisés, pas seulement les URL, pour toutes les images (cartes, plans, Pokémon, jaquettes, TCG, objets, logos, illustrations et maquettes).
+- Inventorier chemin stable, provenance, droits, langue/version, date, SHA-256, statut de validation et lien original/dérivé. Ne pas écraser les originaux validés.
+- Git pour les ressources légères autorisées; envisager Supabase Storage pour les volumes importants avec sauvegarde indépendante et contrôle de restauration. Ne pas publier de fichiers dont les droits ne sont pas établis; conserver uniquement les métadonnées si la copie n'est pas autorisée.
+- Vérifier les références locales et les fichiers manquants en CI; conserver les chemins historiques tant qu'une migration testée n'est pas disponible. Ne pas considérer une URL ou un cache navigateur comme une sauvegarde.
+
 ## Journal de reprise — 2026-12-01
 | ID | Origine | Sujet | Statut | Preuve / prochaine action |
 |---|---|---|---|---|
@@ -22,6 +28,8 @@
 | PS-009 | Audit IA | Illustrations régionales WebP | anomalie constatée | Les dix chemins assets/explorer/regions/{region}.webp renvoient 404 via GitHub Contents; Kanto dispose d'un fallback prévu dans index.html. Vérifier les ressources et fournir les illustrations validées avant publication. |
 | PS-010 | Audit IA | Dresseurs et objets par lieu | incomplet | index.html affiche explicitement des données non intégrées et des liens Poképédia; intégrer des données versionnées par jeu et lieu, avec sources et tests. |
 | PS-011 | Audit IA | Bannières régionales distinctes | incomplet | Kanto dispose d'un SVG dédié; les autres régions utilisent des paysages vectoriels génériques intégrés au CSS. Ne pas les présenter comme des cartes précises. |
+
+| PS-012 | Utilisateur | Conservation durable de toutes les ressources graphiques | règle enregistrée, implémentation à faire | Inventaire, récupération autorisée des originaux, dérivés, stockage et sauvegarde, contrôle CI et restauration à vérifier. |
 
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
