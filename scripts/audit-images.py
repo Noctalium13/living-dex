@@ -24,8 +24,12 @@ def inventory():
                       "sha256": digest.hexdigest()})
     known = {entry["path"] for entry in files if entry["bytes"] > 0}
     expected = ["assets/explorer/regions/" + region + ".webp" for region in REGIONS]
+    approved_fallbacks = {"assets/explorer/regions/kanto.webp": "assets/kanto-illustration.png"}
+    covered = {target: fallback for target, fallback in approved_fallbacks.items() if fallback in known and target not in known}
     return {"schema_version": 1, "image_count": len(files), "files": files,
             "missing_regional_images": [path for path in expected if path not in known],
+            "approved_fallbacks_present": covered,
+            "missing_without_approved_fallback": [path for path in expected if path not in known and path not in covered],
             "empty_images": [entry["path"] for entry in files if not entry["bytes"]]}
 
 if __name__ == "__main__":
