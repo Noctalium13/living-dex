@@ -21,17 +21,15 @@
 | PS-004 | Initiative IA | Journal de reprise Git versionné pour future synchronisation | provisoire | Ce fichier; adapter au contrat Dev Center dès disponibilité, sans écraser un journal existant |
 | PS-005 | Blocage | Consultation Dev Center | bloqué | https://dev-center.romstation84.workers.dev redirige vers Cloudflare Access; aucun accès authentifié dans cette session |
 | PS-006 | Utilisateur | Déploiement final | en attente | Audits réussis, aperçu validé, intégration et contrôle du déploiement requis |
-
 | PS-007 | Correction IA | Tests visuels stricts : jaquettes Gen 1 et chargement des lieux | commit créé, CI à vérifier | af157bda5a0795a355686a6e6711c2fdf7062def ; les avertissements deviennent des échecs explicites |
 | PS-008 | Contrôle IA | Conditions de publication existantes | constaté dans le workflow | main, approbation graphique et droits des illustrations requis ; ne pas modifier ces garde-fous |
-
 | PS-009 | Audit IA | Illustrations régionales WebP | anomalie constatée | Les dix chemins assets/explorer/regions/{region}.webp renvoient 404 via GitHub Contents; Kanto dispose d'un fallback prévu dans index.html. Vérifier les ressources et fournir les illustrations validées avant publication. |
 | PS-010 | Audit IA | Dresseurs et objets par lieu | incomplet | index.html affiche explicitement des données non intégrées et des liens Poképédia; intégrer des données versionnées par jeu et lieu, avec sources et tests. |
 | PS-011 | Audit IA | Bannières régionales distinctes | incomplet | Kanto dispose d'un SVG dédié; les autres régions utilisent des paysages vectoriels génériques intégrés au CSS. Ne pas les présenter comme des cartes précises. |
-
 | PS-012 | Utilisateur | Conservation durable de toutes les ressources graphiques | inventaire initial intégré, CI à vérifier | Inventaire, récupération autorisée des originaux, dérivés, stockage et sauvegarde, contrôle CI et restauration à vérifier. |
-
 | PS-013 | Initiative IA | Inventaire SHA-256 des images et rapport CI | code enregistré, exécution non confirmée | 028b3a9 et e6f87a5 ; mode strict disponible mais non activé tant que les ressources manquantes ne sont pas restaurées. Le rapport ne constitue pas une sauvegarde. |
+
+| PS-014 | Initiative IA | Inventaire initial des sources externes | document créé, récupération non réalisée | 9077b0f ; docs/image-sources.md ; compléter les références dynamiques et droits par fichier avant copie. |
 
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
