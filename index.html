@@ -755,12 +755,12 @@ async function resolveCover(v){
  const j=await coverLookups.get(v);const pages=Object.values(j.query?.pages||{}).filter(p=>p.imageinfo?.length&&!/japonais|\(Japon\)|\(anglais\)/i.test(p.title));pages.sort((a,b)=>Number(/française|France/i.test(b.title))-Number(/française|France/i.test(a.title)));for(const p of pages){const info=p.imageinfo[0];add(info.thumburl||info.url,/française|France/i.test(p.title)?'Jaquette identifiée française par Poképédia':'Jaquette Poképédia — langue non certifiée')}
  }catch{}
  const group=versionGroups.findIndex(g=>g.includes(v)),system=coverSystems[group],title=coverTitles[v]||v;
- if(system){const base='https://raw.githubusercontent.com/libretro-thumbnails/'+encodeURIComponent(system.replaceAll(' ','_'))+'/master/Named_Boxarts/';for(const suffix of [' (France)',' (Europe) (Fr)',' (Europe) (En,Fr,De,Es,It)',' (Europe)',' (USA)'])for(const prefix of ['Pokemon - ','Pokémon - '])add(base+encodeURIComponent(prefix+title+suffix)+'.png','Jaquette de substitution — langue non certifiée')}
+ if(system){const base='https://raw.githubusercontent.com/libretro-thumbnails/'+encodeURIComponent(system.replaceAll(' ','_'))+'/master/Named_Boxarts/';for(const suffix of [' (France)',' (Europe) (Fr)',' (Europe) (En,Fr,De,Es,It)',' (Europe)',' (USA)'])for(const prefix of ['Pokemon - ','Pokémon - '])add(base+encodeURIComponent(prefix+title+suffix)+'.png',suffix===' (France)'||suffix===' (Europe) (Fr)'?'Jaquette identifiée française — Libretro':'Jaquette de substitution — langue non certifiée')}
  add('https://img.pokemondb.net/boxes/'+v+'.jpg','Jaquette de substitution — langue non certifiée');
 
  // Probe in parallel, retaining source priority among successful images.
  const results=await Promise.all(candidates.map(c=>new Promise(resolve=>{const probe=new Image();const timer=setTimeout(()=>resolve(false),3500);probe.onload=()=>{clearTimeout(timer);resolve(true)};probe.onerror=()=>{clearTimeout(timer);resolve(false)};probe.src=c.url})));
- const chosen=candidates.find((c,i)=>results[i]);if(chosen){coverResolved.set(v,chosen);return chosen}
+ const chosen=candidates.find((c,i)=>results[i]&&c.label.includes('identifiée française'));if(chosen){coverResolved.set(v,chosen);return chosen}
  return null;
 }
 function coverRegionMatches(title,region){if(!region)return true;const patterns={EUR:/europe|européen|france|française|allemand|espagnol|italien/i,JPN:/japon|japanese/i,USA:/\busa\b|amérique du nord|américain|north america/i};return !!patterns[region]?.test(title)}
@@ -777,7 +777,7 @@ async function coverImage(v,img,lang=dexLanguage(),region=''){
  if(!chosen){img.alt='— '+lang.toUpperCase()+(region?' / '+region:'');img.title=img.alt;img.dataset.coverLanguage='unavailable';img.removeAttribute('src');return}
  img.loading='eager';img.title=chosen.label;img.dataset.coverLanguage=chosen.language||(chosen.label.includes('identifiée française')?'fr':'unknown');
  img.onload=previousLoad;
- img.onerror=()=>{coverResolved.delete(key);img.alt='Jaquette indisponible';img.remove()};
+ img.onerror=()=>{coverResolved.delete(key);coverResolved.delete(v);img.alt='Jaquette indisponible';if(!img.dataset.coverRetry&&img.isConnected){img.dataset.coverRetry='1';void coverImage(v,img,lang,region)}else{img.dataset.coverLanguage='unavailable';img.remove()}};
  img.src=chosen.url;
 }
 const availabilityCache=new Map();
