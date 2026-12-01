@@ -33,5 +33,7 @@
 
 | PS-016 | Initiative IA | Restauration vérifiée des originaux | code et test aller-retour intégrés, CI non confirmée | f3d52cb, bf04b6b ; contrôle manifeste et empreintes, refus écrasement, mode vérification seule. Aucune restauration réelle. |
 
+| PS-017 | Initiative IA | Récupération HTTPS des originaux autorisés | script créé, tests et récupération à faire | 508ef71 ; manifeste avec URL exacte, archive_authorized=true, rights_evidence, sha256 et path. Aucun fichier externe approuvé ni téléchargé. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
