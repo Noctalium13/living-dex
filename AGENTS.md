@@ -39,5 +39,7 @@
 
 | PS-021 | Explorateur | Repli décoratif local pour les illustrations régionales absentes | Implémenté, CI à vérifier | c0430e0 ; conserve Kanto validé, paysage générique explicitement étiqueté, aucun changement des cartes précises ni des sauvegardes. Les 15 illustrations spécifiques restent à fournir. |
 
+| PS-022 | Tests visuels | Repli régional Gen 2 sur PC/mobile clair/sombre | Validé | b38131f : timeout de navigation ; 5c9a86b : contexte indépendant ; runs 46756140396 et 46756140385 réussis. Dev Center traité dans une autre conversation, journal local maintenu. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
