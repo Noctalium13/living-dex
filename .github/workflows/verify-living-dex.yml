@@ -67,8 +67,19 @@ jobs:
                 if(navPlacement.position==='sticky'||navPlacement.navTop<navPlacement.popularBottom)throw Error('Bottom navigation overlaps explorer content: '+JSON.stringify(navPlacement));
               }
               if(dashboard.locations>0){
-                await page.locator('#explorePlace').evaluate(el=>{el.selectedIndex=1;el.dispatchEvent(new Event('change',{bubbles:true}))});
-                await page.waitForSelector('#exploreTabs button',{timeout:45000}).catch(()=>console.warn('Detail loading timeout:',device,theme));
+                if(device==='pc'){
+                  await page.locator('#explorerPopularCards .explorer-popular-card').first().click();
+                  await page.waitForFunction(()=>document.querySelector('#exploreDetailTitle')?.textContent?.includes('Bourg Palette'),{},{timeout:20000});
+                }else{
+                  await page.locator('#explorePlace').evaluate(el=>{el.selectedIndex=1;el.dispatchEvent(new Event('change',{bubbles:true}))});
+                }
+                await page.waitForSelector('#exploreTabs button',{timeout:45000});
+                await page.waitForFunction(()=>{
+                  const status=document.querySelector('#exploreStatus')?.textContent||'';
+                  return status.includes(' — Pokémon ')||status.includes('Impossible de charger toutes les rencontres');
+                },{},{timeout:90000});
+                const pending=await page.locator('#exploreResult').evaluate(el=>['Recherche du plan…','Chargement des rencontres…','Chargement des cadeaux…','Chargement de la carte régionale…'].filter(text=>el.textContent.includes(text)));
+                if(pending.length)throw Error('Place details still loading: '+device+' '+theme+' '+pending.join(', '));
                 await page.screenshot({path:'visual-checks/'+device+'-'+theme+'-lieu.png',fullPage:true});
               }
               await page.close();
