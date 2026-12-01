@@ -1,0 +1,40 @@
+"""Read-only image inventory; no downloads or rights assumptions."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+REGIONS = "kanto johto hoenn sinnoh unys kalos alola galar hisui paldea septi-iles isolarmure couronneige septentria terra-dome".split()
+EXTENSIONS = {".png", ".jpg", ".jpeg", ".webp", ".svg", ".gif", ".avif", ".ico", ".bmp"}
+
+def inventory():
+    files = []
+    for path in sorted(ROOT.rglob("*")):
+        relative = path.relative_to(ROOT)
+        if any(part in {".git", "node_modules", "_site", "visual-checks"} for part in relative.parts):
+            continue
+        if not path.is_file() or path.is_symlink() or path.suffix.lower() not in EXTENSIONS:
+            continue
+        digest = hashlib.sha256()
+        with path.open("rb") as stream:
+            for chunk in iter(lambda: stream.read(1024 * 1024), b""):
+                digest.update(chunk)
+        files.append({"path": relative.as_posix(), "bytes": path.stat().st_size,
+                      "sha256": digest.hexdigest()})
+    known = {entry["path"] for entry in files if entry["bytes"] > 0}
+    expected = ["assets/explorer/regions/" + region + ".webp" for region in REGIONS]
+    return {"schema_version": 1, "image_count": len(files), "files": files,
+            "missing_regional_images": [path for path in expected if path not in known],
+            "empty_images": [entry["path"] for entry in files if not entry["bytes"]]}
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output", type=Path, default=Path("image-inventory.json"))
+    parser.add_argument("--strict", action="store_true")
+    args = parser.parse_args()
+    report = inventory()
+    args.output.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print("Images:", report["image_count"], "| Missing regional images:", len(report["missing_regional_images"]), "| Empty:", len(report["empty_images"]))
+    if args.strict and (report["missing_regional_images"] or report["empty_images"]):
+        raise SystemExit(1)
