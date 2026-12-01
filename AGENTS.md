@@ -50,5 +50,7 @@
 | PS-026 | CI | Inventaire strict des 15 WebP | validé | 212ea9e ; runs 46764459493 et 46764459318 réussis. |
 | PS-027 | CI | Décodage Chromium des 15 illustrations | validé | 042bfa4 ; runs 46764946746 et 46764946714 réussis. Contrôle navigation par jeu et validation humaine encore nécessaires. |
 
+| PS-028 | Utilisateur | Rappel : pérenniser toutes les images de PokéSpheria, pas seulement les régions | exigence permanente, réalisation partielle | Inventorier Pokémon/formes/shiny, cartes géographiques, jaquettes localisées, objets, TCG/Pocket/Live, logos, icônes, bannières et maquettes. Copier les ressources autorisées, privilégier les références locales, conserver originaux et dérivés avec provenance et SHA-256, sauvegarde indépendante et test de restauration. Signaler les droits non établis et les dépendances externes restantes. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
