@@ -78,6 +78,10 @@ jobs:
                   const status=document.querySelector('#exploreStatus')?.textContent||'';
                   return status.includes(' — Pokémon ')||status.includes('Impossible de charger toutes les rencontres');
                 },{},{timeout:90000});
+                await page.waitForFunction(()=>{
+                  const text=document.querySelector('#exploreResult')?.textContent||'';
+                  return !['Recherche du plan…','Chargement des rencontres…','Chargement des cadeaux…','Chargement de la carte régionale…'].some(value=>text.includes(value));
+                },{},{timeout:90000});
                 const pending=await page.locator('#exploreResult').evaluate(el=>['Recherche du plan…','Chargement des rencontres…','Chargement des cadeaux…','Chargement de la carte régionale…'].filter(text=>el.textContent.includes(text)));
                 if(pending.length)throw Error('Place details still loading: '+device+' '+theme+' '+pending.join(', '));
                 await page.screenshot({path:'visual-checks/'+device+'-'+theme+'-lieu.png',fullPage:true});
