@@ -33,8 +33,9 @@
 | PS-016 | Initiative IA | Restauration vérifiée des originaux | code et test aller-retour intégrés, CI non confirmée | f3d52cb, bf04b6b ; contrôle manifeste et empreintes, refus écrasement, mode vérification seule. Aucune restauration réelle. |
 | PS-017 | Initiative IA | Récupération HTTPS des originaux autorisés | script créé, tests et récupération à faire | 508ef71 ; manifeste avec URL exacte, archive_authorized=true, rights_evidence, sha256 et path. Aucun fichier externe approuvé ni téléchargé. |
 | PS-018 | Audit IA | Ressources Kanto existantes | deux SVG lus, PNG détecté mais lecture binaire impossible | assets/explorer/banner-kanto.svg (edcbfb16d551c3d0daf4cddf7acec5c63676ee4f), assets/explorer/popular-kanto.svg (58bed8c1ba12568cdf15dc0260238aac456b453e), assets/kanto-illustration.png (erreur UTF-8 sur signature PNG). Sauvegarde indépendante et droits à vérifier. |
-
 | PS-019 | Audit IA | Logo et paysage local | références retrouvées | assets/pokespheria-logo.png (d596a5c2d7265556f397062798f1fe4541613159, contenu non retourné), assets/explorer/landscape-mountains.svg (f7d089eb21027e5c095c9643a2264c8fc01591e4, contenu lu). Les cinq chemins statiques index.html sont contrôlés, pas les références dynamiques. |
+
+| PS-020 | GitHub Actions | Exécution 46751459266 contrôlée | CI validée, ressources manquantes | 9 jobs réussis, deploy skipped sur branche ; tests archivage 1/1 ; inventaire 7 images, 15 images régionales manquantes, 0 fichier vide ; 16 captures et pré-audit visuel OK. Restaurer les images autorisées et vérifier les droits avant publication. |
 
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
