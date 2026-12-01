@@ -18,7 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/test-archive-images.py
-      - run: python3 scripts/audit-images.py
+      - run: python3 scripts/audit-images.py --strict
       - uses: actions/upload-artifact@v4
         with:
           name: image-inventory
