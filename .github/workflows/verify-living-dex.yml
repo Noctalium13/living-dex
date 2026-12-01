@@ -84,6 +84,12 @@ jobs:
                 },{},{timeout:90000});
                 const pending=await page.locator('#exploreResult').evaluate(el=>['Recherche du plan…','Chargement des rencontres…','Chargement des cadeaux…','Chargement de la carte régionale…'].filter(text=>el.textContent.includes(text)));
                 if(pending.length)throw Error('Place details still loading: '+device+' '+theme+' '+pending.join(', '));
+                await page.waitForFunction(()=>{
+                  return [...document.querySelectorAll('#exploreResult img')].some(img=>img.complete&&img.naturalWidth>0&&img.getBoundingClientRect().width>0);
+                },{},{timeout:20000});
+                const imageState=await page.locator('#exploreResult').evaluate(el=>({hasFallback:!![...el.querySelectorAll('img')].find(i=>i.alt==='Illustration de Kanto sans localisation précise'),hasUnavailable:[...el.querySelectorAll('div')].some(n=>n.textContent?.trim()==='Image indisponible.')}));
+                if(imageState.hasUnavailable)throw Error('Unresolved regional image failure: '+device+' '+theme);
+                console.log('Place image',device,theme,JSON.stringify(imageState));
                 await page.screenshot({path:'visual-checks/'+device+'-'+theme+'-lieu.png',fullPage:true});
               }
               await page.close();
