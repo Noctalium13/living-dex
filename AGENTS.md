@@ -43,5 +43,7 @@
 
 | PS-023 | Utilisateur | 15 illustrations reçues et autorisation de redistribution confirmée | intégration en attente | Archives originales et WebP disponibles dans la conversation ; autorisation déclarée le 01/12/2026, justificatifs non examinés. |
 
+| PS-024 | Utilisateur | Import des 15 WebP dans GitHub | présence vérifiée | Arbre Git : 15/15 fichiers non vides sous assets/explorer/regions ; HEAD observé 1110a769 ; CI 46761637335 en attente lors du contrôle. Vérifier rendu, empreintes et sauvegarde indépendante. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
