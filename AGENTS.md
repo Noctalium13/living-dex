@@ -47,5 +47,8 @@
 
 | PS-025 | Correction IA | Référence Kanto WebP et isolation du cache dans le test de secours | CI validée | e0d8e18 et dda5c1c ; runs 46764077408 et 46764077432 réussis ; validation humaine et sauvegarde indépendante restantes. |
 
+| PS-026 | CI | Inventaire strict des 15 WebP | validé | 212ea9e ; runs 46764459493 et 46764459318 réussis. |
+| PS-027 | CI | Décodage Chromium des 15 illustrations | validé | 042bfa4 ; runs 46764946746 et 46764946714 réussis. Contrôle navigation par jeu et validation humaine encore nécessaires. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
