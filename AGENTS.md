@@ -28,8 +28,9 @@
 | PS-011 | Audit IA | Bannières régionales distinctes | incomplet | Kanto dispose d'un SVG dédié; les autres régions utilisent des paysages vectoriels génériques intégrés au CSS. Ne pas les présenter comme des cartes précises. |
 | PS-012 | Utilisateur | Conservation durable de toutes les ressources graphiques | inventaire initial intégré, CI à vérifier | Inventaire, récupération autorisée des originaux, dérivés, stockage et sauvegarde, contrôle CI et restauration à vérifier. |
 | PS-013 | Initiative IA | Inventaire SHA-256 des images et rapport CI | code enregistré, exécution non confirmée | 028b3a9 et e6f87a5 ; mode strict disponible mais non activé tant que les ressources manquantes ne sont pas restaurées. Le rapport ne constitue pas une sauvegarde. |
-
 | PS-014 | Initiative IA | Inventaire initial des sources externes | document créé, récupération non réalisée | 9077b0f ; docs/image-sources.md ; compléter les références dynamiques et droits par fichier avant copie. |
+
+| PS-015 | Initiative IA | Archivage local des originaux autorisés par SHA-256 | code et tests intégrés, exécution à confirmer | 7a681b8, 408db62, de451e1 ; destination indépendante du dépôt, déduplication et manifeste. Aucun téléchargement, stockage distant ni restauration réelle effectués. |
 
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
