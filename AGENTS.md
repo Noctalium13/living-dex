@@ -37,5 +37,7 @@
 
 | PS-020 | GitHub Actions | Exécution 46751459266 contrôlée | CI validée, ressources manquantes | 9 jobs réussis, deploy skipped sur branche ; tests archivage 1/1 ; inventaire 7 images, 15 images régionales manquantes, 0 fichier vide ; 16 captures et pré-audit visuel OK. Restaurer les images autorisées et vérifier les droits avant publication. |
 
+| PS-021 | Explorateur | Repli décoratif local pour les illustrations régionales absentes | Implémenté, CI à vérifier | c0430e0 ; conserve Kanto validé, paysage générique explicitement étiqueté, aucun changement des cartes précises ni des sauvegardes. Les 15 illustrations spécifiques restent à fournir. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
