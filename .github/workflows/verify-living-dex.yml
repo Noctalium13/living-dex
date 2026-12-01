@@ -111,6 +111,14 @@ jobs:
                 console.log('Place image',device,theme,JSON.stringify(imageState));
                 await page.screenshot({path:'visual-checks/'+device+'-'+theme+'-lieu.png',fullPage:true});
               }
+              await page.goto('http://localhost:8765/index.html#lieux');
+              await page.waitForSelector('#exploreGenChoices button');
+              await page.route('**/assets/explorer/regions/*.webp',route=>route.fulfill({status:404,body:''}));
+              await page.locator('#exploreGenChoices button').filter({hasText:/Génération 2/}).first().click();
+              await page.waitForSelector('#exploreGameChoices button');
+              await page.locator('#exploreGameChoices button').first().click();
+              await page.waitForFunction(()=>[...document.querySelectorAll('#exploreRegionMaps figure')].some(f=>!f.hidden&&f.textContent.includes('paysage décoratif')&&f.querySelector('img')?.naturalWidth>0),{},{timeout:30000});
+              await page.screenshot({path:'visual-checks/'+device+'-'+theme+'-regional-fallback.png',fullPage:true});
               await page.close();
             }
           }
