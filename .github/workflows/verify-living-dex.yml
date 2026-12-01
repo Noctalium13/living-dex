@@ -39,7 +39,12 @@ jobs:
               await page.screenshot({path:'visual-checks/'+device+'-'+theme+'-generations.png',fullPage:true});
               await page.locator('#exploreGenChoices button').filter({hasText:/Génération 1/}).first().click();
               await page.waitForSelector('#exploreGameChoices button');
+              await page.waitForFunction(()=>{const cards=[...document.querySelectorAll('#exploreGameChoices .explorer-cover-art')];return cards.length>0&&cards.every(a=>a.dataset.coverState==='loaded'||a.dataset.coverState==='unavailable')},{},{timeout:60000}).catch(()=>console.warn('Cover loading timeout'));
+              const covers=await page.locator('#exploreGameChoices .explorer-cover').evaluateAll(cards=>cards.map(c=>{const img=c.querySelector('img');return {game:c.textContent.trim(),state:c.querySelector('.explorer-cover-art')?.dataset.coverState||'pending',loaded:!!(img?.complete&&img.naturalWidth>0&&!img.hidden&&img.getBoundingClientRect().width>0),url:img?.currentSrc||null}}));
+              fs.writeFileSync('visual-checks/'+device+'-'+theme+'-covers.json',JSON.stringify(covers,null,2));
+              console.log(device,theme,JSON.stringify(covers));
               await page.screenshot({path:'visual-checks/'+device+'-'+theme+'-jeux.png',fullPage:true});
+              if(covers.some(c=>!c.loaded))console.warn('Some covers are not visible:',device,theme);
               await page.close();
             }
           }
