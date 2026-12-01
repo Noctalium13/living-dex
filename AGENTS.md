@@ -19,5 +19,9 @@
 | PS-007 | Correction IA | Tests visuels stricts : jaquettes Gen 1 et chargement des lieux | commit créé, CI à vérifier | af157bda5a0795a355686a6e6711c2fdf7062def ; les avertissements deviennent des échecs explicites |
 | PS-008 | Contrôle IA | Conditions de publication existantes | constaté dans le workflow | main, approbation graphique et droits des illustrations requis ; ne pas modifier ces garde-fous |
 
+| PS-009 | Audit IA | Illustrations régionales WebP | anomalie constatée | Les dix chemins assets/explorer/regions/{region}.webp renvoient 404 via GitHub Contents; Kanto dispose d'un fallback prévu dans index.html. Vérifier les ressources et fournir les illustrations validées avant publication. |
+| PS-010 | Audit IA | Dresseurs et objets par lieu | incomplet | index.html affiche explicitement des données non intégrées et des liens Poképédia; intégrer des données versionnées par jeu et lieu, avec sources et tests. |
+| PS-011 | Audit IA | Bannières régionales distinctes | incomplet | Kanto dispose d'un SVG dédié; les autres régions utilisent des paysages vectoriels génériques intégrés au CSS. Ne pas les présenter comme des cartes précises. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
