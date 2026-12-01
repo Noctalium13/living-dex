@@ -54,5 +54,7 @@
 
 | PS-029 | Utilisateur | Confirmation de la sauvegarde de toutes les images | confirmé | Périmètre exhaustif actuel et futur ; condition de finalisation. Autorisation utilisateur de mettre en œuvre l'archivage, sans présumer des droits de tiers. |
 
+| PS-030 | Audit | Inventaire externe d3d617d validé par run 46765945993 ; artefact 15550692118 analysé | validé | 21 images locales, 15 régions présentes, zéro fichier vide, 104995 références candidates dont 103763 assets.tcgdex.net et 1197 images.pokemontcg.io. Dédupliquer, résoudre les URL dynamiques, vérifier droits et dimensionner stockage avant archivage. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
