@@ -45,5 +45,7 @@
 
 | PS-024 | Utilisateur | Import des 15 WebP dans GitHub | présence vérifiée | Arbre Git : 15/15 fichiers non vides sous assets/explorer/regions ; HEAD observé 1110a769 ; CI 46761637335 en attente lors du contrôle. Vérifier rendu, empreintes et sauvegarde indépendante. |
 
+| PS-025 | Correction IA | Référence Kanto WebP et isolation du cache dans le test de secours | CI validée | e0d8e18 et dda5c1c ; runs 46764077408 et 46764077432 réussis ; validation humaine et sauvegarde indépendante restantes. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
