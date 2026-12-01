@@ -5,6 +5,7 @@ on:
       - main
       - phase-8
       - refonte-explorateur
+      - explorateur-refonte-v2
   workflow_dispatch:
 permissions:
   contents: read
@@ -12,6 +13,43 @@ concurrency:
   group: living-dex-${{ github.ref }}
   cancel-in-progress: true
 jobs:
+  explorer-visual:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium
+      - name: Captures PC et téléphone
+        run: |
+          python3 -m http.server 8765 &
+          node --input-type=module <<'JS'
+          import fs from 'node:fs';
+          import {chromium} from 'playwright';
+          fs.mkdirSync('visual-checks',{recursive:true});
+          const browser=await chromium.launch();
+          for(const [device,width,height] of [['pc',1440,1000],['mobile',390,844]]){
+            for(const theme of ['light','dark']){
+              const page=await browser.newPage({viewport:{width,height},colorScheme:theme,isMobile:device==='mobile',hasTouch:device==='mobile'});
+              await page.addInitScript(theme=>localStorage.setItem('pokespheria.appearance',theme),theme);
+              await page.goto('http://localhost:8765/index.html#lieux');
+              await page.waitForSelector('#exploreGenChoices button');
+              await page.screenshot({path:'visual-checks/'+device+'-'+theme+'-generations.png',fullPage:true});
+              await page.locator('#exploreGenChoices button').filter({hasText:/Génération 1(?:\\D|$)/}).first().click();
+              await page.waitForSelector('#exploreGameChoices button');
+              await page.screenshot({path:'visual-checks/'+device+'-'+theme+'-jeux.png',fullPage:true});
+              await page.close();
+            }
+          }
+          await browser.close();
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: explorer-visual-checks
+          path: visual-checks/
   smoke:
     runs-on: ubuntu-latest
     steps:
