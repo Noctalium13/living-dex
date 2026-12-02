@@ -73,5 +73,8 @@
 | PS-033e | CI / 2026-12-02 | Validation du plan candidat | validé | runs 46804577599 et 46804577166 réussis ; disponibilité distante non vérifiée. |
 | PS-033f | IA / 2026-12-02 | Inventaire des références TCGdex résiduelles | code intégré, CI à vérifier | c47151a ; liste exhaustive dans artefact, 20 exemples dans logs ; aucune URL inventée. |
 
+| PS-033g | CI / 2026-12-02 | Audit des 173 références résiduelles | validé | run 46804838119 ; exemples de préfixes dynamiques et symboles universels d’extensions. |
+| PS-033h | IA / 2026-12-02 | Classification des résidus TCGdex | code intégré, CI à vérifier | 70af3f5 ; symboles/logos, préfixes et revue manuelle séparés ; aucun téléchargement. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
