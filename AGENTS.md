@@ -100,5 +100,11 @@
 
 | PS-CI-01 | Utilisateur / 2026-12-02 | Réduire les workflows redondants | CI à vérifier | Explorer readiness manuel uniquement ; contrôle des images déjà intégré au workflow global, inventaire strict ajouté aux dépendances du pré-déploiement ; garde-fous de publication conservés. |
 
+| PS-CI-02 | CI / 2026-12-02 | Workflow unique | validé | 46815011697 success, af555ea ; un seul run observé. |
+
+| PS-034b | IA / 2026-12-02 | Décisions complémentaires par fournisseur | CI à vérifier | docs/image-sources.md ; Libretro, PokémonDB, Pokémon TCG, Scrydex, Pocket classés métadonnées uniquement ; autorisations individuelles et conditions Scrydex non établies. |
+
+| PS-TCG-API-2027 | IA / 2026-12-02 | Arrêt annoncé Pokémon TCG API au 01/03/2027 | ouvert | docs.pokemontcg.io et README PokemonTCG/pokemon-tcg-data ; inventorier dépendances et préparer migration compatible, impact CDN non confirmé. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.

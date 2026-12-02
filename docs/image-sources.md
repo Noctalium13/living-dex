@@ -55,3 +55,18 @@ Décision : ne pas considérer ces licences comme une autorisation générale de
 ## Procédure de sauvegarde privée régionale
 
 Conserver ImagesRegions.zip et ImagesRegions.manifest.json ensemble sur deux supports indépendants contrôlés par le propriétaire. Vérifier SHA-256 du ZIP et de chaque PNG après copie. Ne pas publier les originaux ni les téléverser vers CI publique. La comparaison locale utilise scripts/compare-regional-originals.py avec Pillow et un checkout de la branche. Les métriques ne remplacent pas une validation visuelle. Aucun stockage distant permanent n'est confirmé.
+
+## PS-034 — Décisions complémentaires (2026-12-02)
+
+| Fournisseur | Preuve consultée | Décision |
+|---|---|---|
+| Libretro thumbnails | https://github.com/libretro-thumbnails/libretro-thumbnails/blob/master/README.md : scans et logos de jeux ; aucune autorisation générale des jaquettes établie | Métadonnées uniquement |
+| PokémonDB | https://pokemondb.net/about : illustrations officielles utilisées sous fair use selon le site ; pas de preuve de mandat des ayants droit | Métadonnées uniquement |
+| Pokémon TCG API | https://dev.pokemontcg.io/terms et https://docs.pokemontcg.io/ : API dépréciée, arrêt annoncé le 1er mars 2027 ; droits de réhébergement non établis | Métadonnées uniquement ; risque de disponibilité |
+| Scrydex | https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/README.md : successeur recommandé ; conditions propres de Scrydex non vérifiées | Métadonnées uniquement, aucune migration ni souscription automatique |
+| TCG Pocket | https://app.unpkg.com/pokemon-tcg-pocket-database%402.11.0/files/LICENSE : MIT pour logiciel et documentation, pas de preuve de droits sur les illustrations | Métadonnées uniquement |
+
+### Risque PS-TCG-API-2027
+Inventorier les usages des 1197 références images.pokemontcg.io observées, vérifier si leur hébergement est affecté par la fermeture API (non confirmé), préparer une alternative compatible avec les identifiants existants, sans modification de collections. Vérifier conditions et coûts avant migration. Échéance cible avant le 1er mars 2027.
+
+La classification documentaire des fournisseurs est complète au niveau des décisions conservatrices, pas au niveau des autorisations individuelles. Aucun téléchargement, réhébergement ou changement de source effectué. Scrydex reste à vérifier directement.
