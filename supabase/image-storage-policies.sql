@@ -1,6 +1,7 @@
--- Apply only after creating both PRIVATE buckets via Storage API/dashboard.
+-- Provision private buckets using documented Supabase SQL method.
 -- No changes to collection tables. Run as administrator.
 begin;
+insert into storage.buckets (id,name,public,file_size_limit,allowed_mime_types) values ('pokespheria-originals','pokespheria-originals',false,50000000,array['image/png','image/jpeg','image/webp','image/gif','image/avif']), ('pokespheria-optimized','pokespheria-optimized',false,10000000,array['image/webp','image/png','image/jpeg']) on conflict (id) do nothing;
 do $$
 begin
   if (select count(*) from storage.buckets where id in ('pokespheria-originals','pokespheria-optimized') and public = false) <> 2 then

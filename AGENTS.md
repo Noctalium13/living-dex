@@ -130,5 +130,7 @@
 
 | PS-036g | IA / 2026-12-02 | Configuration RLS privée reproductible | code préparé, non appliqué | supabase/image-storage-policies.sql ; garde restrictive et lecture propriétaire ; création API/Dashboard préalable, tests réels nécessaires ; run 46844313822 précédent validé. |
 
+| PS-036h | IA / 2026-12-02 | Provisionnement privé Supabase | installé, contrôle catalogue réussi | migration pokespheria_private_image_storage ; 2 buckets privés, RLS active, 5 politiques ; tests HTTP et transfert restant ; aucun coût engagé. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
