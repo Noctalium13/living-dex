@@ -59,5 +59,7 @@
 | PS-031 | IA / 2026-12-02 | Normalisation conservatrice des URL | code intégré, CI à vérifier | 3ff9af8 ; préserver chemin, requête, fragment, port et provenance. |
 | PS-032 | IA / 2026-12-02 | Regroupement des références normalisées | code intégré, mesure à vérifier | 3ff9af8 ; rapport schema_version 2, références originales conservées ; déduplication binaire SHA-256 et résolution dynamique restantes. |
 
+| PS-032a | IA / 2026-12-02 | Tests de normalisation et doublons locaux SHA-256 | code intégré, CI à vérifier | 05621bc ; tests exécutés au lancement de l’inventaire, estimation des octets redondants, aucune suppression. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
