@@ -67,5 +67,8 @@
 | PS-033a | CI / 2026-12-02 | Classification mesurée | validé | run 46804048737 ; 2192 extensions explicites, 102803 autres dont 102768 TCGdex. |
 | PS-033b | IA / 2026-12-02 | Familles candidates TCGdex par langue et chemin | code intégré, CI à vérifier | 1d71ed4 ; convention low/high observée dans build-tcg-multilingual-overlay.cjs ; aucune fusion binaire ni disponibilité présumée. |
 
+| PS-033c | CI / 2026-12-02 | Mesure des familles TCGdex | validé | run 46804331433 ; 103590 familles et références observées, 173 références TCGdex hors regroupement. |
+| PS-033d | IA / 2026-12-02 | Plan de résolution low/high WebP | code intégré, CI à vérifier | 9abe3e3 ; candidats uniquement, disponibilité et droits non vérifiés, test de séparation des langues. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
