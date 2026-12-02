@@ -142,5 +142,7 @@
 
 | PS-036m | IA / 2026-12-02 | Précontrôle hors ligne des originaux régionaux | code préparé, CI à vérifier | scripts/preflight-regional-import.py : 15 régions exactes, ZIP SHA256, noms, tailles, signature PNG, doublons, plafond pilote 500 Mo pour originaux seuls ; aucune validation juridique, visuelle ou distante déduite ; CI précédent 46847304083 success. |
 
+| PS-036n | IA / 2026-12-02 | Planification hors ligne des objets | CI à vérifier | Déduplication par bucket/propriétaire/SHA256, limites individuelles, quota pilote cumulé à partir d'une mesure fournie, tests synthétiques ; aucune mesure distante ni preuve SHA des objets existants, aucun transfert. CI 46860289854 success. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
