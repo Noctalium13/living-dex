@@ -64,5 +64,8 @@
 | PS-032b | CI / 2026-12-02 | Validation inventaire normalisé | validé | run 46803802933, 9 jobs réussis, deploy skipped ; 104995 références avant/après, 0 fusion, 0 doublon local, 21 images, 0 manquante régionale, 0 vide. |
 | PS-033 | IA / 2026-12-02 | Classification des références par domaine et extension | code intégré, CI à vérifier | 1a54280 ; distingue candidats à extension explicite et autres, sans téléchargement ni présomption de droits ; résolution dynamique restante. |
 
+| PS-033a | CI / 2026-12-02 | Classification mesurée | validé | run 46804048737 ; 2192 extensions explicites, 102803 autres dont 102768 TCGdex. |
+| PS-033b | IA / 2026-12-02 | Familles candidates TCGdex par langue et chemin | code intégré, CI à vérifier | 1d71ed4 ; convention low/high observée dans build-tcg-multilingual-overlay.cjs ; aucune fusion binaire ni disponibilité présumée. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
