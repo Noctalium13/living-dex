@@ -132,5 +132,7 @@
 
 | PS-036h | IA / 2026-12-02 | Provisionnement privé Supabase | installé, contrôle catalogue réussi | migration pokespheria_private_image_storage ; 2 buckets privés, RLS active, 5 politiques ; tests HTTP et transfert restant ; aucun coût engagé. |
 
+| PS-036i | IA / 2026-12-02 | Sonde HTTP lecture privée | script préparé, non exécuté | scripts/test-private-storage.mjs ; objet PNG synthétique dans chaque bucket, deux JWT distincts, clé publique et chemin via environnement ; lecture propriétaire, refus autre/anon/public ; tests écriture et intégrité restent ouverts. CI précédent 46845603823 success. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
