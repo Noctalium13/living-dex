@@ -156,5 +156,7 @@
 
 | PS-036t | IA / 2026-12-02 | Assemblage HTTP et intégrité | CI à vérifier | Transport injecté uniquement, GET/POST/GET, SHA256, refus erreurs et redirections, tests simulés ; aucun transport réseau actif, quota/verrou/autorisations restent prérequis ; CI 46868149983 success. |
 
+| PS-036u | IA / 2026-12-02 | Transport HTTPS borné et simulation intégrée | CI à vérifier | Refus redirections, délai 30 s, limite réponse, simulation GET/POST/GET et déduplication ; aucun point d'entrée réel, orchestration quota/verrou et validation accès restent ouverts ; CI 46869001586 success, 9 jobs, deploy skipped. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
