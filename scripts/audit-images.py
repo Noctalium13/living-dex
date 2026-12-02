@@ -55,6 +55,30 @@ def reference_groups(references):
     return [{**group, "references": sorted(group["references"]), "files": sorted(group["files"])}
             for _, group in sorted(groups.items())]
 
+def tcgdex_families(references):
+    """Group observed TCGdex variants; do not infer availability or rights."""
+    families = {}
+    pattern = re.compile(r"/(?:low|high)\.(?:webp|png|jpg|jpeg)$", re.I)
+    for entry in references:
+        try:
+            parts = urlsplit(entry["reference"])
+        except ValueError:
+            continue
+        if parts.hostname != "assets.tcgdex.net" or parts.scheme != "https" or parts.query or parts.fragment:
+            continue
+        path = parts.path
+        base = pattern.sub("", path)
+        if not re.fullmatch(r"/[a-z]{2}/[^/]+/[^/]+/[^/]+", base):
+            continue
+        if Path(base).suffix.lower() in EXTENSIONS:
+            continue
+        key = parts._replace(path=base).geturl()
+        row = families.setdefault(key, {"base": key, "observed": [], "files": set()})
+        row["observed"].append(entry["reference"])
+        row["files"].update(entry["files"])
+    return [{**row, "observed": sorted(row["observed"]), "files": sorted(row["files"])}
+            for _, row in sorted(families.items())]
+
 def source_summary(references):
     """Classify candidates without assuming that extensionless URLs are images."""
     sources = {}
@@ -119,6 +143,7 @@ def inventory():
             "normalized_reference_groups": groups,
             "local_binary_duplicates": binary_groups(files),
             "external_source_summary": source_summary(references),
+            "tcgdex_candidate_families": tcgdex_families(references),
             "reference_counts": {"raw": len(references), "normalized": len(groups), "merged": len(references) - len(groups)},
             "missing_regional_images": [path for path in expected if path not in known],
             "approved_fallbacks_present": covered,
@@ -135,6 +160,8 @@ if __name__ == "__main__":
     args.output.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print("Images:", report["image_count"], "| Missing regional images:", len(report["missing_regional_images"]), "| Empty:", len(report["empty_images"]))
     print("Reference counts:", report["reference_counts"], "| Local duplicate groups:", len(report["local_binary_duplicates"]))
+    families = report["tcgdex_candidate_families"]
+    print("TCGdex families:", len(families), "| Observed references:", sum(len(f["observed"]) for f in families))
     for host, counts in report["external_source_summary"].items():
         print("Source:", host, "| Total:", counts["total"], "| Explicit image:", counts["explicit_image_extension"], "| Other:", counts["extensionless_or_other"])
     if args.strict and (report["missing_regional_images"] or report["empty_images"]):
