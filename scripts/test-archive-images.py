@@ -12,6 +12,16 @@ restore_module = importlib.util.module_from_spec(restore_spec)
 restore_spec.loader.exec_module(restore_module)
 
 class ArchiveTests(unittest.TestCase):
+    def test_private_permission(self):
+        entry = dict(source='fixture', rights_evidence='synthetic', archive_authorized=True,
+                     archive_scope='private_personal', private_copy_status='admissible',
+                     extraction_evidence='synthetic conditions', redistribution_status='unverified')
+        module.validate_permission(entry)
+        for change in (dict(private_copy_status='unverified'), dict(extraction_evidence=''),
+                       dict(redistribution_status=''), dict(archive_scope='unknown')):
+            with self.assertRaises(ValueError):
+                module.validate_permission(dict(entry, **change))
+
     def test_archive(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)

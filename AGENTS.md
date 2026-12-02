@@ -120,5 +120,9 @@
 
 | PS-035a | IA / 2026-12-02 | Dimensionnement automatisé | CI à vérifier | Scénarios bas/central/haut, octets locaux mesurés, enveloppe autres références, deux copies et marge 20 % ; mesures distantes et coût réel restent ouverts. |
 
+| PS-035b | CI / 2026-12-02 | Dimensionnement validé | validé pour scénarios | 46817046123 ; 9 jobs OK, deploy skipped ; central 37685109339 octets, deux copies 75370218678 ; mesures distantes ouvertes. |
+
+| PS-036d | IA / 2026-12-02 | Manifestes privés et contrôles préalables | CI à vérifier | archive-images.py et tests ; distinction copie personnelle/redistribution, compatibilité historique ; aucun transfert ni stockage distant. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.

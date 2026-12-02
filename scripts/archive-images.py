@@ -15,15 +15,27 @@ def digest(path):
             h.update(chunk)
     return h.hexdigest()
 
+def validate_permission(entry):
+    if entry.get("archive_authorized") is not True or not entry.get("rights_evidence") or not entry.get("source"):
+        raise ValueError("Missing explicit authorization or provenance")
+    scope = entry.get("archive_scope", "legacy_authorized")
+    if scope not in {"legacy_authorized", "private_personal", "redistribution_authorized"}:
+        raise ValueError("Unknown archive scope")
+    if scope == "private_personal":
+        if entry.get("private_copy_status") != "admissible" or not entry.get("extraction_evidence"):
+            raise ValueError("Private copy or extraction conditions not established")
+        if entry.get("redistribution_status") not in {"unverified", "prohibited", "authorized"}:
+            raise ValueError("Missing separate redistribution status")
+
 def archive(entries, destination):
     destination = destination.resolve()
     if destination == ROOT or ROOT in destination.parents:
         raise ValueError("Archive must be outside the application repository")
+    for entry in entries:
+        validate_permission(entry)
     destination.mkdir(parents=True, exist_ok=True)
     records = []
     for entry in entries:
-        if entry.get("archive_authorized") is not True or not entry.get("rights_evidence") or not entry.get("source"):
-            raise ValueError("Missing explicit authorization or provenance")
         source = (ROOT / entry["path"]).resolve()
         if ROOT not in source.parents or not source.is_file() or source.stat().st_size == 0:
             raise ValueError("Invalid source: " + str(source))
