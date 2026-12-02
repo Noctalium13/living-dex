@@ -55,6 +55,27 @@ def reference_groups(references):
     return [{**group, "references": sorted(group["references"]), "files": sorted(group["files"])}
             for _, group in sorted(groups.items())]
 
+def binary_groups(files):
+    groups = {}
+    for entry in files:
+        if entry["bytes"]:
+            groups.setdefault(entry["sha256"], []).append(entry)
+    return [{"sha256": digest, "paths": sorted(e["path"] for e in entries),
+             "bytes": entries[0]["bytes"], "duplicate_bytes": entries[0]["bytes"] * (len(entries) - 1)}
+            for digest, entries in sorted(groups.items()) if len(entries) > 1]
+
+def self_test():
+    assert normalized_reference("HTTPS://EXAMPLE.COM/A?x=1#view") == "https://example.com/A?x=1#view"
+    assert normalized_reference("https://example.com/A") != normalized_reference("https://example.com/a")
+    assert normalized_reference("https://example.com/a?x=1") != normalized_reference("https://example.com/a?x=2")
+    assert normalized_reference("https://example.com/a#x") != normalized_reference("https://example.com/a#y")
+    groups = reference_groups([{"reference": "https://EXAMPLE.COM/a", "files": ["a"]},
+                               {"reference": "https://example.com/a", "files": ["b"]}])
+    assert len(groups) == 1 and groups[0]["files"] == ["a", "b"]
+    duplicates = binary_groups([{"sha256": "x", "bytes": 10, "path": "a"},
+                                {"sha256": "x", "bytes": 10, "path": "b"}])
+    assert duplicates[0]["duplicate_bytes"] == 10
+
 def inventory():
     files = []
     for path in sorted(ROOT.rglob("*")):
@@ -78,6 +99,7 @@ def inventory():
     return {"schema_version": 2, "image_count": len(files), "files": files,
             "external_image_reference_candidates": references,
             "normalized_reference_groups": groups,
+            "local_binary_duplicates": binary_groups(files),
             "reference_counts": {"raw": len(references), "normalized": len(groups), "merged": len(references) - len(groups)},
             "missing_regional_images": [path for path in expected if path not in known],
             "approved_fallbacks_present": covered,
@@ -89,8 +111,10 @@ if __name__ == "__main__":
     parser.add_argument("--output", type=Path, default=Path("image-inventory.json"))
     parser.add_argument("--strict", action="store_true")
     args = parser.parse_args()
+    self_test()
     report = inventory()
     args.output.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print("Images:", report["image_count"], "| Missing regional images:", len(report["missing_regional_images"]), "| Empty:", len(report["empty_images"]))
+    print("Reference counts:", report["reference_counts"], "| Local duplicate groups:", len(report["local_binary_duplicates"]))
     if args.strict and (report["missing_regional_images"] or report["empty_images"]):
         raise SystemExit(1)
