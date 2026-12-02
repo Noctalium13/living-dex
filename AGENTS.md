@@ -148,5 +148,7 @@
 
 | PS-036p | IA / 2026-12-02 | Mesure distante et garde quota | mesure effectuée, CI à vérifier | Catalogue Supabase : deux buckets privés, 0 objets, 0 octets, 0 tailles inconnues ; validation snapshot 5 min, refus public/inconnu, tests synthétiques ; mesure non équivalente à facturation, verrou import et HTTP restent ouverts ; CI 46861091232 success. |
 
+| PS-036q | IA / 2026-12-02 | Verrou exclusif local | CI à vérifier | Création atomique O_EXCL, libération même sur exception, tests concurrence locale ; verrou résiduel après crash à inspecter manuellement ; ne protège pas plusieurs machines, import distant toujours désactivé ; CI 46862057616 success. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
