@@ -138,5 +138,7 @@
 
 | PS-036k | IA / 2026-12-02 | Sonde modification et suppression | préparée, non exécutée | PUT et DELETE sur fixture synthétique exclusivement ; suppression filtrée vide acceptée, lecture propriétaire et SHA256 après chaque tentative ; CI précédent 46846659602 success ; accès HTTP réel et identifiants de test nécessaires. |
 
+| PS-036l | IA / 2026-12-02 | Validation CI de la sonde Storage | CI à vérifier | Syntaxe Node 22 et cinq tests négatifs sans réseau ni secrets ; tests HTTP réels bloqués par absence de fixture et JWT de test ; run 46847006028 success. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.

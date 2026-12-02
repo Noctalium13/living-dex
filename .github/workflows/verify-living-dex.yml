@@ -17,6 +17,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check scripts/test-private-storage.mjs
+      - run: node --test tests/private-storage-guard.test.mjs
       - run: python3 scripts/test-archive-images.py
       - run: python3 scripts/audit-images.py --strict
       - uses: actions/upload-artifact@v4
