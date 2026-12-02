@@ -40,5 +40,22 @@ class ArchiveTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 module.archive(entries, destination)
 
+class RegionalArchiveTests(unittest.TestCase):
+    def test_real_regional_roundtrip(self):
+        module.ROOT = Path(__file__).resolve().parents[1]
+        regions = "kanto johto hoenn sinnoh unys kalos alola galar hisui paldea septi-iles isolarmure couronneige septentria terra-dome".split()
+        entries = [dict(path="assets/explorer/regions/" + region + ".webp",
+                        source="PokéSpheria regional illustration",
+                        rights_evidence="AGENTS.md PS-023",
+                        archive_authorized=True, variant="optimized WebP")
+                   for region in regions]
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            manifest = module.archive(entries, root / "backup")
+            self.assertEqual(restore_module.restore(manifest, root / "restored"), 15)
+            for entry in entries:
+                self.assertEqual(module.digest(module.ROOT / entry["path"]),
+                                 module.digest(root / "restored" / entry["path"]))
+
 if __name__ == "__main__":
     unittest.main()
