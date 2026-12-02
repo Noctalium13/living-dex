@@ -15,10 +15,16 @@ def compare(archive, manifest):
     data = json.loads(manifest.read_text(encoding="utf-8"))
     if hashlib.sha256(archive.read_bytes()).hexdigest() != data["archive_sha256"]:
         raise ValueError("ZIP checksum mismatch")
+    if data.get("schema") != 1 or len(data["records"]) != 15:
+        raise ValueError("Expected 15 regional records")
+    if len({r["region"] for r in data["records"]}) != 15:
+        raise ValueError("Duplicate region")
     results = []
     with zipfile.ZipFile(archive) as z:
         for record in data["records"]:
             raw = z.read(record["filename"])
+            if len(raw) != record["bytes"]:
+                raise ValueError("Original size mismatch")
             if hashlib.sha256(raw).hexdigest() != record["sha256"]:
                 raise ValueError("Original checksum mismatch")
             path = (ROOT / record["webp_candidate"]).resolve()

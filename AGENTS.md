@@ -91,5 +91,7 @@
 
 | PS-038c | IA / 2026-12-02 | Restauration PNG utilisateur | validé temporairement | ZIP SHA-256 conforme au manifeste, CRC OK, extraction réelle 15/15, 39659736 octets, SHA-256 de chaque PNG conforme ; lecture binaire WebP via connecteur fetch_file échoue UnicodeDecodeError ; comparaison et stockage durable restent ouverts. |
 
+| PS-036c / PS-038d | IA / 2026-12-02 | Lot accéléré : comparaison privée et procédure de sauvegarde | partiel | 99035b0 ; contrôles de cardinalité et taille ajoutés ; manifeste compatible ; accès binaire GitHub et réseau local bloqués ; comparaison réelle et copie indépendante non confirmées. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.

@@ -51,3 +51,7 @@ Ces scénarios excluent les originaux supplémentaires, les 169 graphiques d'ext
 Décision : ne pas considérer ces licences comme une autorisation générale de réhébergement public des images. Conserver les références et preuves ; poursuivre les sauvegardes des créations dont les droits sont établis. Ce registre n'est pas un avis juridique. Autres fournisseurs à examiner.
 
 - Bulbagarden Archives : https://archives.bulbagarden.net/wiki/Archives:Copyrights et https://archives.bulbagarden.net/wiki/Archives:Image_use_policy — majorité des images sous exception invoquée de fair use, pas de licence générale ; liens directs externes déconseillés par la politique. Ne pas ajouter de nouvelles dépendances directes ; inventorier les usages existants avant toute modification, vérifier les licences fichier par fichier.
+
+## Procédure de sauvegarde privée régionale
+
+Conserver ImagesRegions.zip et ImagesRegions.manifest.json ensemble sur deux supports indépendants contrôlés par le propriétaire. Vérifier SHA-256 du ZIP et de chaque PNG après copie. Ne pas publier les originaux ni les téléverser vers CI publique. La comparaison locale utilise scripts/compare-regional-originals.py avec Pillow et un checkout de la branche. Les métriques ne remplacent pas une validation visuelle. Aucun stockage distant permanent n'est confirmé.
