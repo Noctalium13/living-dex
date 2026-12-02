@@ -157,9 +157,34 @@ def self_test():
     assert resolution_coverage([{"reference": u} for f in sample for u in f["observed"]], sample, [])["classification_complete"]
     assert classify_tcgdex_residual({"reference": "https://assets.tcgdex.net/fr/tcgp/"}) == "dynamic_prefix_candidate"
     assert classify_tcgdex_residual({"reference": "https://assets.tcgdex.net/univ/swsh/swsh1/logo"}) == "set_graphic_candidate"
+    estimate = storage_estimate([{"bytes": 10}], sample, [], [])
+    assert estimate["scenarios"]["central"]["primary_bytes"] == 720010
+    assert estimate["scenarios"]["central"]["two_copies_bytes"] == 1440020
+    assert estimate["remote_sizes_measured"] is False
     duplicates = binary_groups([{"sha256": "x", "bytes": 10, "path": "a"},
                                 {"sha256": "x", "bytes": 10, "path": "b"}])
     assert duplicates[0]["duplicate_bytes"] == 10
+
+def storage_estimate(files, families, unmatched, references):
+    """Offline scenarios, not measured remote sizes or download permission."""
+    local = sum(e["bytes"] for e in files)
+    graphics = sum(classify_tcgdex_residual(e) == "set_graphic_candidate" for e in unmatched)
+    other = sum(urlsplit(e["reference"]).hostname != "assets.tcgdex.net" for e in references)
+    scenarios = {}
+    for name, low, high, graphic, external in (
+        ("low", 30000, 150000, 50000, 150000),
+        ("central", 60000, 300000, 100000, 300000),
+        ("high", 100000, 600000, 250000, 600000),
+    ):
+        primary = local + len(families) * (low + high) + graphics * graphic + other * external
+        scenarios[name] = {"primary_bytes": primary, "two_copies_bytes": primary * 2,
+                           "with_20_percent_headroom_bytes": (primary * 12 + 9) // 10,
+                           "assumed_preview_bytes": low, "assumed_high_bytes": high,
+                           "assumed_graphic_bytes": graphic, "assumed_other_bytes": external}
+    return {"local_bytes_measured": local, "card_families": len(families),
+            "set_graphic_candidates": graphics, "other_reference_candidates": other,
+            "remote_sizes_measured": False, "excludes_unresolved_dynamic_assets": True,
+            "scenarios": scenarios}
 
 def inventory():
     files = []
@@ -185,6 +210,7 @@ def inventory():
     covered_refs = {url for family in families for url in family["observed"]}
     unmatched = [entry for entry in references if urlsplit(entry["reference"]).hostname == "assets.tcgdex.net" and entry["reference"] not in covered_refs]
     return {"schema_version": 2, "image_count": len(files), "files": files,
+            "storage_estimate": storage_estimate(files, families, unmatched, references),
             "external_image_reference_candidates": references,
             "normalized_reference_groups": groups,
             "local_binary_duplicates": binary_groups(files),
@@ -210,6 +236,7 @@ if __name__ == "__main__":
     print("Images:", report["image_count"], "| Missing regional images:", len(report["missing_regional_images"]), "| Empty:", len(report["empty_images"]))
     print("Reference counts:", report["reference_counts"], "| Local duplicate groups:", len(report["local_binary_duplicates"]))
     print("Resolution coverage:", report["resolution_coverage"])
+    print("Storage estimate:", report["storage_estimate"])
     families = report["tcgdex_candidate_families"]
     print("TCGdex families:", len(families), "| Observed references:", sum(len(f["observed"]) for f in families))
     unmatched = report["tcgdex_unmatched_references"]

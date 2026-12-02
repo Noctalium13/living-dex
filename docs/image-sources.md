@@ -80,3 +80,6 @@ La classification documentaire des fournisseurs est complète au niveau des déc
 - L'accès réellement privé de l'application et du stockage doit être vérifié avant tout transfert. Aucun téléchargement massif avant évaluation des conditions d'extraction.
 
 Cette politique remplace l'interprétation historique selon laquelle une autorisation de redistribution était nécessaire pour toute copie personnelle. Elle ne constitue pas une autorisation générale d'extraction. Les décisions individuelles doivent être documentées avant récupération.
+
+## PS-035 — Dimensionnement automatisé privé
+Le rapport image-inventory.json calcule les octets locaux mesurés et trois scénarios pour les familles TCGdex, graphiques et autres références candidates. Les autres références sont une enveloppe indicative, pas un nombre d'images confirmé. Les préfixes ne sont pas comptés comme fichiers. Deux copies indépendantes et une marge primaire de 20 % sont calculées séparément. Les originaux non présents et ressources dynamiques non résolues sont exclus. Aucun accès réseau, coût réel ou taille distante n'est présumé. Avant choix du stockage : mesurer un échantillon admissible, vérifier quota, trafic, coût et contrôle d'accès, puis obtenir accord si payant.

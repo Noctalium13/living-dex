@@ -116,5 +116,9 @@
 
 | PS-034c | Utilisateur / 2026-12-02 | Orientation usage personnel privé approuvée | politique intégrée, CI à vérifier | Séparation copie privée / redistribution, stockage privé cible, conditions d'extraction à vérifier ; aucune mise en ligne publique ni dépense autorisée. |
 
+| PS-034d | CI / 2026-12-02 | Politique privée validée techniquement | validé | 46816778882 success ; aucune autorisation individuelle déduite. |
+
+| PS-035a | IA / 2026-12-02 | Dimensionnement automatisé | CI à vérifier | Scénarios bas/central/haut, octets locaux mesurés, enveloppe autres références, deux copies et marge 20 % ; mesures distantes et coût réel restent ouverts. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
