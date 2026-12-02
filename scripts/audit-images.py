@@ -79,6 +79,18 @@ def tcgdex_families(references):
     return [{**row, "observed": sorted(row["observed"]), "files": sorted(row["files"])}
             for _, row in sorted(families.items())]
 
+def tcgdex_plan(families):
+    """Candidate retrieval plan only; never download or grant rights."""
+    plan = []
+    for family in families:
+        base = family["base"]
+        plan.append({"base": base, "language": urlsplit(base).path.split("/")[1],
+                     "preview_candidate": base + "/low.webp",
+                     "high_candidate": base + "/high.webp",
+                     "observed": family["observed"],
+                     "availability": "unverified", "rights": "unverified"})
+    return plan
+
 def source_summary(references):
     """Classify candidates without assuming that extensionless URLs are images."""
     sources = {}
@@ -114,6 +126,10 @@ def self_test():
     groups = reference_groups([{"reference": "https://EXAMPLE.COM/a", "files": ["a"]},
                                {"reference": "https://example.com/a", "files": ["b"]}])
     assert len(groups) == 1 and groups[0]["files"] == ["a", "b"]
+    sample = tcgdex_families([{"reference": "https://assets.tcgdex.net/fr/swsh/swsh1/1", "files": ["a"]},
+                              {"reference": "https://assets.tcgdex.net/fr/swsh/swsh1/1/low.webp", "files": ["b"]},
+                              {"reference": "https://assets.tcgdex.net/en/swsh/swsh1/1", "files": ["c"]}])
+    assert len(sample) == 2 and len(tcgdex_plan(sample)) == 2
     duplicates = binary_groups([{"sha256": "x", "bytes": 10, "path": "a"},
                                 {"sha256": "x", "bytes": 10, "path": "b"}])
     assert duplicates[0]["duplicate_bytes"] == 10
@@ -138,12 +154,14 @@ def inventory():
     covered = {target: fallback for target, fallback in approved_fallbacks.items() if fallback in known and target not in known}
     references = external_references()
     groups = reference_groups(references)
+    families = tcgdex_families(references)
     return {"schema_version": 2, "image_count": len(files), "files": files,
             "external_image_reference_candidates": references,
             "normalized_reference_groups": groups,
             "local_binary_duplicates": binary_groups(files),
             "external_source_summary": source_summary(references),
-            "tcgdex_candidate_families": tcgdex_families(references),
+            "tcgdex_candidate_families": families,
+            "tcgdex_retrieval_plan": tcgdex_plan(families),
             "reference_counts": {"raw": len(references), "normalized": len(groups), "merged": len(references) - len(groups)},
             "missing_regional_images": [path for path in expected if path not in known],
             "approved_fallbacks_present": covered,
