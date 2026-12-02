@@ -29,6 +29,32 @@ def external_references():
                 references.setdefault(url, set()).add(relative.as_posix())
     return [{"reference": url, "files": sorted(paths)} for url, paths in sorted(references.items())]
 
+def normalized_reference(url):
+    """Conservative grouping: preserve path, query, scheme and explicit ports."""
+    try:
+        parts = urlsplit(url)
+        if parts.scheme.lower() not in {"http", "https"} or not parts.hostname or parts.username is not None:
+            return url
+        port = parts.port
+        host = parts.hostname.lower()
+        if ":" in host:
+            host = "[" + host + "]"
+        if port is not None:
+            host += ":" + str(port)
+        return parts._replace(scheme=parts.scheme.lower(), netloc=host).geturl()
+    except ValueError:
+        return url
+
+def reference_groups(references):
+    groups = {}
+    for entry in references:
+        key = normalized_reference(entry["reference"])
+        group = groups.setdefault(key, {"normalized_reference": key, "references": [], "files": set()})
+        group["references"].append(entry["reference"])
+        group["files"].update(entry["files"])
+    return [{**group, "references": sorted(group["references"]), "files": sorted(group["files"])}
+            for _, group in sorted(groups.items())]
+
 def inventory():
     files = []
     for path in sorted(ROOT.rglob("*")):
@@ -47,8 +73,12 @@ def inventory():
     expected = ["assets/explorer/regions/" + region + ".webp" for region in REGIONS]
     approved_fallbacks = {"assets/explorer/regions/kanto.webp": "assets/kanto-illustration.png"}
     covered = {target: fallback for target, fallback in approved_fallbacks.items() if fallback in known and target not in known}
-    return {"schema_version": 1, "image_count": len(files), "files": files,
-            "external_image_reference_candidates": external_references(),
+    references = external_references()
+    groups = reference_groups(references)
+    return {"schema_version": 2, "image_count": len(files), "files": files,
+            "external_image_reference_candidates": references,
+            "normalized_reference_groups": groups,
+            "reference_counts": {"raw": len(references), "normalized": len(groups), "merged": len(references) - len(groups)},
             "missing_regional_images": [path for path in expected if path not in known],
             "approved_fallbacks_present": covered,
             "missing_without_approved_fallback": [path for path in expected if path not in known and path not in covered],
