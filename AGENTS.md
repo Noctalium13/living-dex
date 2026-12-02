@@ -152,5 +152,7 @@
 
 | PS-036r | IA / 2026-12-02 | Orchestration préparatoire hors ligne | CI à vérifier | Précontrôle ZIP, verrou local, plan quota et déduplication assemblés ; exécution explicitement désactivée, originaux seuls ; test de libération sur échec ; adaptateur distant et tests accès restent ouverts. |
 
+| PS-036s | IA / 2026-12-02 | Construction des requêtes Storage privées | CI à vérifier | GET authentifié, POST create-only x-upsert false, validation hôte HTTPS et chemins/MIME, tests hors ligne ; aucun envoi réseau ni secret enregistré ; CI 46867643015 success. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
