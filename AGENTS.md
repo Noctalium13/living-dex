@@ -144,5 +144,7 @@
 
 | PS-036n | IA / 2026-12-02 | Planification hors ligne des objets | CI à vérifier | Déduplication par bucket/propriétaire/SHA256, limites individuelles, quota pilote cumulé à partir d'une mesure fournie, tests synthétiques ; aucune mesure distante ni preuve SHA des objets existants, aucun transfert. CI 46860289854 success. |
 
+| PS-036o | IA / 2026-12-02 | Primitive de transfert vérifié | CI à vérifier | Adaptateur abstrait create-only, contrôle SHA256 avant/après, réutilisation uniquement si contenu conforme, arrêt sur corruption ; tests mémoire, aucun adaptateur HTTP actif, verrou et quota distant requis ; CI 46860775803 success. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
