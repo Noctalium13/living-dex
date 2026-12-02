@@ -155,6 +155,8 @@ def inventory():
     references = external_references()
     groups = reference_groups(references)
     families = tcgdex_families(references)
+    covered_refs = {url for family in families for url in family["observed"]}
+    unmatched = [entry for entry in references if urlsplit(entry["reference"]).hostname == "assets.tcgdex.net" and entry["reference"] not in covered_refs]
     return {"schema_version": 2, "image_count": len(files), "files": files,
             "external_image_reference_candidates": references,
             "normalized_reference_groups": groups,
@@ -162,6 +164,7 @@ def inventory():
             "external_source_summary": source_summary(references),
             "tcgdex_candidate_families": families,
             "tcgdex_retrieval_plan": tcgdex_plan(families),
+            "tcgdex_unmatched_references": unmatched,
             "reference_counts": {"raw": len(references), "normalized": len(groups), "merged": len(references) - len(groups)},
             "missing_regional_images": [path for path in expected if path not in known],
             "approved_fallbacks_present": covered,
@@ -180,6 +183,10 @@ if __name__ == "__main__":
     print("Reference counts:", report["reference_counts"], "| Local duplicate groups:", len(report["local_binary_duplicates"]))
     families = report["tcgdex_candidate_families"]
     print("TCGdex families:", len(families), "| Observed references:", sum(len(f["observed"]) for f in families))
+    unmatched = report["tcgdex_unmatched_references"]
+    print("TCGdex unmatched:", len(unmatched))
+    for entry in unmatched[:20]:
+        print("Unmatched example:", entry["reference"])
     for host, counts in report["external_source_summary"].items():
         print("Source:", host, "| Total:", counts["total"], "| Explicit image:", counts["explicit_image_extension"], "| Other:", counts["extensionless_or_other"])
     if args.strict and (report["missing_regional_images"] or report["empty_images"]):
