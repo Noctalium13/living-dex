@@ -70,5 +70,8 @@
 | PS-033c | CI / 2026-12-02 | Mesure des familles TCGdex | validé | run 46804331433 ; 103590 familles et références observées, 173 références TCGdex hors regroupement. |
 | PS-033d | IA / 2026-12-02 | Plan de résolution low/high WebP | code intégré, CI à vérifier | 9abe3e3 ; candidats uniquement, disponibilité et droits non vérifiés, test de séparation des langues. |
 
+| PS-033e | CI / 2026-12-02 | Validation du plan candidat | validé | runs 46804577599 et 46804577166 réussis ; disponibilité distante non vérifiée. |
+| PS-033f | IA / 2026-12-02 | Inventaire des références TCGdex résiduelles | code intégré, CI à vérifier | c47151a ; liste exhaustive dans artefact, 20 exemples dans logs ; aucune URL inventée. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
