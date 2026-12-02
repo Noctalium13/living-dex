@@ -87,5 +87,7 @@
 
 | PS-038b | CI / 2026-12-02 | Restauration des 15 WebP validée | validé pour test temporaire | run 46808905376, image-inventory success, 2 tests OK, 15 empreintes conformes ; stockage durable et originaux restent à établir. |
 
+| PS-036b | Utilisateur / 2026-12-02 | Originaux régionaux reçus | intégrité validée | ImagesRegions.zip : 15 PNG, 39659736 octets décompressés, CRC et décodage OK, 15 SHA-256 distincts ; SHA-256 ZIP 94edff8904035fde7ab29971cd69302947f15e6ee1e835d0e2115f3b41434109 ; manifeste généré hors dépôt ; correspondance visuelle et stockage indépendant à valider ; droits tiers non établis. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
