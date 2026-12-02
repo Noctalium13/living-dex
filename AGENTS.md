@@ -154,5 +154,7 @@
 
 | PS-036s | IA / 2026-12-02 | Construction des requêtes Storage privées | CI à vérifier | GET authentifié, POST create-only x-upsert false, validation hôte HTTPS et chemins/MIME, tests hors ligne ; aucun envoi réseau ni secret enregistré ; CI 46867643015 success. |
 
+| PS-036t | IA / 2026-12-02 | Assemblage HTTP et intégrité | CI à vérifier | Transport injecté uniquement, GET/POST/GET, SHA256, refus erreurs et redirections, tests simulés ; aucun transport réseau actif, quota/verrou/autorisations restent prérequis ; CI 46868149983 success. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.

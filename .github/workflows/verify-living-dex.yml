@@ -29,6 +29,7 @@ jobs:
       - run: python3 scripts/test-image-import-lock.py
       - run: python3 scripts/test-regional-import-prepare.py
       - run: python3 scripts/test-private-storage-requests.py
+      - run: python3 scripts/test-verified-storage-http.py
       - run: python3 scripts/test-archive-images.py
       - run: python3 scripts/audit-images.py --strict
       - uses: actions/upload-artifact@v4
