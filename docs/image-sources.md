@@ -49,3 +49,5 @@ Ces scénarios excluent les originaux supplémentaires, les 169 graphiques d'ext
 - Pokémon Assistance : https://support.pokemon.com/hc/fr/articles/360000634094 — position officielle défavorable à l'utilisation de ses contenus dans un projet tiers, mise à jour le 30 janvier 2026.
 
 Décision : ne pas considérer ces licences comme une autorisation générale de réhébergement public des images. Conserver les références et preuves ; poursuivre les sauvegardes des créations dont les droits sont établis. Ce registre n'est pas un avis juridique. Autres fournisseurs à examiner.
+
+- Bulbagarden Archives : https://archives.bulbagarden.net/wiki/Archives:Copyrights et https://archives.bulbagarden.net/wiki/Archives:Image_use_policy — majorité des images sous exception invoquée de fair use, pas de licence générale ; liens directs externes déconseillés par la politique. Ne pas ajouter de nouvelles dépendances directes ; inventorier les usages existants avant toute modification, vérifier les licences fichier par fichier.
