@@ -25,6 +25,7 @@ jobs:
       - run: python3 -m py_compile scripts/preflight-regional-import.py
       - run: python3 scripts/test-regional-import-plan.py
       - run: python3 scripts/test-verified-image-transfer.py
+      - run: python3 scripts/test-storage-quota-snapshot.py
       - run: python3 scripts/test-archive-images.py
       - run: python3 scripts/audit-images.py --strict
       - uses: actions/upload-artifact@v4

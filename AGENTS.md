@@ -146,5 +146,7 @@
 
 | PS-036o | IA / 2026-12-02 | Primitive de transfert vérifié | CI à vérifier | Adaptateur abstrait create-only, contrôle SHA256 avant/après, réutilisation uniquement si contenu conforme, arrêt sur corruption ; tests mémoire, aucun adaptateur HTTP actif, verrou et quota distant requis ; CI 46860775803 success. |
 
+| PS-036p | IA / 2026-12-02 | Mesure distante et garde quota | mesure effectuée, CI à vérifier | Catalogue Supabase : deux buckets privés, 0 objets, 0 octets, 0 tailles inconnues ; validation snapshot 5 min, refus public/inconnu, tests synthétiques ; mesure non équivalente à facturation, verrou import et HTTP restent ouverts ; CI 46861091232 success. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
