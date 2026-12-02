@@ -124,5 +124,9 @@
 
 | PS-036d | IA / 2026-12-02 | Manifestes privés et contrôles préalables | CI à vérifier | archive-images.py et tests ; distinction copie personnelle/redistribution, compatibilité historique ; aucun transfert ni stockage distant. |
 
+| PS-036e | CI / 2026-12-02 | Manifestes privés validés | validé | run 46819237962 success, a87c4b7. |
+
+| PS-035c / PS-036f | IA / 2026-12-02 | Audit stockage Supabase | constaté, architecture proposée | Projet actif, Free 1 Go, zéro bucket ; Pro 100 Go selon documentation ; plafond pilote proposé 500 Mo, deux buckets privés et tests RLS ; aucune dépense ni mutation distante. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
