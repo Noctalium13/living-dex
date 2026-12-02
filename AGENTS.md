@@ -106,5 +106,15 @@
 
 | PS-TCG-API-2027 | IA / 2026-12-02 | Arrêt annoncé Pokémon TCG API au 01/03/2027 | ouvert | docs.pokemontcg.io et README PokemonTCG/pokemon-tcg-data ; inventorier dépendances et préparer migration compatible, impact CDN non confirmé. |
 
+## Politique active — usage personnel privé (validation utilisateur du 2026-12-02)
+
+- Distinguer copie personnelle et redistribution publique. L'absence de licence de redistribution ne bloque pas à elle seule une copie privée licite (CPI L122-5, 2°). Ne pas présumer que l'exception couvre une base électronique entière, une extraction substantielle ou des conditions contractuelles restrictives.
+- Pour chaque source, vérifier provenance licite, conditions d'accès et d'extraction, limites de débit et droits sur les bases. Classer : copie privée admissible, à vérifier, interdite ; séparément : redistribution autorisée, à vérifier, interdite. Ne pas contourner les restrictions. Les décisions historiques de métadonnées seules restent applicables aux sources non évaluées pour la copie privée.
+- Stockage cible : espace privé authentifié, isolé par propriétaire, sans URL publique permanente ; sauvegarde indépendante, SHA-256, originaux et dérivés. Aucun fichier tiers nouveau dans Git public, artefact CI public ou cache partagé. Ne pas provisionner de stockage payant sans accord.
+- PS-034 : évaluer la copie privée par source ; reporter les vérifications exclusivement liées à la redistribution publique. PS-035 : dimensionner le stockage privé ; PS-036 : archiver les ressources admissibles ; PS-037 : priorité locale privée avec fallback ; PS-038 : sauvegarde/restauration ; PS-039 : Dev Center ; PS-040 : validation privée PC/mobile. La publication publique demeure une étape distincte, avec garde-fous existants inchangés.
+- L'accès réellement privé de l'application et du stockage doit être vérifié avant tout transfert. Aucun téléchargement massif avant évaluation des conditions d'extraction.
+
+| PS-034c | Utilisateur / 2026-12-02 | Orientation usage personnel privé approuvée | politique intégrée, CI à vérifier | Séparation copie privée / redistribution, stockage privé cible, conditions d'extraction à vérifier ; aucune mise en ligne publique ni dépense autorisée. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.

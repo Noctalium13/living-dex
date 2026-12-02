@@ -70,3 +70,13 @@ Conserver ImagesRegions.zip et ImagesRegions.manifest.json ensemble sur deux sup
 Inventorier les usages des 1197 références images.pokemontcg.io observées, vérifier si leur hébergement est affecté par la fermeture API (non confirmé), préparer une alternative compatible avec les identifiants existants, sans modification de collections. Vérifier conditions et coûts avant migration. Échéance cible avant le 1er mars 2027.
 
 La classification documentaire des fournisseurs est complète au niveau des décisions conservatrices, pas au niveau des autorisations individuelles. Aucun téléchargement, réhébergement ou changement de source effectué. Scrydex reste à vérifier directement.
+
+## Politique active — usage personnel privé (validation utilisateur du 2026-12-02)
+
+- Distinguer copie personnelle et redistribution publique. L'absence de licence de redistribution ne bloque pas à elle seule une copie privée licite (CPI L122-5, 2°). Ne pas présumer que l'exception couvre une base électronique entière, une extraction substantielle ou des conditions contractuelles restrictives.
+- Pour chaque source, vérifier provenance licite, conditions d'accès et d'extraction, limites de débit et droits sur les bases. Classer : copie privée admissible, à vérifier, interdite ; séparément : redistribution autorisée, à vérifier, interdite. Ne pas contourner les restrictions. Les décisions historiques de métadonnées seules restent applicables aux sources non évaluées pour la copie privée.
+- Stockage cible : espace privé authentifié, isolé par propriétaire, sans URL publique permanente ; sauvegarde indépendante, SHA-256, originaux et dérivés. Aucun fichier tiers nouveau dans Git public, artefact CI public ou cache partagé. Ne pas provisionner de stockage payant sans accord.
+- PS-034 : évaluer la copie privée par source ; reporter les vérifications exclusivement liées à la redistribution publique. PS-035 : dimensionner le stockage privé ; PS-036 : archiver les ressources admissibles ; PS-037 : priorité locale privée avec fallback ; PS-038 : sauvegarde/restauration ; PS-039 : Dev Center ; PS-040 : validation privée PC/mobile. La publication publique demeure une étape distincte, avec garde-fous existants inchangés.
+- L'accès réellement privé de l'application et du stockage doit être vérifié avant tout transfert. Aucun téléchargement massif avant évaluation des conditions d'extraction.
+
+Cette politique remplace l'interprétation historique selon laquelle une autorisation de redistribution était nécessaire pour toute copie personnelle. Elle ne constitue pas une autorisation générale d'extraction. Les décisions individuelles doivent être documentées avant récupération.
