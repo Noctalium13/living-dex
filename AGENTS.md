@@ -160,5 +160,7 @@
 
 | PS-036v | IA / 2026-12-02 | Répétition intégrée hors ligne | CI à vérifier | ZIP synthétique 15 régions, verrou, quota, plan, simulation SHA256 ; test dépassement quota ; signatures PNG synthétiques non décodables, aucune connexion distante ni import réel ; originaux seuls. |
 
+| PS-037a | Utilisateur / 2026-12-02 | Oracle privé et intégration régionale | CI à vérifier | Volume 150 Go, 15 PNG et 15 WebP, SHA256 et décodage confirmés par utilisateur, Nginx/Tailscale HTTPS testé PC/mobile, catalogue créé et dépendance montage configurée. Adresse locale configurable, secours local après erreur ou 2,5 s, tests simulés. Validation navigateur réelle, visuelle, sauvegarde indépendante et test panne montage restent ouverts. Dev Center accès non confirmé. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.

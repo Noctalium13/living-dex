@@ -22,6 +22,7 @@ jobs:
           node-version: '22'
       - run: node --check scripts/test-private-storage.mjs
       - run: node --test tests/private-storage-guard.test.mjs
+      - run: node --test tests/regional-oracle.test.cjs
       - run: python3 -m py_compile scripts/preflight-regional-import.py
       - run: python3 scripts/test-regional-import-plan.py
       - run: python3 scripts/test-verified-image-transfer.py
