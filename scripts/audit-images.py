@@ -101,6 +101,20 @@ def tcgdex_plan(families):
                      "availability": "unverified", "rights": "unverified"})
     return plan
 
+def resolution_coverage(references, families, unmatched):
+    """Account for every observed reference without claiming remote availability."""
+    observed = {e["reference"] for e in references}
+    family_refs = {url for f in families for url in f["observed"]}
+    residual = {e["reference"] for e in unmatched}
+    other = {url for url in observed if urlsplit(url).hostname != "assets.tcgdex.net"}
+    if family_refs & residual or family_refs & other or residual & other:
+        raise ValueError("Overlapping resolution categories")
+    if family_refs | residual | other != observed:
+        raise ValueError("Incomplete resolution coverage")
+    return {"observed": len(observed), "tcgdex_family_references": len(family_refs),
+            "tcgdex_residual_references": len(residual), "other_source_references": len(other),
+            "classification_complete": True, "remote_availability_verified": False}
+
 def source_summary(references):
     """Classify candidates without assuming that extensionless URLs are images."""
     sources = {}
@@ -140,6 +154,9 @@ def self_test():
                               {"reference": "https://assets.tcgdex.net/fr/swsh/swsh1/1/low.webp", "files": ["b"]},
                               {"reference": "https://assets.tcgdex.net/en/swsh/swsh1/1", "files": ["c"]}])
     assert len(sample) == 2 and len(tcgdex_plan(sample)) == 2
+    assert resolution_coverage([{"reference": u} for f in sample for u in f["observed"]], sample, [])["classification_complete"]
+    assert classify_tcgdex_residual({"reference": "https://assets.tcgdex.net/fr/tcgp/"}) == "dynamic_prefix_candidate"
+    assert classify_tcgdex_residual({"reference": "https://assets.tcgdex.net/univ/swsh/swsh1/logo"}) == "set_graphic_candidate"
     duplicates = binary_groups([{"sha256": "x", "bytes": 10, "path": "a"},
                                 {"sha256": "x", "bytes": 10, "path": "b"}])
     assert duplicates[0]["duplicate_bytes"] == 10
@@ -174,6 +191,7 @@ def inventory():
             "external_source_summary": source_summary(references),
             "tcgdex_candidate_families": families,
             "tcgdex_retrieval_plan": tcgdex_plan(families),
+            "resolution_coverage": resolution_coverage(references, families, unmatched),
             "tcgdex_unmatched_references": [{**entry, "category": classify_tcgdex_residual(entry)} for entry in unmatched],
             "reference_counts": {"raw": len(references), "normalized": len(groups), "merged": len(references) - len(groups)},
             "missing_regional_images": [path for path in expected if path not in known],
@@ -191,6 +209,7 @@ if __name__ == "__main__":
     args.output.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print("Images:", report["image_count"], "| Missing regional images:", len(report["missing_regional_images"]), "| Empty:", len(report["empty_images"]))
     print("Reference counts:", report["reference_counts"], "| Local duplicate groups:", len(report["local_binary_duplicates"]))
+    print("Resolution coverage:", report["resolution_coverage"])
     families = report["tcgdex_candidate_families"]
     print("TCGdex families:", len(families), "| Observed references:", sum(len(f["observed"]) for f in families))
     unmatched = report["tcgdex_unmatched_references"]

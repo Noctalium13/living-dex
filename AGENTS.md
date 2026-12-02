@@ -1,6 +1,7 @@
 # PokéSpheria — instructions de reprise IA
 
 ## Règles permanentes
+- Développer une étape complète, regrouper code, tests et journal dans un commit, puis vérifier un workflow de validation ; corriger si nécessaire. Ne pas déclarer 100 % en présence de blocages. Les workflows automatiques existants restent inchangés jusqu’à audit de leurs déclencheurs.
 - Travailler sur explorateur-refonte-v2 pour la refonte; ne pas intégrer main ni publier la version finale avant validation graphique explicite sur aperçu PC/mobile.
 - Préserver les données utilisateur, identifiants historiques, sauvegardes Supabase, règles de collection et modules existants. Ne jamais modifier les données de production pour tester.
 - Vérifier les commits, tests, résultats CI et déploiement réel; un commit seul ne valide pas une tâche.
@@ -92,6 +93,8 @@
 | PS-038c | IA / 2026-12-02 | Restauration PNG utilisateur | validé temporairement | ZIP SHA-256 conforme au manifeste, CRC OK, extraction réelle 15/15, 39659736 octets, SHA-256 de chaque PNG conforme ; lecture binaire WebP via connecteur fetch_file échoue UnicodeDecodeError ; comparaison et stockage durable restent ouverts. |
 
 | PS-036c / PS-038d | IA / 2026-12-02 | Lot accéléré : comparaison privée et procédure de sauvegarde | partiel | 99035b0 ; contrôles de cardinalité et taille ajoutés ; manifeste compatible ; accès binaire GitHub et réseau local bloqués ; comparaison réelle et copie indépendante non confirmées. |
+
+| PS-033j | IA / 2026-12-02 | Couverture exhaustive des références observées | CI à vérifier | Contrôle de partition sans chevauchement, tests de classification, distinction disponibilité distante ; résolution effective des préfixes et autres sources encore ouverte. |
 
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
