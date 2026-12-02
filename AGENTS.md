@@ -83,5 +83,7 @@
 
 | PS-034a | IA / 2026-12-02 | Preuves documentaires fournisseurs | partiel | 32dd28c et docs/image-sources.md ; TCGdex, PokeAPI, Poképédia, Pokémon Assistance et Bulbagarden ; pas de licence générale des illustrations. |
 
+| PS-036a / PS-038a | IA / 2026-12-02 | Test de restauration des 15 WebP réels | code intégré, CI à vérifier | f165c53 ; archive temporaire hors dépôt, restauration et comparaison SHA-256 ; ni originaux haute résolution ni sauvegarde durable confirmés. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
