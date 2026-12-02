@@ -55,6 +55,24 @@ def reference_groups(references):
     return [{**group, "references": sorted(group["references"]), "files": sorted(group["files"])}
             for _, group in sorted(groups.items())]
 
+def source_summary(references):
+    """Classify candidates without assuming that extensionless URLs are images."""
+    sources = {}
+    for entry in references:
+        try:
+            parts = urlsplit(entry["reference"])
+            host = parts.hostname or "(unknown)"
+        except ValueError:
+            host = "(invalid)"
+            parts = None
+        row = sources.setdefault(host, {"total": 0, "explicit_image_extension": 0,
+                                        "extensionless_or_other": 0, "files": set()})
+        row["total"] += 1
+        key = "explicit_image_extension" if parts and Path(parts.path).suffix.lower() in EXTENSIONS else "extensionless_or_other"
+        row[key] += 1
+        row["files"].update(entry["files"])
+    return {host: {**row, "files": sorted(row["files"])} for host, row in sorted(sources.items())}
+
 def binary_groups(files):
     groups = {}
     for entry in files:
@@ -100,6 +118,7 @@ def inventory():
             "external_image_reference_candidates": references,
             "normalized_reference_groups": groups,
             "local_binary_duplicates": binary_groups(files),
+            "external_source_summary": source_summary(references),
             "reference_counts": {"raw": len(references), "normalized": len(groups), "merged": len(references) - len(groups)},
             "missing_regional_images": [path for path in expected if path not in known],
             "approved_fallbacks_present": covered,
@@ -116,5 +135,7 @@ if __name__ == "__main__":
     args.output.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print("Images:", report["image_count"], "| Missing regional images:", len(report["missing_regional_images"]), "| Empty:", len(report["empty_images"]))
     print("Reference counts:", report["reference_counts"], "| Local duplicate groups:", len(report["local_binary_duplicates"]))
+    for host, counts in report["external_source_summary"].items():
+        print("Source:", host, "| Total:", counts["total"], "| Explicit image:", counts["explicit_image_extension"], "| Other:", counts["extensionless_or_other"])
     if args.strict and (report["missing_regional_images"] or report["empty_images"]):
         raise SystemExit(1)
