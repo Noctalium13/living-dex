@@ -81,5 +81,7 @@
 
 | PS-035 | IA / 2026-12-02 | Dimensionnement prévisionnel | partiel | 9b9a02c ; 18,65 à 72,51 Go primaires pour 103590 familles selon hypothèses ; copie indépendante double le volume ; mesures et droits à confirmer. |
 
+| PS-034a | IA / 2026-12-02 | Preuves documentaires fournisseurs | partiel | 32dd28c et docs/image-sources.md ; TCGdex, PokeAPI, Poképédia, Pokémon Assistance et Bulbagarden ; pas de licence générale des illustrations. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
