@@ -140,5 +140,7 @@
 
 | PS-036l | IA / 2026-12-02 | Validation CI de la sonde Storage | CI à vérifier | Syntaxe Node 22 et cinq tests négatifs sans réseau ni secrets ; tests HTTP réels bloqués par absence de fixture et JWT de test ; run 46847006028 success. |
 
+| PS-036m | IA / 2026-12-02 | Précontrôle hors ligne des originaux régionaux | code préparé, CI à vérifier | scripts/preflight-regional-import.py : 15 régions exactes, ZIP SHA256, noms, tailles, signature PNG, doublons, plafond pilote 500 Mo pour originaux seuls ; aucune validation juridique, visuelle ou distante déduite ; CI précédent 46847304083 success. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
