@@ -79,6 +79,16 @@ def tcgdex_families(references):
     return [{**row, "observed": sorted(row["observed"]), "files": sorted(row["files"])}
             for _, row in sorted(families.items())]
 
+def classify_tcgdex_residual(entry):
+    parts = urlsplit(entry["reference"])
+    path = parts.path
+    if not parts.query and not parts.fragment:
+        if re.fullmatch(r"/univ/[^/]+/[^/]+/(?:symbol|logo)(?:\.(?:webp|png|jpg|svg))?", path):
+            return "set_graphic_candidate"
+        if path.endswith("/") and len(path.strip("/").split("/")) <= 3:
+            return "dynamic_prefix_candidate"
+    return "manual_review"
+
 def tcgdex_plan(families):
     """Candidate retrieval plan only; never download or grant rights."""
     plan = []
@@ -164,7 +174,7 @@ def inventory():
             "external_source_summary": source_summary(references),
             "tcgdex_candidate_families": families,
             "tcgdex_retrieval_plan": tcgdex_plan(families),
-            "tcgdex_unmatched_references": unmatched,
+            "tcgdex_unmatched_references": [{**entry, "category": classify_tcgdex_residual(entry)} for entry in unmatched],
             "reference_counts": {"raw": len(references), "normalized": len(groups), "merged": len(references) - len(groups)},
             "missing_regional_images": [path for path in expected if path not in known],
             "approved_fallbacks_present": covered,
@@ -185,8 +195,12 @@ if __name__ == "__main__":
     print("TCGdex families:", len(families), "| Observed references:", sum(len(f["observed"]) for f in families))
     unmatched = report["tcgdex_unmatched_references"]
     print("TCGdex unmatched:", len(unmatched))
-    for entry in unmatched[:20]:
-        print("Unmatched example:", entry["reference"])
+    for category in ("set_graphic_candidate", "dynamic_prefix_candidate", "manual_review"):
+        subset = [entry for entry in unmatched if entry["category"] == category]
+        print("Residual category:", category, "| Count:", len(subset))
+        if category == "manual_review":
+            for entry in subset[:20]:
+                print("Manual review:", entry["reference"])
     for host, counts in report["external_source_summary"].items():
         print("Source:", host, "| Total:", counts["total"], "| Explicit image:", counts["explicit_image_extension"], "| Other:", counts["extensionless_or_other"])
     if args.strict and (report["missing_regional_images"] or report["empty_images"]):
