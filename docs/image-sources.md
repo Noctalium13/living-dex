@@ -28,3 +28,15 @@ Le rapport CI image-inventory.json recense les fichiers locaux, mais ne sauvegar
 | PokeAPI, Poképédia, Bulbagarden, libretro, PokémonDB, Pokémon TCG, Scrydex, TCG Pocket | Non vérifié pour les illustrations | Métadonnées uniquement ; preuve par source et fichier avant archivage |
 
 Une licence de code ou de métadonnées ne vaut pas autorisation de copier les illustrations. Pour chaque décision positive, conserver la preuve, son périmètre, la date et les restrictions (usage privé, redistribution, attribution). Aucun téléchargement massif par défaut. Les chiffres proviennent du run 46806621086 ; la classification statique ne prouve ni disponibilité ni exhaustivité des références dynamiques.
+
+## Dimensionnement prévisionnel (PS-035)
+
+Base mesurée : 103590 familles de cartes TCGdex. Hypothèses de taille moyenne par famille, non mesurées :
+
+| Scénario | Aperçu (Ko décimaux) | Haute résolution (Ko décimaux) | Total primaire (Go décimaux) | Avec une copie indépendante (Go) |
+|---|---:|---:|---:|---:|
+| Bas | 30 | 150 | 18.6462 | 37.2924 |
+| Central | 60 | 300 | 37.2924 | 74.5848 |
+| Haut | 100 | 600 | 72.513 | 145.026 |
+
+Ces scénarios excluent les originaux supplémentaires, les 169 graphiques d'extensions, les autres fournisseurs, les métadonnées et les futures cartes. Ils ne constituent pas une mesure de taille réelle ni une autorisation de récupération. Ne pas provisionner de stockage payant sans validation. Mesurer un échantillon autorisé par langue et type de ressource avant décision. Conserver un manifeste SHA-256 et une copie indépendante restaurable ; aucun téléchargement massif tant que les droits ne sont pas établis.
