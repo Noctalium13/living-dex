@@ -150,5 +150,7 @@
 
 | PS-036q | IA / 2026-12-02 | Verrou exclusif local | CI à vérifier | Création atomique O_EXCL, libération même sur exception, tests concurrence locale ; verrou résiduel après crash à inspecter manuellement ; ne protège pas plusieurs machines, import distant toujours désactivé ; CI 46862057616 success. |
 
+| PS-036r | IA / 2026-12-02 | Orchestration préparatoire hors ligne | CI à vérifier | Précontrôle ZIP, verrou local, plan quota et déduplication assemblés ; exécution explicitement désactivée, originaux seuls ; test de libération sur échec ; adaptateur distant et tests accès restent ouverts. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
