@@ -40,3 +40,12 @@ Base mesurée : 103590 familles de cartes TCGdex. Hypothèses de taille moyenne 
 | Haut | 100 | 600 | 72.513 | 145.026 |
 
 Ces scénarios excluent les originaux supplémentaires, les 169 graphiques d'extensions, les autres fournisseurs, les métadonnées et les futures cartes. Ils ne constituent pas une mesure de taille réelle ni une autorisation de récupération. Ne pas provisionner de stockage payant sans validation. Mesurer un échantillon autorisé par langue et type de ressource avant décision. Conserver un manifeste SHA-256 et une copie indépendante restaurable ; aucun téléchargement massif tant que les droits ne sont pas établis.
+
+## Preuves documentaires PS-034 — consultées le 2026-12-02
+
+- TCGdex : https://github.com/tcgdex/cards-database/blob/master/LICENSE — MIT pour le logiciel et sa documentation ; pas de licence explicite des illustrations constatée.
+- PokeAPI : https://github.com/PokeAPI/sprites/blob/master/LICENCE.txt — CC0 du dépôt, mention explicite des droits de The Pokémon Company sur les images.
+- Poképédia : https://www.pokepedia.fr/Pok%C3%A9p%C3%A9dia%3ACopyrights — CC BY-NC-SA 3.0, attribution, non-commercial et partage à l'identique ; vérifier droits tiers par fichier.
+- Pokémon Assistance : https://support.pokemon.com/hc/fr/articles/360000634094 — position officielle défavorable à l'utilisation de ses contenus dans un projet tiers, mise à jour le 30 janvier 2026.
+
+Décision : ne pas considérer ces licences comme une autorisation générale de réhébergement public des images. Conserver les références et preuves ; poursuivre les sauvegardes des créations dont les droits sont établis. Ce registre n'est pas un avis juridique. Autres fournisseurs à examiner.
