@@ -128,5 +128,7 @@
 
 | PS-035c / PS-036f | IA / 2026-12-02 | Audit stockage Supabase | constaté, architecture proposée | Projet actif, Free 1 Go, zéro bucket ; Pro 100 Go selon documentation ; plafond pilote proposé 500 Mo, deux buckets privés et tests RLS ; aucune dépense ni mutation distante. |
 
+| PS-036g | IA / 2026-12-02 | Configuration RLS privée reproductible | code préparé, non appliqué | supabase/image-storage-policies.sql ; garde restrictive et lecture propriétaire ; création API/Dashboard préalable, tests réels nécessaires ; run 46844313822 précédent validé. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
