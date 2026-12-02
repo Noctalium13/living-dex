@@ -134,5 +134,7 @@
 
 | PS-036i | IA / 2026-12-02 | Sonde HTTP lecture privée | script préparé, non exécuté | scripts/test-private-storage.mjs ; objet PNG synthétique dans chaque bucket, deux JWT distincts, clé publique et chemin via environnement ; lecture propriétaire, refus autre/anon/public ; tests écriture et intégrité restent ouverts. CI précédent 46845603823 success. |
 
+| PS-036j | IA / 2026-12-02 | Sonde intégrité et refus de création | préparé, non exécuté | SHA256 du PNG lu, tentatives POST isolées sans upsert, refus 401/403 exigé ; si écriture inattendue inspecter et nettoyer objet synthétique ; update/delete et tests réels ouverts ; CI 46845895937 success. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
