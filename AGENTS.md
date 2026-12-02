@@ -76,5 +76,8 @@
 | PS-033g | CI / 2026-12-02 | Audit des 173 références résiduelles | validé | run 46804838119 ; exemples de préfixes dynamiques et symboles universels d’extensions. |
 | PS-033h | IA / 2026-12-02 | Classification des résidus TCGdex | code intégré, CI à vérifier | 70af3f5 ; symboles/logos, préfixes et revue manuelle séparés ; aucun téléchargement. |
 
+| PS-033i | CI / 2026-12-02 | Classification TCGdex résiduelle validée | validé | run 46806621086 ; 169 graphiques, 4 préfixes, 0 revue manuelle ; disponibilité et résolution réelle restantes. |
+| PS-034 | IA / 2026-12-02 | Registre des droits par source | partiel | 7a5849c ; docs/image-sources.md ; métadonnées seules pour droits non vérifiés, preuves externes à collecter. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.
