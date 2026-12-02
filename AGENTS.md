@@ -96,5 +96,9 @@
 
 | PS-033j | IA / 2026-12-02 | Couverture exhaustive des références observées | CI à vérifier | Contrôle de partition sans chevauchement, tests de classification, distinction disponibilité distante ; résolution effective des préfixes et autres sources encore ouverte. |
 
+| PS-033k | CI / 2026-12-02 | Couverture validée | classification complète | 46812691116 : 104995 références, 9 jobs réussis, deploy skipped ; disponibilité distante non vérifiée. |
+
+| PS-CI-01 | Utilisateur / 2026-12-02 | Réduire les workflows redondants | CI à vérifier | Explorer readiness manuel uniquement ; contrôle des images déjà intégré au workflow global, inventaire strict ajouté aux dépendances du pré-déploiement ; garde-fous de publication conservés. |
+
 ## Reprise suivante
 Vérifier le HEAD et les exécutions Actions de la branche, rechercher les éventuels journaux existants et réconcilier les statuts. Comparer les rendus aux maquettes validées, vérifier cartes et navigation, corriger les anomalies et enregistrer les preuves. Ne pas inventer de pourcentage de progression. Ne pas annoncer de synchronisation Dev Center avant vérification effective.

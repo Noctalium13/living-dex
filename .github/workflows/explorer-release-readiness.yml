@@ -1,7 +1,5 @@
 name: Explorer release readiness
 on:
-  push:
-    branches: [explorateur-refonte-v2]
   workflow_dispatch:
 permissions:
   contents: read

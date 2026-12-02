@@ -463,7 +463,7 @@ jobs:
     uses: ./.github/workflows/verify-evolutions.yml
   predeploy-global:
     name: Audit global avant déploiement
-    needs: [smoke, explorer-visual, acquisition, covers, descriptions, evolutions, collection-sync-regression]
+    needs: [smoke, explorer-visual, acquisition, covers, descriptions, evolutions, collection-sync-regression, image-inventory]
     if: ${{ github.ref == 'refs/heads/explorateur-refonte-v2' || github.ref == 'refs/heads/main' }}
     runs-on: ubuntu-latest
     permissions:
