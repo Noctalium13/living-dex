@@ -5,7 +5,7 @@
 - Travailler sur explorateur-refonte-v2 pour la refonte; ne pas intégrer main ni publier la version finale avant validation graphique explicite sur aperçu PC/mobile.
 - Préserver les données utilisateur, identifiants historiques, sauvegardes Supabase, règles de collection et modules existants. Ne jamais modifier les données de production pour tester.
 - Vérifier les commits, tests, résultats CI et déploiement réel; un commit seul ne valide pas une tâche.
-- Journaliser chaque demande, initiative, correction et décision avec identifiant, date, origine, statut, preuve et prochaine action. Consulter Dev Center avant de travailler si accessible; ne pas contourner Cloudflare Access. Le format de synchronisation reste à convenir avec Dev Center.
+- Journaliser chaque demande, initiative, correction et décision avec identifiant, date, origine, statut, preuve et prochaine action. Consulter Dev Center avant de travailler si accessible; ne pas contourner Cloudflare Access. Au début de chaque conversation de développement, consulter le protocole docs/github-sync.md du dépôt privé Dev Center avec le connecteur GitHub autorisé et sélectionner PokéSpheria. Lire le contexte, déclarer la tâche réellement commencée et vérifier son reçu. Si une sous-étape manque, utiliser create_and_report sous le parent existant avec un identifiant stable. Consigner les décisions et les blocages sur le canal privé. Après un conflit, relire la dernière activité avant de réessayer.
 
 ## Conservation permanente des ressources graphiques
 - Conserver les fichiers originaux autorisés et leurs dérivés optimisés, pas seulement les URL, pour toutes les images (cartes, plans, Pokémon, jaquettes, TCG, objets, logos, illustrations et maquettes).
